@@ -113,3 +113,5 @@ figure img { display: block; width: 100%; height: auto; border-radius: var(--rad
 .affbox p { color: var(--muted); }
 .affbox .cta-row { margin: 18px 0 12px; }
 .affbox .fine { font-size: 12.5px; text-align: left; }
+
+.pvid video { display: block; width: 100%; height: auto; border-radius: var(--radius); background: #03080c; }
