@@ -115,3 +115,10 @@ figure img { display: block; width: 100%; height: auto; border-radius: var(--rad
 .affbox .fine { font-size: 12.5px; text-align: left; }
 
 .pvid video { display: block; width: 100%; height: auto; border-radius: var(--radius); background: #03080c; }
+
+.lvtab { width: 100%; max-width: 560px; border-collapse: collapse; margin: 6px 0 22px; font-size: 15px; }
+.lvtab th, .lvtab td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; color: #b5d9e8; }
+.lvtab th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
+.lvtab td:last-child { font-family: "JetBrains Mono", monospace; font-weight: 700; text-align: right; }
+.lvtab .lv-res td:last-child { color: #14f5a5; } .lvtab .lv-sup td:last-child { color: #eb465f; }
+.lvtab .lv-piv td:last-child { color: #fed36d; } .lvtab .lv-piv td { background: rgba(254,211,109,.06); }
