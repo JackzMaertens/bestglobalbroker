@@ -45,7 +45,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="/style.css?v=12">
+  <link rel="stylesheet" href="/style.css?v=13">
 
   <script type="application/ld+json">
 {
@@ -292,7 +292,7 @@
      "name": "¿Funcionan con otros brokers?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "La licencia individual funciona con cualquier broker MT5. Ten en cuenta que los parámetros están optimizados con datos de FPTrading: con otro broker conviene revisar spread y horarios."
+      "text": "La licencia individual funciona con cualquier broker MT5, pero los parámetros están optimizados con datos de FPTrading (spread del oro de unos 20 puntos) y el resultado cambia con el spread de cada broker. En nuestra prueba del 1 al 27 de noviembre de 2026, Trend Jury ganó en FPTrading y perdió en FXIFY y FTMO, y en FTMO (spread medio de 39 puntos) Breakout Rider y Angle Shift no llegaron a operar con su filtro de spread estándar. Para cuentas de fondeo incluimos presets prop (filtro de spread 60, pérdida diaria máxima 2%)."
      }
     },
     {
@@ -758,7 +758,7 @@
           <p data-i18n="brk_desc">Es el broker con el que desarrollamos y probamos los EAs: los resultados de las pruebas usan sus datos reales.</p>
         </header>
         <div class="tiles">
-          <article class="tile"><h3 data-i18n="brk1_t">Probado con sus datos</h3><p data-i18n="brk1_d">Las optimizaciones y forwards se han hecho con los ticks reales de FPTrading.</p></article>
+          <article class="tile"><h3 data-i18n="brk1_t">Probado con sus datos</h3><p data-i18n="brk1_d">Las optimizaciones y forwards se han hecho con los ticks reales de FPTrading. En brokers con más spread el resultado puede ser distinto.</p></article>
           <article class="tile"><h3 data-i18n="brk2_t">Sin trabas al algotrading</h3><p data-i18n="brk2_d">MetaTrader 5 con cuentas que permiten EAs, cobertura y operativa intradía.</p></article>
           <article class="tile"><h3 data-i18n="brk3_t">Depósito accesible</h3><p data-i18n="brk3_d">Cuentas desde $100 y lotes de 0.01 para empezar con calma.</p></article>
           <article class="tile"><h3 data-i18n="brk4_t">Tu dinero es tuyo</h3><p data-i18n="brk4_d">El depósito no es un pago: es tu capital de trading y puedes retirarlo.</p></article>
@@ -766,7 +766,6 @@
         <div class="fpt-banners">
           <a href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored"><img src="/img/fpt/tighter-spreads-es.jpg" data-src-en="/img/fpt/tighter-spreads-en.jpg" alt="FP Trading: spreads más ajustados" data-alt-en="FP Trading: tighter spreads" width="1200" height="628" loading="lazy"></a>
           <a href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored"><img src="/img/fpt/zero-commission-es.jpg" data-src-en="/img/fpt/zero-commission-en.jpg" alt="FP Trading: comisión cero" data-alt-en="FP Trading: zero commission" width="1200" height="628" loading="lazy"></a>
-          <a href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored"><img src="/img/fpt/cma-license-en.jpg" alt="FP Trading regulated under CMA license" width="1200" height="628" loading="lazy"></a>
         </div>
         <div class="tc-note"><span class="tc-badge">TC</span><div><h3 data-i18n="brk_tc_t">Investigación de Trading Central incluida</h3><p data-i18n="brk_tc_d">Los clientes de FPTrading tienen en su portal las herramientas de Trading Central: Technical Views (niveles y tendencia), Featured Ideas (ideas de trading), Technical Insight (patrones), calendario económico Economic Insight y el plugin para MT5 que muestra el análisis en tu gráfico.</p></div></div>
         <div class="center"><a class="btn btn-cyan" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored"><span data-i18n="brk_btn">Abrir cuenta FPTrading →</span></a></div>
@@ -786,7 +785,7 @@
           <details><summary data-i18n="faq_q8">¿Cómo funciona la licencia?</summary><p data-i18n="faq_a8">Cada clave activa un EA en un número de cuenta MT5 concreto, en cualquier broker. En cuentas FPTrading los EAs funcionan sin clave y en el probador de estrategias funcionan siempre, para que puedas probarlos. Si cambias de cuenta, escríbenos y te damos una clave nueva.</p></details>
           <details><summary data-i18n="faq_q9">¿En qué redes puedo pagar?</summary><p data-i18n="faq_a9">USDT y USDC en las redes que muestra la pasarela de pago al pagar (por ejemplo TRON, Ethereum, BNB Chain o Solana). Elige siempre la misma red en tu wallet que en la pantalla de pago: un envío por la red equivocada puede perderse.</p></details>
           <details><summary data-i18n="faq_q10">¿Y si no puedo pagar con USDT o USDC?</summary><p data-i18n="faq_a10">Escríbenos por Telegram (botón azul de la esquina) y te proponemos otra forma de pago. El resto del proceso es igual: nos das tu número de cuenta MT5 y te enviamos el EA con tu clave de licencia.</p></details>
-          <details><summary data-i18n="faq_q3">¿Funcionan con otros brokers?</summary><p data-i18n="faq_a3">La licencia individual funciona con cualquier broker MT5. Ten en cuenta que los parámetros están optimizados con datos de FPTrading: con otro broker conviene revisar spread y horarios.</p></details>
+          <details><summary data-i18n="faq_q3">¿Funcionan con otros brokers?</summary><p data-i18n="faq_a3">La licencia individual funciona con cualquier broker MT5, pero los parámetros están optimizados con datos de FPTrading (spread del oro de unos 20 puntos) y el resultado cambia con el spread de cada broker. En nuestra prueba del 1 al 27 de noviembre de 2026, Trend Jury ganó en FPTrading y perdió en FXIFY y FTMO, y en FTMO (spread medio de 39 puntos) Breakout Rider y Angle Shift no llegaron a operar con su filtro de spread estándar. Para cuentas de fondeo incluimos presets prop (filtro de spread 60, pérdida diaria máxima 2%).</p></details>
           <details><summary data-i18n="faq_q4">¿Qué capital necesito?</summary><p data-i18n="faq_a4">FPTrading permite abrir cuenta desde $100, pero en oro el lote mínimo (0.01) ya arriesga unos $6–8 por operación con los stops de estos EAs. Para usar el riesgo por defecto (0,3% por operación) recomendamos unos $3.000 por EA; con menos capital el riesgo real de cada operación será mayor que el configurado (o el EA la omitirá). Desde la versión 1.20 se incluyen ajustes para cuentas pequeñas: Trend Jury, Breakout Rider e Ice Cross desde 500 USD y Angle Shift desde 1.000 USD, al 1% de riesgo y sin que el lote mínimo arriesgue nunca más del 2% de la cuenta.</p></details>
           <details><summary data-i18n="faq_q5">¿Necesito un VPS?</summary><p data-i18n="faq_a5">Es muy recomendable: los EAs solo operan mientras MT5 está abierto y conectado. Un VPS cerca del servidor del broker lo mantiene 24/5.</p></details>
           <details><summary data-i18n="faq_q6">¿Están garantizados los resultados?</summary><p data-i18n="faq_a6">No. Ningún EA puede garantizar beneficios. Publicamos cómo los validamos y te enseñamos los informes de backtest, pero el rendimiento pasado no asegura el futuro y puedes perder dinero.</p></details>
@@ -842,7 +841,7 @@
   </div>
 
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
-  <script src="/translations.js?v=10" defer></script>
+  <script src="/translations.js?v=11" defer></script>
   <script src="/script.js?v=8" defer></script>
   <a class="tgjoin" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Canal de señales de oro en Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span class="tj-live"></span><span class="tj-t" data-i18n="tgjoin">Señales de oro gratis<small> · en directo</small></span></a>
 </body>
