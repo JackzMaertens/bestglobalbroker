@@ -99,3 +99,17 @@ figure img { display: block; width: 100%; height: auto; border-radius: var(--rad
 @media (max-width: 560px) { .sched thead th:last-child, .sched td:last-child { display: none; } }
 .live-note { margin-top: 18px; padding: 14px 16px; border-left: 3px solid var(--up, #00ff9c); background: rgba(0,255,156,.05); border-radius: 0 10px 10px 0; color: #b9dbe8; }
 .live-note a { color: #7fe9ff; }
+
+/* share bar + affiliate box (Nov 2026) */
+.sharebar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0 6px; }
+.sharebar .sh-l { font: 600 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.sharebar .sh { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--panel); color: var(--text); font-size: 13px; font-weight: 600; text-decoration: none; transition: border-color .2s, transform .2s; }
+.sharebar .sh:hover { border-color: var(--cyan); transform: translateY(-1px); }
+.sharebar .sh svg { width: 15px; height: 15px; fill: currentColor; }
+.sharebar .sh-x { background: #000; border-color: #2a2f36; color: #fff; }
+@media (max-width: 520px) { .sharebar .sh span { display: none; } .sharebar .sh { padding: 0 11px; } }
+.affbox { margin-top: 48px; padding: 28px; border: 1px solid var(--line-2); border-left: 4px solid var(--cyan); border-radius: var(--radius); background: linear-gradient(180deg, var(--head), var(--panel)); }
+.affbox h2 { font-size: clamp(21px, 2.6vw, 26px); margin-bottom: 10px; }
+.affbox p { color: var(--muted); }
+.affbox .cta-row { margin: 18px 0 12px; }
+.affbox .fine { font-size: 12.5px; text-align: left; }
