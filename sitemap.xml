@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://bestglobalbroker.com/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/"/>
@@ -88,7 +88,7 @@
   </url>
   <url>
     <loc>https://bestglobalbroker.com/en/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/"/>
@@ -279,5 +279,21 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/oro-xauusd-niveles-semana-30-noviembre-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-xauusd-levels-week-30-november-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/oro-xauusd-niveles-semana-30-noviembre-2026/"/>
+  </url>
+  <url>
+    <loc>https://bestglobalbroker.com/blog/gestion-riesgo-oro-ea-03-por-operacion/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/gestion-riesgo-oro-ea-03-por-operacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-ea-risk-management-03-per-trade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/gestion-riesgo-oro-ea-03-por-operacion/"/>
+  </url>
+  <url>
+    <loc>https://bestglobalbroker.com/en/blog/gold-ea-risk-management-03-per-trade/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/gestion-riesgo-oro-ea-03-por-operacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-ea-risk-management-03-per-trade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/gestion-riesgo-oro-ea-03-por-operacion/"/>
   </url>
 </urlset>

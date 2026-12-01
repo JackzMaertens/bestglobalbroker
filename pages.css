@@ -122,3 +122,9 @@ figure img { display: block; width: 100%; height: auto; border-radius: var(--rad
 .lvtab td:last-child { font-family: "JetBrains Mono", monospace; font-weight: 700; text-align: right; }
 .lvtab .lv-res td:last-child { color: #14f5a5; } .lvtab .lv-sup td:last-child { color: #eb465f; }
 .lvtab .lv-piv td:last-child { color: #fed36d; } .lvtab .lv-piv td { background: rgba(254,211,109,.06); }
+
+.rktab { max-width: 640px; }
+.rktab td, .rktab th { text-align: right; }
+.rktab td:first-child, .rktab th:first-child { text-align: left; font-family: inherit; }
+.rktab td { font-family: "JetBrains Mono", monospace; font-weight: 700; }
+.rktab td:nth-child(2) { color: #14f5a5; } .rktab td:nth-child(3) { color: #fed36d; } .rktab td:nth-child(4) { color: #eb465f; }
