@@ -128,3 +128,8 @@ figure img { display: block; width: 100%; height: auto; border-radius: var(--rad
 .rktab td:first-child, .rktab th:first-child { text-align: left; font-family: inherit; }
 .rktab td { font-family: "JetBrains Mono", monospace; font-weight: 700; }
 .rktab td:nth-child(2) { color: #14f5a5; } .rktab td:nth-child(3) { color: #fed36d; } .rktab td:nth-child(4) { color: #eb465f; }
+
+.pg-disc{margin:14px 0 0;padding:10px 14px;border-left:3px solid #FED36D;background:rgba(254,211,109,.06);color:#96AAB4;font-size:.82rem;line-height:1.5;border-radius:0 8px 8px 0}
+.pg-disc a{color:#FED36D}
+.vfig{margin:22px 0;padding:16px 14px 10px;background:#060C12;border:1px solid rgba(150,170,180,.15);border-radius:12px}
+.vfig figcaption{margin-top:8px;color:#96AAB4;font-size:.8rem;line-height:1.45}
