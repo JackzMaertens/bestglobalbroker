@@ -38,12 +38,17 @@
     renderPanel(current, true);
   }
   function initialLang() {
+    // Each language has its own static page: / (es) and /en/ (en). Old ?lang=en links go to /en/.
+    var page = (document.documentElement.lang || "es").slice(0, 2) === "en" ? "en" : "es";
     var q = /[?&]lang=(es|en)/.exec(location.search);
-    if (q) return q[1];
-    var s = store("bgb_lang");
-    if (s === "es" || s === "en") return s;
-    var n = (navigator.language || "es").toLowerCase();
-    return n.indexOf("es") === 0 ? "es" : (n.indexOf("en") === 0 ? "en" : "es");
+    if (q && q[1] !== page) { location.replace(q[1] === "en" ? "/en/" : "/"); }
+    return page;
+  }
+  function goLang(l) {
+    var page = (document.documentElement.lang || "es").slice(0, 2) === "en" ? "en" : "es";
+    if (l === page) return;
+    store("bgb_lang", l);
+    location.href = (l === "en" ? "/en/" : "/") + location.hash;
   }
 
   /* ---------------- demo panel (sample values, same layout as the real EA panels) */
@@ -151,8 +156,8 @@
   /* ---------------- boot */
   document.addEventListener("DOMContentLoaded", function () {
     setLang(initialLang());
-    $("#lang-es") && $("#lang-es").addEventListener("click", function () { setLang("es"); });
-    $("#lang-en") && $("#lang-en").addEventListener("click", function () { setLang("en"); });
+    $("#lang-es") && $("#lang-es").addEventListener("click", function () { goLang("es"); });
+    $("#lang-en") && $("#lang-en").addEventListener("click", function () { goLang("en"); });
 
     // mobile menu
     var burger = $("#burger"), links = $("#navlinks");

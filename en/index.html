@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<title>Gold EAs for MetaTrader 5 (XAUUSD) · JAIAK</title>
+<meta content="Four MT5 Expert Advisors for gold (XAUUSD), tested on real ticks. Free with an FP Trading account or $49 one-off. Verified results on Myfxbook." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#060c12" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="JAIAK Trading" name="author"/>
+<link href="https://bestglobalbroker.com/en/" rel="canonical"/>
+<link href="https://bestglobalbroker.com/" hreflang="es" rel="alternate"/>
+<link href="https://bestglobalbroker.com/en/" hreflang="en" rel="alternate"/>
+<link href="https://bestglobalbroker.com/" hreflang="x-default" rel="alternate"/>
+<link href="https://bestglobalbroker.com/mx/" hreflang="es-MX" rel="alternate"/>
+<link href="https://bestglobalbroker.com/co/" hreflang="es-CO" rel="alternate"/>
+<link href="https://bestglobalbroker.com/ar/" hreflang="es-AR" rel="alternate"/>
+<link href="https://bestglobalbroker.com/cl/" hreflang="es-CL" rel="alternate"/>
+<link href="https://bestglobalbroker.com/pe/" hreflang="es-PE" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="https://bestglobalbroker.com/en/" property="og:url"/>
+<meta content="BestGlobalBroker.com" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="es_ES" property="og:locale:alternate"/>
+<meta content="JAIAK · 4 MT5 Expert Advisors for gold" property="og:title"/>
+<meta content="TREND JURY, ANGLE SHIFT, BREAKOUT RIDER and ICE CROSS. Tested on real ticks. Pay in USDT or USDC." property="og:description"/>
+<meta content="https://bestglobalbroker.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="JAIAK Expert Advisors for MetaTrader 5" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="JAIAK · 4 MT5 Expert Advisors for gold" name="twitter:title"/>
+<meta content="Four XAUUSD strategies that run side by side. Tested on real ticks." name="twitter:description"/>
+<meta content="https://bestglobalbroker.com/og-image.png" name="twitter:image"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="/style.css?v=13" rel="stylesheet"/>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://bestglobalbroker.com/#org",
+   "name": "BestGlobalBroker.com",
+   "url": "https://bestglobalbroker.com/",
+   "logo": "https://bestglobalbroker.com/apple-touch-icon.png",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+34-620-98-70-16",
+    "contactType": "customer support",
+    "availableLanguage": [
+     "es",
+     "en"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://bestglobalbroker.com/#site",
+   "url": "https://bestglobalbroker.com/",
+   "name": "BestGlobalBroker.com",
+   "inLanguage": [
+    "es",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://bestglobalbroker.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Trend Jury V1",
+   "alternateName": "JAIAK TREND JURY V1 Expert Advisor",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows (MetaTrader 5)",
+   "description": "A jury of four indicators (Parabolic SAR, ADX, ATR and Stochastic) votes on every entry. It only trades when the majority backs the trend and lets profits run with a PSAR trailing stop.",
+   "softwareVersion": "1.0",
+   "url": "https://bestglobalbroker.com/en/ea/trend-jury/",
+   "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://bestglobalbroker.com/#ea-jury"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "JAIAK Trading"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Trend Jury Signals",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows (MetaTrader 5)",
+   "description": "PSAR · ADX · ATR · Stochastic jury: all four must vote the same way.",
+   "url": "https://www.mql5.com/en/market/product/210486",
+   "image": "https://bestglobalbroker.com/img/ind/trend-jury-signals.webp",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.mql5.com/en/market/product/210486"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "JAIAK Trading"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Angle Shift V1",
+   "alternateName": "JAIAK ANGLE SHIFT V1 Expert Advisor",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows (MetaTrader 5)",
+   "description": "Measures the slope of price in degrees, normalised by volatility. When the angle breaks the threshold it enters with the momentum, filtered by a slow EMA and by the efficiency ratio of the move.",
+   "softwareVersion": "1.0",
+   "url": "https://bestglobalbroker.com/en/ea/angle-shift/",
+   "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://bestglobalbroker.com/#ea-angle"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "JAIAK Trading"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Angle Shift Signals",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows (MetaTrader 5)",
+   "description": "Price angle in ATR units turning steep in the direction of the EMA 110.",
+   "url": "https://www.mql5.com/en/market/product/210480",
+   "image": "https://bestglobalbroker.com/img/ind/angle-shift-signals.webp",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.mql5.com/en/market/product/210480"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "JAIAK Trading"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Breakout Rider V1",
+   "alternateName": "JAIAK BREAKOUT RIDER V1 Expert Advisor",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows (MetaTrader 5)",
+   "description": "Combines an ATR trailing stop that detects trend flips with range breakouts, an EMA cloud and a six-vote filter (RSI, ADX, MACD, volume…). Optionally requires the same bias on M15, H1 and H4.",
+   "softwareVersion": "1.0",
+   "url": "https://bestglobalbroker.com/en/ea/breakout-rider/",
+   "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://bestglobalbroker.com/#ea-rider"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "JAIAK Trading"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Breakout Rider Signals",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows (MetaTrader 5)",
+   "description": "ATR trail flip with the EMA 21/34 cloud and a 6-filter vote.",
+   "url": "https://www.mql5.com/en/market/product/210481",
+   "image": "https://bestglobalbroker.com/img/ind/breakout-rider-signals.webp",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.mql5.com/en/market/product/210481"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "JAIAK Trading"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Ice Cross V1",
+   "alternateName": "JAIAK ICE CROSS V1 Expert Advisor",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows (MetaTrader 5)",
+   "description": "The classic moving-average cross, done properly: fast and slow EMA with a trend filter, minimum ADX strength and minimum ATR separation to avoid the false crosses of ranging markets.",
+   "softwareVersion": "1.0",
+   "url": "https://bestglobalbroker.com/en/ea/ice-cross/",
+   "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://bestglobalbroker.com/#ea-ice"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "JAIAK Trading"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Ice Cross Signals",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows (MetaTrader 5)",
+   "description": "EMA 14/38 cross with EMA 50 trend, ADX ≥ 30 and minimum separation.",
+   "url": "https://www.mql5.com/en/market/product/210397",
+   "image": "https://bestglobalbroker.com/img/ind/ice-cross-signals.webp",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.mql5.com/en/market/product/210397"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "JAIAK Trading"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I run all four EAs at once?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Each one has its own magic number and only manages its own trades. The usual setup is one XAUUSD chart per EA (M1 for TREND JURY, BREAKOUT RIDER and ICE CROSS; M5 for ANGLE SHIFT)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get the files?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You pay in USDT or USDC from the \"Buy\" button and send us the payment ID with your MT5 account number in the form. We email you a private link with the .ex5, its .set file and your licence key. With the FPTrading option we send you the files as soon as we verify your account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does the licence work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each key activates one EA on one specific MT5 account number, on any broker. On FPTrading accounts the EAs work without a key, and in the Strategy Tester they always work so you can test them. If you change account, write to us and we'll give you a new key."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which networks can I pay on?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "USDT and USDC on the networks shown by the payment gateway at checkout (for example TRON, Ethereum, BNB Chain or Solana). Always choose the same network in your wallet as on the payment screen: a transfer on the wrong network can be lost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I can't pay with USDT or USDC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Message us on Telegram (the blue button in the corner) and we will offer you another payment method. The rest is the same: you give us your MT5 account number and we send you the EA with your licence key."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do they work with other brokers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The individual licence works with any MT5 broker, but the parameters are optimised on FPTrading data (gold spread around 20 points) and results change with each broker's spread. In our 1-27 November 2026 test, Trend Jury made money on FPTrading and lost on FXIFY and FTMO, and on FTMO (median spread 39 points) Breakout Rider and Angle Shift never traded with their standard spread filter. For prop-firm accounts we include prop presets (spread filter 60, 2% max daily loss)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much capital do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "FPTrading lets you open an account from $100, but on gold the minimum lot (0.01) already risks about $6–8 per trade with these EAs' stops. To use the default risk (0.3% per trade) we recommend about $3,000 per EA; with less capital the real risk per trade will be higher than configured (or the EA will skip the trade). Since version 1.20 the EAs include small-account settings: Trend Jury, Breakout Rider and Ice Cross from 500 USD and Angle Shift from 1,000 USD, at 1% risk, and the minimum lot never risks more than 2% of the account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a VPS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Highly recommended: the EAs only trade while MT5 is open and connected. A VPS close to the broker's server keeps it running 24/5."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are results guaranteed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. No EA can guarantee profits. We publish how we validate them and show you the backtest reports, but past performance does not guarantee the future and you can lose money."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What about updates?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Improvements within V1 (V1.1, V1.2…) are free for existing owners. We will email you when a new one is out."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="annbar">
+<a href="#eas">
+<span class="pill"><i class="dot"></i><span data-i18n="ann_live">NEW</span></span>
+<span class="ann-text" data-i18n="ann_text">JAIAK V1 launch: 4 Expert Advisors for gold (XAUUSD), validated on real ticks</span>
+<span class="ann-cta" data-i18n="ann_cta">See the EAs →</span>
+</a>
+</div>
+<header class="nav" id="top">
+<div class="wrap nav-in">
+<a aria-label="BestGlobalBroker.com" class="brand" href="/">
+<svg aria-hidden="true" class="brand-ic" viewbox="0 0 32 32"><rect height="30" rx="8" width="30" x="1" y="1"></rect><path d="M7 22 L13 15 L18 18 L25 9"></path><circle cx="25" cy="9" r="2.4"></circle></svg>
+<span class="brand-tx">BestGlobal<b>Broker</b></span>
+</a>
+<nav aria-label="Principal" class="links" id="navlinks">
+<a data-i18n="nav_eas" href="#eas">EAs</a>
+<a data-i18n="nav_ind" href="#indicadores">Indicators</a>
+<a data-i18n="nav_team" href="#equipo">How they work</a>
+<a data-i18n="nav_valid" href="#validacion">Validation</a>
+<a data-i18n="nav_pricing" href="#precios">Pricing</a>
+<a data-i18n="nav_download" href="#descarga">Download</a>
+<a data-i18n="nav_faq" href="#faq">FAQ</a>
+<a data-href-en="/en/blog/" data-href-es="/blog/" data-i18n="nav_blog" href="/en/blog/">Blog</a>
+</nav>
+<div class="nav-r">
+<div aria-label="Idioma / Language" class="lang" role="group">
+<button aria-pressed="false" class="" id="lang-es" type="button">ES</button>
+<button aria-pressed="true" class="on" id="lang-en" type="button">EN</button>
+</div>
+<a class="btn btn-cyan btn-sm hide-sm" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank"><span data-i18n="nav_btn">Open FPTrading account</span></a>
+<button aria-controls="navlinks" aria-expanded="false" class="burger" id="burger" type="button"><span class="sr" data-i18n="nav_menu">Menu</span><i></i><i></i><i></i></button>
+</div>
+</div>
+</header>
+<main id="main">
+<!-- HERO -->
+<section class="hero">
+<div aria-hidden="true" class="grid-bg"></div>
+<div class="wrap hero-in">
+<div class="hero-copy">
+<div class="eyebrow" data-i18n="hero_eyebrow">JAIAK V1 · METATRADER 5 · XAUUSD</div>
+<h1><span data-i18n="hero_t1">Four algorithms for gold.</span> <span class="glow" data-i18n="hero_t2">One family.</span></h1>
+<p class="lead" data-i18n="hero_lead">Expert Advisors for MetaTrader 5 built to trade <b>XAUUSD in parallel</b>, each with its own strategy, its own magic number and the same risk management. One-time payment, downloadable .ex5 files and on-chart panels that show you what the EA is thinking at every moment.</p>
+<div class="cta-row">
+<a class="btn btn-cyan" href="#eas"><span data-i18n="hero_cta1">See the 4 EAs</span> →</a>
+<a class="btn btn-ghost" href="#precios"><span data-i18n="hero_cta2">Free with FPTrading</span></a>
+</div>
+<a class="hero-live" href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank"><span class="live-dot"></span><svg aria-hidden="true" height="16" viewbox="0 0 24 24" width="16"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="currentColor"></path></svg><span data-i18n="hero_live">Live signals on Telegram</span> <b>@jaiakgoldsignals</b></a>
+<p class="sub" data-i18n="hero_sub">Lifetime licence · Pay in USDT or USDC · Telegram support</p>
+<ul class="facts">
+<li><b data-i18n="fact1_v">4</b><span data-i18n="fact1_l">V1 EAs</span></li>
+<li><b data-i18n="fact2_v">XAUUSD</b><span data-i18n="fact2_l">M1 · M5</span></li>
+<li><b data-i18n="fact3_v">100%</b><span data-i18n="fact3_l">real ticks in testing</span></li>
+<li><b data-i18n="fact4_v">$0</b><span data-i18n="fact4_l">monthly fees</span></li>
+</ul>
+</div>
+<figure class="hero-art">
+<div class="stage">
+<div aria-hidden="true" class="chart">
+<canvas height="460" id="hero-chart" width="560"></canvas>
+</div>
+<div aria-hidden="true" class="jp" id="jp-demo">
+<div class="jp-head"><i class="jp-acc"></i>
+<div class="jp-t"><b class="jp-brand">JAIAK</b><span class="jp-name">TREND JURY</span><em class="jp-v">V1</em></div>
+<div class="jp-sub"><span class="jp-sym">XAUUSD   M1</span><span class="jp-st">ACTIVE</span></div>
+</div>
+<div class="jp-hero"><span class="jp-h1">WAITING</span><span class="jp-h2">3/4 votes</span></div>
+<div class="jp-body" id="jp-rows"></div>
+<div class="jp-btns"><span>STOP</span><span>RESET</span><span>CLOSE ALL</span></div>
+</div>
+</div>
+<div aria-label="EA" class="jp-tabs" id="jp-tabs" role="tablist">
+<button class="on" data-ea="0" type="button">TREND JURY</button>
+<button data-ea="1" type="button">ANGLE SHIFT</button>
+<button data-ea="2" type="button">BREAKOUT RIDER</button>
+<button data-ea="3" type="button">ICE CROSS</button>
+</div>
+<figcaption data-i18n="panel_caption">Sample view of the panel each EA draws on your chart</figcaption>
+</figure>
+</div>
+</section>
+<!-- CATALOG -->
+<section class="sec" id="eas">
+<div class="wrap">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="eas_eyebrow">V1 CATALOGUE</div>
+<h2 data-i18n="eas_title">The 4 JAIAK Expert Advisors</h2>
+<p data-i18n="eas_desc">Each EA attacks gold from a different angle. Use them on their own or all four at once on the same account.</p>
+</header>
+<div class="cards">
+<article class="card acc-jury reveal" id="ea-jury">
+<div class="card-top">
+<span aria-hidden="true" class="card-ic">⚖</span>
+<div>
+<div class="card-brand">JAIAK <em>V1</em></div>
+<h3 data-i18n="ea1_name">TREND JURY</h3>
+<div class="card-tag" data-i18n="ea1_tag">Vote-based trend follower</div>
+</div>
+</div>
+<p data-i18n="ea1_desc">A jury of four indicators (Parabolic SAR, ADX, ATR and Stochastic) votes on every entry. It only trades when the majority backs the trend and lets profits run with a PSAR trailing stop.</p>
+<a class="card-more" data-href-en="/en/ea/trend-jury/" data-href-es="/ea/trend-jury/" href="/en/ea/trend-jury/"><span data-i18n="btn_more">Details and backtest →</span></a>
+<ul class="ticks">
+<li data-i18n="ea1_f1">PSAR · ADX · ATR · Stochastic vote with a configurable minimum</li><li data-i18n="ea1_f2">ATR-based initial stop with a maximum-points cap</li>
+<li data-i18n="ea1_f3">50% partial close, break-even and PSAR trailing</li><li data-i18n="ea1_f4">Daily loss and consecutive-loss limits</li>
+</ul>
+<dl class="specs">
+<div><dt data-i18n="spec_symbol">Symbol</dt><dd>XAUUSD</dd></div>
+<div><dt data-i18n="spec_tf">Timeframe</dt><dd>M1</dd></div>
+<div><dt data-i18n="spec_style">Style</dt><dd data-i18n="ea1_style">Trend</dd></div>
+<div><dt data-i18n="spec_risk">Risk</dt><dd>0.30%</dd></div>
+</dl>
+<div class="card-act">
+<a class="btn btn-acc btn-sm" data-buy="jury" href="#solicitud"><span data-i18n="btn_buy">Buy · $49</span></a>
+<a class="btn btn-ghost btn-sm" href="#precios"><span data-i18n="btn_free">Free with FPTrading</span></a>
+<a class="btn btn-mql5 btn-sm" href="https://www.mql5.com/en/market/product/209857" rel="noopener" target="_blank"><span data-i18n="btn_mql5">Also on MQL5 Market</span></a>
+</div>
+</article>
+<article class="card acc-angle reveal" id="ea-angle">
+<div class="card-top">
+<span aria-hidden="true" class="card-ic">∠</span>
+<div>
+<div class="card-brand">JAIAK <em>V1</em></div>
+<h3 data-i18n="ea2_name">ANGLE SHIFT</h3>
+<div class="card-tag" data-i18n="ea2_tag">Slope-angle momentum</div>
+</div>
+</div>
+<p data-i18n="ea2_desc">Measures the slope of price in degrees, normalised by volatility. When the angle breaks the threshold it enters with the momentum, filtered by a slow EMA and by the efficiency ratio of the move.</p>
+<a class="card-more" data-href-en="/en/ea/angle-shift/" data-href-es="/ea/angle-shift/" href="/en/ea/angle-shift/"><span data-i18n="btn_more">Details and backtest →</span></a>
+<ul class="ticks">
+<li data-i18n="ea2_f1">Live angle reading with an on-chart gauge</li><li data-i18n="ea2_f2">Momentum, reversion or automatic (efficiency) mode</li>
+<li data-i18n="ea2_f3">R-based management: partial, locked break-even and trailing</li><li data-i18n="ea2_f4">Real per-trade statistics (R won/lost)</li>
+</ul>
+<dl class="specs">
+<div><dt data-i18n="spec_symbol">Symbol</dt><dd>XAUUSD</dd></div>
+<div><dt data-i18n="spec_tf">Timeframe</dt><dd>M5</dd></div>
+<div><dt data-i18n="spec_style">Style</dt><dd data-i18n="ea2_style">Momentum</dd></div>
+<div><dt data-i18n="spec_risk">Risk</dt><dd>0.30%</dd></div>
+</dl>
+<div class="card-act">
+<a class="btn btn-acc btn-sm" data-buy="angle" href="#solicitud"><span data-i18n="btn_buy">Buy · $49</span></a>
+<a class="btn btn-ghost btn-sm" href="#precios"><span data-i18n="btn_free">Free with FPTrading</span></a>
+<a class="btn btn-mql5 btn-sm" href="https://www.mql5.com/en/market/product/209859" rel="noopener" target="_blank"><span data-i18n="btn_mql5">Also on MQL5 Market</span></a>
+</div>
+</article>
+<article class="card acc-rider reveal" id="ea-rider">
+<div class="card-top">
+<span aria-hidden="true" class="card-ic">⇗</span>
+<div>
+<div class="card-brand">JAIAK <em>V1</em></div>
+<h3 data-i18n="ea3_name">BREAKOUT RIDER</h3>
+<div class="card-tag" data-i18n="ea3_tag">Trend flips and breakouts</div>
+</div>
+</div>
+<p data-i18n="ea3_desc">Combines an ATR trailing stop that detects trend flips with range breakouts, an EMA cloud and a six-vote filter (RSI, ADX, MACD, volume…). Optionally requires the same bias on M15, H1 and H4.</p>
+<a class="card-more" data-href-en="/en/ea/breakout-rider/" data-href-es="/ea/breakout-rider/" href="/en/ea/breakout-rider/"><span data-i18n="btn_more">Details and backtest →</span></a>
+<ul class="ticks">
+<li data-i18n="ea3_f1">Trend-flip, breakout or both as signal</li><li data-i18n="ea3_f2">Volume profile (POC, VAH, VAL) and London / New York sessions</li>
+<li data-i18n="ea3_f3">Break-even, partial close and news filter</li><li data-i18n="ea3_f4">Pause after a losing streak and cooldown after a loss</li>
+</ul>
+<dl class="specs">
+<div><dt data-i18n="spec_symbol">Symbol</dt><dd>XAUUSD</dd></div>
+<div><dt data-i18n="spec_tf">Timeframe</dt><dd>M1</dd></div>
+<div><dt data-i18n="spec_style">Style</dt><dd data-i18n="ea3_style">Breakout</dd></div>
+<div><dt data-i18n="spec_risk">Risk</dt><dd>0.30%</dd></div>
+</dl>
+<div class="card-act">
+<a class="btn btn-acc btn-sm" data-buy="rider" href="#solicitud"><span data-i18n="btn_buy">Buy · $49</span></a>
+<a class="btn btn-ghost btn-sm" href="#precios"><span data-i18n="btn_free">Free with FPTrading</span></a>
+<a class="btn btn-mql5 btn-sm" href="https://www.mql5.com/en/market/product/209860" rel="noopener" target="_blank"><span data-i18n="btn_mql5">Also on MQL5 Market</span></a>
+</div>
+</article>
+<article class="card acc-ice reveal" id="ea-ice">
+<div class="card-top">
+<span aria-hidden="true" class="card-ic">✕</span>
+<div>
+<div class="card-brand">JAIAK <em>V1</em></div>
+<h3 data-i18n="ea4_name">ICE CROSS</h3>
+<div class="card-tag" data-i18n="ea4_tag">Filtered EMA crossover</div>
+</div>
+</div>
+<p data-i18n="ea4_desc">The classic moving-average cross, done properly: fast and slow EMA with a trend filter, minimum ADX strength and minimum ATR separation to avoid the false crosses of ranging markets.</p>
+<a class="card-more" data-href-en="/en/ea/ice-cross/" data-href-es="/ea/ice-cross/" href="/en/ea/ice-cross/"><span data-i18n="btn_more">Details and backtest →</span></a>
+<ul class="ticks">
+<li data-i18n="ea4_f1">Trend EMA, ADX and separation filters</li><li data-i18n="ea4_f2">ATR stop and target with risk as % of balance</li>
+<li data-i18n="ea4_f3">Protective break-even, partial close and ATR trailing</li><li data-i18n="ea4_f4">Daily guards: max loss, losing streak and cooldown</li>
+</ul>
+<dl class="specs">
+<div><dt data-i18n="spec_symbol">Symbol</dt><dd>XAUUSD</dd></div>
+<div><dt data-i18n="spec_tf">Timeframe</dt><dd>M1</dd></div>
+<div><dt data-i18n="spec_style">Style</dt><dd data-i18n="ea4_style">Crossover</dd></div>
+<div><dt data-i18n="spec_risk">Risk</dt><dd>0.30%</dd></div>
+</dl>
+<div class="card-act">
+<a class="btn btn-acc btn-sm" data-buy="ice" href="#solicitud"><span data-i18n="btn_buy">Buy · $49</span></a>
+<a class="btn btn-ghost btn-sm" href="#precios"><span data-i18n="btn_free">Free with FPTrading</span></a>
+<a class="btn btn-mql5 btn-sm" href="https://www.mql5.com/en/market/product/209861" rel="noopener" target="_blank"><span data-i18n="btn_mql5">Also on MQL5 Market</span></a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- FREE INDICATORS -->
+<section class="sec alt" id="indicadores">
+<div class="wrap">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="ind_eyebrow">FREE · MQL5 MARKET</div>
+<h2 data-i18n="ind_title">Each EA's signals, free on your chart</h2>
+<p data-i18n="ind_desc">Four free MetaTrader 5 indicators that draw the entries of each JAIAK strategy with its stop and target. They don't trade for you: they show where the EA would enter so you can check it before automating it.</p>
+</header>
+<ul class="ind-ticks">
+<li data-i18n="ind_f1">Closed-candle signals: no repaint</li><li data-i18n="ind_f2">Stop and target drawn at every signal</li><li data-i18n="ind_f3">Popup, sound, push and e-mail alerts</li>
+</ul>
+<div class="inds">
+<article class="ind acc-jury reveal" id="ind-jury">
+<a class="ind-img" href="https://www.mql5.com/en/market/product/210486" rel="noopener" target="_blank"><img alt="JAIAK TREND JURY Signals · XAUUSD" height="675" loading="lazy" src="/img/ind/trend-jury-signals.webp" width="1200"/></a>
+<div class="ind-b">
+<h3>TREND JURY <em>SIGNALS</em></h3>
+<p data-i18n="ind1_d">PSAR · ADX · ATR · Stochastic jury: all four must vote the same way.</p>
+<div class="ind-act">
+<a class="btn btn-acc btn-sm" href="https://www.mql5.com/en/market/product/210486" rel="noopener" target="_blank"><span data-i18n="ind_btn">Free download on MQL5</span></a>
+<a class="ind-ea" data-href-en="/en/ea/trend-jury/" data-href-es="/ea/trend-jury/" href="/en/ea/trend-jury/"><span data-i18n="ind_ea">See the EA</span> →</a>
+</div>
+</div>
+</article>
+<article class="ind acc-angle reveal" id="ind-angle">
+<a class="ind-img" href="https://www.mql5.com/en/market/product/210480" rel="noopener" target="_blank"><img alt="JAIAK ANGLE SHIFT Signals · XAUUSD" height="675" loading="lazy" src="/img/ind/angle-shift-signals.webp" width="1200"/></a>
+<div class="ind-b">
+<h3>ANGLE SHIFT <em>SIGNALS</em></h3>
+<p data-i18n="ind2_d">Price angle in ATR units turning steep in the direction of the EMA 110.</p>
+<div class="ind-act">
+<a class="btn btn-acc btn-sm" href="https://www.mql5.com/en/market/product/210480" rel="noopener" target="_blank"><span data-i18n="ind_btn">Free download on MQL5</span></a>
+<a class="ind-ea" data-href-en="/en/ea/angle-shift/" data-href-es="/ea/angle-shift/" href="/en/ea/angle-shift/"><span data-i18n="ind_ea">See the EA</span> →</a>
+</div>
+</div>
+</article>
+<article class="ind acc-rider reveal" id="ind-rider">
+<a class="ind-img" href="https://www.mql5.com/en/market/product/210481" rel="noopener" target="_blank"><img alt="JAIAK BREAKOUT RIDER Signals · XAUUSD" height="675" loading="lazy" src="/img/ind/breakout-rider-signals.webp" width="1200"/></a>
+<div class="ind-b">
+<h3>BREAKOUT RIDER <em>SIGNALS</em></h3>
+<p data-i18n="ind3_d">ATR trail flip with the EMA 21/34 cloud and a 6-filter vote.</p>
+<div class="ind-act">
+<a class="btn btn-acc btn-sm" href="https://www.mql5.com/en/market/product/210481" rel="noopener" target="_blank"><span data-i18n="ind_btn">Free download on MQL5</span></a>
+<a class="ind-ea" data-href-en="/en/ea/breakout-rider/" data-href-es="/ea/breakout-rider/" href="/en/ea/breakout-rider/"><span data-i18n="ind_ea">See the EA</span> →</a>
+</div>
+</div>
+</article>
+<article class="ind acc-ice reveal" id="ind-ice">
+<a class="ind-img" href="https://www.mql5.com/en/market/product/210397" rel="noopener" target="_blank"><img alt="JAIAK ICE CROSS Signals · XAUUSD" height="675" loading="lazy" src="/img/ind/ice-cross-signals.webp" width="1200"/></a>
+<div class="ind-b">
+<h3>ICE CROSS <em>SIGNALS</em></h3>
+<p data-i18n="ind4_d">EMA 14/38 cross with EMA 50 trend, ADX ≥ 30 and minimum separation.</p>
+<div class="ind-act">
+<a class="btn btn-acc btn-sm" href="https://www.mql5.com/en/market/product/210397" rel="noopener" target="_blank"><span data-i18n="ind_btn">Free download on MQL5</span></a>
+<a class="ind-ea" data-href-en="/en/ea/ice-cross/" data-href-es="/ea/ice-cross/" href="/en/ea/ice-cross/"><span data-i18n="ind_ea">See the EA</span> →</a>
+</div>
+</div>
+</article>
+</div>
+<p class="note" data-i18n="ind_note">Direct download from MQL5 Market, MetaTrader's official store: it installs straight into your terminal. Signals are not a promise of profit.</p>
+<div class="live">
+<div class="live-t"><span class="live-dot"></span><h3 data-i18n="live_h">Follow it live</h3><p data-i18n="live_p">The 4 EAs trade together on a demo track-record account. Every trade is posted live on Telegram, and the full history is verified on Myfxbook: wins and losses.</p></div>
+<div class="live-l">
+<a class="live-a tgc" href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank"><svg aria-hidden="true" height="26" viewbox="0 0 24 24" width="26"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="currentColor"></path></svg><span><b data-i18n="live_tg">Telegram signals channel</b><small>@jaiakgoldsignals · <span data-i18n="live_tg_s">Entry, stop, target and result of every trade</span></small></span></a>
+<a class="live-a fxb" href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" rel="noopener" target="_blank"><svg aria-hidden="true" height="26" viewbox="0 0 24 24" width="26"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path></svg><span><b data-i18n="live_fx">Verified track record on Myfxbook</b><small data-i18n="live_fx_s">Track record and trading privileges verified</small></span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- TEAM -->
+<section class="sec alt" id="equipo">
+<div class="wrap">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="team_eyebrow">BUILT TO WORK AS A TEAM</div>
+<h2 data-i18n="team_title">Four strategies, one standard</h2>
+<p data-i18n="team_desc">Every JAIAK V1 EA shares the same technical base, so you can combine them without them getting in each other's way.</p>
+</header>
+<div class="tiles">
+<article class="tile"><div class="ic">⇄</div><h3 data-i18n="team1_t">In parallel without conflicts</h3><p data-i18n="team1_d">Each EA has its own magic number and only manages its own positions. You can run all four on XAUUSD at the same time.</p></article>
+<article class="tile"><div class="ic">◈</div><h3 data-i18n="team2_t">Risk under control</h3><p data-i18n="team2_d">Lot size by % risk, daily loss cap, consecutive-loss limit and spread filter in all of them.</p></article>
+<article class="tile"><div class="ic">▤</div><h3 data-i18n="team3_t">A panel that tells you everything</h3><p data-i18n="team3_d">Status, signal, votes, position, stops and performance on the chart, with STOP, RESET and CLOSE ALL buttons.</p></article>
+<article class="tile"><div class="ic">↺</div><h3 data-i18n="team4_t">Persistent state</h3><p data-i18n="team4_d">If you restart MT5 or the VPS, the EA restores the position state (risk, partial, break-even) and carries on where it left off.</p></article>
+</div>
+</div>
+</section>
+<!-- VALIDATION -->
+<section class="sec" id="validacion">
+<div class="wrap">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="val_eyebrow">HOW WE VALIDATE THEM</div>
+<h2 data-i18n="val_title">We only release what passes the tests</h2>
+<p data-i18n="val_desc">No screenshots of one lucky month. Every EA goes through the same process before it reaches this site.</p>
+</header>
+<ol class="timeline">
+<li><span class="n">01</span><div><h3 data-i18n="val1_t">Real ticks, not candles</h3><p data-i18n="val1_d">Final tests use MT5's "Every tick based on real ticks" mode, with the broker's real spread.</p></div></li>
+<li><span class="n">02</span><div><h3 data-i18n="val2_t">Separate optimisation and forward test</h3><p data-i18n="val2_d">Optimised on May–September 2026 and checked on October–November, a period the EA has never seen.</p></div></li>
+<li><span class="n">03</span><div><h3 data-i18n="val3_t">Positive in both periods</h3><p data-i18n="val3_d">Only settings that are profitable in both the optimised and the forward period, with contained drawdown, are accepted.</p></div></li>
+<li><span class="n">04</span><div><h3 data-i18n="val4_t">What fails is not sold</h3><p data-i18n="val4_d">In this review a pairs-trading EA failed the real-tick tests and we removed it from the catalogue.</p></div></li>
+</ol>
+<p class="note" data-i18n="val_note">Backtest results do not guarantee future results. We will show you the report of any EA you are interested in before you buy.</p>
+</div>
+</section>
+<!-- PRICING -->
+<section class="sec alt" id="precios">
+<div class="wrap">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="price_eyebrow">CLEAR PRICING</div>
+<h2 data-i18n="price_title">Two ways to get them</h2>
+<p data-i18n="price_desc">No subscriptions. Pay once, or get them free by trading with our partner broker.</p>
+</header>
+<div class="plans">
+<article class="plan feat">
+<div class="plan-tag" data-i18n="plan1_tag">RECOMMENDED</div>
+<h3 data-i18n="plan1_name">With an FPTrading account</h3>
+<div class="price"><b data-i18n="plan1_price">$0</b><span data-i18n="plan1_per">all 4 EAs included</span></div>
+<p data-i18n="plan1_desc">Open your FPTrading account through our link, deposit at least $100 (it's your money, withdraw it any time) and we give you access to the download.</p>
+<ul class="ticks">
+<li data-i18n="plan1_f1">All 4 JAIAK V1 EAs and their optimised .set files</li><li data-i18n="plan1_f2">For use on your FPTrading account</li>
+<li data-i18n="plan1_f3">V1.x updates included</li><li data-i18n="plan1_f4">Installation help on Telegram</li>
+</ul>
+<a class="btn btn-cyan btn-block" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank"><span data-i18n="plan1_btn">Open FPTrading account →</span></a>
+</article>
+<article class="plan">
+<h3 data-i18n="plan2_name">Individual licence</h3>
+<div class="price"><b data-i18n="plan2_price">$49</b><span data-i18n="plan2_per">per EA · one-time payment</span></div>
+<p data-i18n="plan2_desc">Prefer your current broker? Buy the EA you want with stablecoins and receive the file with your licence key.</p>
+<ul class="ticks">
+<li data-i18n="plan2_f1">Lifetime licence for the chosen EA</li><li data-i18n="plan2_f2">Pay in USDT or USDC (several networks)</li>
+<li data-i18n="plan2_f3">Key bound to your MT5 account, on any broker</li><li data-i18n="plan2_f4">V1.x updates and direct support</li>
+</ul>
+<a class="btn btn-ghost btn-block" href="#eas"><span data-i18n="plan2_btn">Choose an EA →</span></a>
+<p class="nocrypto" data-i18n="nocrypto">Can't pay in crypto? <a href="https://t.me/jackzmaertens" rel="noopener" target="_blank">Message us on Telegram</a> and we'll find another way to pay.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- DOWNLOAD -->
+<section class="sec" id="descarga">
+<div class="wrap">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="dl_eyebrow">DOWNLOAD</div>
+<h2 data-i18n="dl_title">From payment to your MetaTrader 5, step by step</h2>
+<p data-i18n="dl_desc">The files are never on a public link and each EA is activated with a key bound to your MT5 account number.</p>
+</header>
+<div class="paths">
+<div class="path">
+<h3 data-i18n="dl_a_title">Buy with USDT / USDC</h3>
+<ol>
+<li data-i18n="dl_a1">Pick the EA and press "Buy": you pay $49 in USDT or USDC.</li><li data-i18n="dl_a2">Send us the payment ID and your MT5 account number in the form.</li>
+<li data-i18n="dl_a3">You receive your private download link and licence key by email.</li><li data-i18n="dl_a4">Copy the .ex5, load the .set and paste the key into "Licence key".</li>
+</ol>
+<p class="nocrypto" data-i18n="nocrypto">Can't pay in crypto? <a href="https://t.me/jackzmaertens" rel="noopener" target="_blank">Message us on Telegram</a> and we'll find another way to pay.</p>
+</div>
+<div class="path">
+<h3 data-i18n="dl_b_title">Free with FPTrading</h3>
+<ol>
+<li data-i18n="dl_b1">Open your account with our affiliate link.</li><li data-i18n="dl_b2">Deposit at least $100.</li>
+<li data-i18n="dl_b3">Send us your account number in the form.</li><li data-i18n="dl_b4">We verify it and send you the download (no key needed on FPTrading).</li>
+</ol>
+</div>
+<div class="path term">
+<h3 data-i18n="inst_title">1-minute installation</h3>
+<ol class="mono">
+<li data-i18n="inst_1">MT5 → File → Open Data Folder</li><li data-i18n="inst_2">Copy the .ex5 into MQL5 → Experts</li><li data-i18n="inst_3">Navigator → Expert Advisors → Refresh</li>
+<li data-i18n="inst_4">Drag the EA onto the chart and load its .set</li><li data-i18n="inst_5">Enable "Algo Trading"</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<!-- FORM -->
+<section class="sec alt" id="solicitud">
+<div class="wrap narrow">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="form_eyebrow">GET YOUR EAS</div>
+<h2 data-i18n="form_title">Send us your payment or FPTrading account</h2>
+<p data-i18n="form_desc">Paid with USDT/USDC? Enter the payment ID and your MT5 account number and we'll send you the EA with its key. Have a funded FPTrading account? Enter the account number and we'll send you all 4 EAs. Also for any question.</p>
+</header>
+<div class="formcard">
+<div class="form-ok" hidden="" id="form-ok"><h3 data-i18n="form_ok_t">Request received!</h3><p data-i18n="form_ok_d">We will check it and write to you by email or Telegram with your files, usually within 24 business hours.</p></div>
+<form id="claim-form" novalidate="">
+<div class="fgrid">
+<label><span data-i18n="form_name">Name</span><input autocomplete="name" data-i18n-ph="form_ph_name" name="name" placeholder="Your name" required="" type="text"/></label>
+<label><span data-i18n="form_email">Email</span><input autocomplete="email" data-i18n-ph="form_ph_email" name="email" placeholder="you@email.com" required="" type="email"/></label>
+<label><span data-i18n="form_acc">MT5 account number</span><input data-i18n-ph="form_ph_acc" inputmode="numeric" name="account" placeholder="e.g. 750000750" type="text"/></label>
+<label><span data-i18n="form_type">Reason</span>
+<select id="form-reason" name="reason">
+<option data-i18n="form_opt0" value="crypto_purchase">I bought an EA with USDT / USDC</option>
+<option data-i18n="form_opt1" value="free_fptrading">Free access with FPTrading (all 4 EAs)</option>
+<option data-i18n="form_opt2" value="question">Question before buying</option>
+<option data-i18n="form_opt3" value="support">Installation support</option>
+</select>
+</label>
+<label class="full"><span data-i18n="form_pay">Crypto payment ID (if you bought)</span><input data-i18n-ph="form_ph_pay" name="payment" placeholder="e.g. payment ID or transaction hash" type="text"/></label>
+<label class="full"><span data-i18n="form_msg">Message or Telegram (optional)</span><textarea data-i18n-ph="form_ph_msg" name="message" placeholder="Your @username if you prefer Telegram…" rows="3"></textarea></label>
+<input aria-hidden="true" autocomplete="off" class="hp" name="_honey" tabindex="-1" type="text"/>
+</div>
+<button class="btn btn-cyan btn-block" type="submit"><span data-i18n="form_btn">Send request →</span></button>
+<p class="fine"><a class="legal" data-i18n="form_privacy" data-modal="privacy" href="/en/legal/privacy/">We use your data only to handle your request. See privacy policy.</a></p>
+<p class="form-err" data-i18n="form_err" hidden="" id="form-err">It could not be sent. Please message us on Telegram.</p>
+</form>
+</div>
+</div>
+</section>
+<!-- BROKER -->
+<section class="sec" id="broker">
+<div class="wrap">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="brk_eyebrow">PARTNER BROKER</div>
+<h2 data-i18n="brk_title">Why FPTrading?</h2>
+<p data-i18n="brk_desc">It is the broker we develop and test the EAs with: the test results use its real data.</p>
+</header>
+<div class="tiles">
+<article class="tile"><h3 data-i18n="brk1_t">Tested on its data</h3><p data-i18n="brk1_d">Optimisations and forward tests were run on FPTrading's real ticks. On brokers with wider spreads results can differ.</p></article>
+<article class="tile"><h3 data-i18n="brk2_t">No obstacles to algo trading</h3><p data-i18n="brk2_d">MetaTrader 5 with accounts that allow EAs, hedging and intraday trading.</p></article>
+<article class="tile"><h3 data-i18n="brk3_t">Accessible deposit</h3><p data-i18n="brk3_d">Accounts from $100 and 0.01 lots to start calmly.</p></article>
+<article class="tile"><h3 data-i18n="brk4_t">Your money stays yours</h3><p data-i18n="brk4_d">The deposit is not a payment: it's your trading capital and you can withdraw it.</p></article>
+</div>
+<div class="fpt-banners">
+<a href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank"><img alt="FP Trading: tighter spreads" data-alt-en="FP Trading: tighter spreads" data-alt-es="FP Trading: spreads más ajustados" data-src-en="/img/fpt/tighter-spreads-en.jpg" data-src-es="/img/fpt/tighter-spreads-es.jpg" height="628" loading="lazy" src="/img/fpt/tighter-spreads-en.jpg" width="1200"/></a>
+<a href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank"><img alt="FP Trading: zero commission" data-alt-en="FP Trading: zero commission" data-alt-es="FP Trading: comisión cero" data-src-en="/img/fpt/zero-commission-en.jpg" data-src-es="/img/fpt/zero-commission-es.jpg" height="628" loading="lazy" src="/img/fpt/zero-commission-en.jpg" width="1200"/></a>
+</div>
+<div class="tc-note"><span class="tc-badge">TC</span><div><h3 data-i18n="brk_tc_t">Trading Central research included</h3><p data-i18n="brk_tc_d">FPTrading clients get Trading Central's tools in their client portal: Technical Views (levels and trend), Featured Ideas (trade ideas), Technical Insight (patterns), the Economic Insight calendar and the MT5 plugin that shows the analysis on your chart.</p></div></div>
+<div class="center"><a class="btn btn-cyan" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank"><span data-i18n="brk_btn">Open FPTrading account →</span></a></div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="sec alt" id="faq">
+<div class="wrap narrow">
+<header class="sec-h">
+<div class="eyebrow" data-i18n="faq_eyebrow">FREQUENTLY ASKED QUESTIONS</div>
+<h2 data-i18n="faq_title">Your questions answered</h2>
+</header>
+<div class="faq">
+<details open=""><summary data-i18n="faq_q1">Can I run all four EAs at once?</summary><p data-i18n="faq_a1">Yes. Each one has its own magic number and only manages its own trades. The usual setup is one XAUUSD chart per EA (M1 for TREND JURY, BREAKOUT RIDER and ICE CROSS; M5 for ANGLE SHIFT).</p></details>
+<details><summary data-i18n="faq_q2">How do I get the files?</summary><p data-i18n="faq_a2">You pay in USDT or USDC from the "Buy" button and send us the payment ID with your MT5 account number in the form. We email you a private link with the .ex5, its .set file and your licence key. With the FPTrading option we send you the files as soon as we verify your account.</p></details>
+<details><summary data-i18n="faq_q8">How does the licence work?</summary><p data-i18n="faq_a8">Each key activates one EA on one specific MT5 account number, on any broker. On FPTrading accounts the EAs work without a key, and in the Strategy Tester they always work so you can test them. If you change account, write to us and we'll give you a new key.</p></details>
+<details><summary data-i18n="faq_q9">Which networks can I pay on?</summary><p data-i18n="faq_a9">USDT and USDC on the networks shown by the payment gateway at checkout (for example TRON, Ethereum, BNB Chain or Solana). Always choose the same network in your wallet as on the payment screen: a transfer on the wrong network can be lost.</p></details>
+<details><summary data-i18n="faq_q10">What if I can't pay with USDT or USDC?</summary><p data-i18n="faq_a10">Message us on Telegram (the blue button in the corner) and we will offer you another payment method. The rest is the same: you give us your MT5 account number and we send you the EA with your licence key.</p></details>
+<details><summary data-i18n="faq_q3">Do they work with other brokers?</summary><p data-i18n="faq_a3">The individual licence works with any MT5 broker, but the parameters are optimised on FPTrading data (gold spread around 20 points) and results change with each broker's spread. In our 1-27 November 2026 test, Trend Jury made money on FPTrading and lost on FXIFY and FTMO, and on FTMO (median spread 39 points) Breakout Rider and Angle Shift never traded with their standard spread filter. For prop-firm accounts we include prop presets (spread filter 60, 2% max daily loss).</p></details>
+<details><summary data-i18n="faq_q4">How much capital do I need?</summary><p data-i18n="faq_a4">FPTrading lets you open an account from $100, but on gold the minimum lot (0.01) already risks about $6–8 per trade with these EAs' stops. To use the default risk (0.3% per trade) we recommend about $3,000 per EA; with less capital the real risk per trade will be higher than configured (or the EA will skip the trade). Since version 1.20 the EAs include small-account settings: Trend Jury, Breakout Rider and Ice Cross from 500 USD and Angle Shift from 1,000 USD, at 1% risk, and the minimum lot never risks more than 2% of the account.</p></details>
+<details><summary data-i18n="faq_q5">Do I need a VPS?</summary><p data-i18n="faq_a5">Highly recommended: the EAs only trade while MT5 is open and connected. A VPS close to the broker's server keeps it running 24/5.</p></details>
+<details><summary data-i18n="faq_q6">Are results guaranteed?</summary><p data-i18n="faq_a6">No. No EA can guarantee profits. We publish how we validate them and show you the backtest reports, but past performance does not guarantee the future and you can lose money.</p></details>
+<details><summary data-i18n="faq_q7">What about updates?</summary><p data-i18n="faq_a7">Improvements within V1 (V1.1, V1.2…) are free for existing owners. We will email you when a new one is out.</p></details>
+</div>
+</div>
+</section>
+</main>
+<a aria-label="Telegram" class="tg" href="https://t.me/jackzmaertens" rel="noopener" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+</a>
+<footer class="foot">
+<div class="wrap">
+<div class="fgrid3">
+<div>
+<a class="brand" href="/"><svg aria-hidden="true" class="brand-ic" viewbox="0 0 32 32"><rect height="30" rx="8" width="30" x="1" y="1"></rect><path d="M7 22 L13 15 L18 18 L25 9"></path><circle cx="25" cy="9" r="2.4"></circle></svg><span class="brand-tx">BestGlobal<b>Broker</b></span></a>
+<p data-i18n="ft_desc">JAIAK Expert Advisors for MetaTrader 5 and FPTrading partnership.</p>
+</div>
+<nav aria-label="Footer">
+<h4 data-i18n="ft_nav">Navigation</h4>
+<a data-i18n="nav_eas" href="#eas">EAs</a>
+<a data-i18n="nav_ind" href="#indicadores">Indicators</a>
+<a data-i18n="nav_pricing" href="#precios">Pricing</a>
+<a data-i18n="nav_download" href="#descarga">Download</a>
+<a data-i18n="nav_faq" href="#faq">FAQ</a>
+<a data-href-en="/en/blog/" data-href-es="/blog/" data-i18n="nav_blog" href="/en/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal">
+<h4 data-i18n="ft_legal">Legal</h4>
+<a class="legal" data-i18n="ft_terms" data-modal="terms" href="/en/legal/terms/">Terms and conditions</a>
+<a class="legal" data-i18n="ft_privacy" data-modal="privacy" href="/en/legal/privacy/">Privacy</a>
+<a class="legal" data-i18n="ft_risk" data-modal="risk" href="/en/legal/risk/">Risk warning</a>
+<a class="legal" data-i18n="ft_aff" data-modal="affiliate" href="/en/legal/affiliate/">Affiliate disclosure</a>
+<a data-href-en="/en/about/" data-href-es="/sobre-nosotros/" data-i18n="ft_about" href="/en/about/">About us</a>
+<a data-href-en="/en/author/" data-href-es="/autor/" data-i18n="ft_author" href="/en/author/">Author: Jackz Maertens</a>
+<a data-i18n="ft_channel" href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank">Signals channel</a>
+<a data-i18n="ft_youtube" href="https://www.youtube.com/@BestGlobalBroker" rel="noopener" target="_blank">YouTube</a>
+<a data-i18n="ft_contact" href="https://t.me/jackzmaertens" rel="noopener" target="_blank">Contact (Telegram)</a>
+</nav>
+</div>
+<p class="ft-countries"><span data-i18n="ft_countries">Spanish-speaking countries:</span> <a href="/mx/" hreflang="es-MX">México</a> · <a href="/co/" hreflang="es-CO">Colombia</a> · <a href="/ar/" hreflang="es-AR">Argentina</a> · <a href="/cl/" hreflang="es-CL">Chile</a> · <a href="/pe/" hreflang="es-PE">Perú</a></p>
+<p class="riskbox" data-i18n="ft_riskbox">Risk warning: trading currencies, commodities and CFDs carries a high level of risk and may not be suitable for all investors; you may lose some or all of your capital. Backtest results do not guarantee future results. The EAs are software tools and do not constitute financial advice.</p>
+<p class="copy" data-i18n="ft_copy">© 2026 BestGlobalBroker.com · JAIAK Trading. All rights reserved.</p>
+</div>
+</footer>
+<div class="modal" hidden="" id="modal">
+<div aria-labelledby="modal-t" aria-modal="true" class="modal-box" role="dialog">
+<div class="modal-h"><h3 id="modal-t"></h3><button aria-label="Close" class="x" id="modal-x" type="button">×</button></div>
+<div class="modal-c" id="modal-c"></div>
+<div class="modal-f"><button class="btn btn-ghost btn-sm" id="modal-ok" type="button"><span data-i18n="modal_close">Close</span></button></div>
+</div>
+</div>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<script defer="" src="/translations.js?v=12"></script>
+<script defer="" src="/script.js?v=9"></script>
+<a aria-label="Canal de señales de oro en Telegram" class="tgjoin" href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="currentColor"></path></svg><span class="tj-live"></span><span class="tj-t" data-i18n="tgjoin">Free gold signals<small> · live</small></span></a>
+</body>
+</html>

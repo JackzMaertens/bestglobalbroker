@@ -1,6 +1,8 @@
 /* JAIAK V1 · BestGlobalBroker.com — ES / EN copy (generated) */
 window.translations = {
  "es": {
+  "ft_about": "Sobre nosotros",
+  "ft_author": "Autor: Jackz Maertens",
   "affiliate_content": "<p>BestGlobalBroker.com mantiene un acuerdo de afiliación como Introducing Broker (IB #473111) con FPTrading. Podemos recibir una compensación por volumen cuando los usuarios abren y operan en su cuenta a través de nuestros enlaces oficiales, permitiéndonos ofrecer los EAs de JAIAK de forma gratuita sin coste adicional para el cliente.</p>",
   "affiliate_title": "Divulgación de Afiliados (Introducing Broker)",
   "ann_cta": "Ver los EAs →",
@@ -243,6 +245,8 @@ window.translations = {
   "val_title": "Solo publicamos lo que supera las pruebas"
  },
  "en": {
+  "ft_about": "About us",
+  "ft_author": "Author: Jackz Maertens",
   "affiliate_content": "<p>BestGlobalBroker.com operates as an independent Introducing Broker (IB #473111) with FPTrading. We may receive commission compensation based on trading volume when users register through our official partner links, enabling us to provide JAIAK EAs without any extra charge to the user.</p>",
   "affiliate_title": "Affiliate & Introducing Broker Disclosure",
   "ann_cta": "See the EAs →",
