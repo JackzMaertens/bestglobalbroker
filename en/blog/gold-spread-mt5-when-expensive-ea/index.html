@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gold spread in MT5: when it costs more and how EAs filter it</title>
+  <meta name="description" content="We logged the FP Trading gold spread minute by minute: 20 points (0.20 USD per 0.01 lot), when it jumps and how the JAIAK EAs filter it out.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#060c12">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://bestglobalbroker.com/en/blog/gold-spread-mt5-when-expensive-ea/">
+  <link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/spread-oro-mt5-cuando-es-caro-ea/">
+  <link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-spread-mt5-when-expensive-ea/">
+  <link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/spread-oro-mt5-cuando-es-caro-ea/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bestglobalbroker.com/en/blog/gold-spread-mt5-when-expensive-ea/">
+  <meta property="og:site_name" content="BestGlobalBroker.com">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Gold spread in MT5: when it costs more and how EAs filter it">
+  <meta property="og:description" content="We logged the FP Trading gold spread minute by minute: 20 points (0.20 USD per 0.01 lot), when it jumps and how the JAIAK EAs filter it out.">
+  <meta property="og:image" content="https://bestglobalbroker.com/img/blog/spread-oro-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:video" content="https://bestglobalbroker.com/img/blog/spread-oro.mp4">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@JackzMaertens">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/Inter-latin-UcC73FwrK3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">
+  <link rel="stylesheet" href="/style.css?v=13">
+  <link rel="stylesheet" href="/pages.css?v=14">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Gold spread in MT5: when trading is expensive and how an EA handles it",
+   "description": "We logged the FP Trading gold spread minute by minute: 20 points (0.20 USD per 0.01 lot), when it jumps and how the JAIAK EAs filter it out.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-04",
+   "dateModified": "2026-12-04",
+   "mainEntityOfPage": "https://bestglobalbroker.com/en/blog/gold-spread-mt5-when-expensive-ea/",
+   "image": "https://bestglobalbroker.com/img/blog/spread-oro-en.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://bestglobalbroker.com/autor/#person",
+    "name": "Jackz Maertens",
+    "url": "https://bestglobalbroker.com/en/author/",
+    "sameAs": [
+     "https://x.com/JackzMaertens",
+     "https://www.youtube.com/@BestGlobalBroker",
+     "https://t.me/jaiakgoldsignals"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "BestGlobalBroker.com",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://bestglobalbroker.com/apple-touch-icon.png"
+    }
+   },
+   "video": {
+    "@type": "VideoObject",
+    "name": "Gold spread in MT5: when it costs more and how an EA filters it",
+    "description": "We logged the FP Trading gold spread minute by minute: 20 points (0.20 USD per 0.01 lot), when it jumps and how the JAIAK EAs filter it out.",
+    "thumbnailUrl": "https://bestglobalbroker.com/img/blog/spread-oro-video.jpg",
+    "contentUrl": "https://bestglobalbroker.com/img/blog/spread-oro.mp4",
+    "uploadDate": "2026-12-04T12:00:00+01:00",
+    "duration": "PT17S"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://bestglobalbroker.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://bestglobalbroker.com/en/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Gold spread in MT5: when trading is expensive and how an EA handles it"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body class="pg">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="/en/" aria-label="BestGlobalBroker.com">
+        <svg class="brand-ic" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8"/><path d="M7 22 L13 15 L18 18 L25 9"/><circle cx="25" cy="9" r="2.4"/></svg>
+        <span class="brand-tx">BestGlobal<b>Broker</b></span>
+      </a>
+      <nav class="pg-links" aria-label="Main">
+        <a href="/en/#eas">EAs</a>
+        <a href="/en/#precios">Pricing</a>
+        <a href="/en/blog/">Blog</a>
+      </nav>
+      <div class="nav-r">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <a href="/blog/spread-oro-mt5-cuando-es-caro-ea/" class="" hreflang="es">ES</a>
+          <a href="/en/blog/gold-spread-mt5-when-expensive-ea/" class="on" hreflang="en">EN</a>
+        </div>
+        <a class="btn btn-cyan btn-sm hide-sm" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Open FPTrading account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pg-main">
+    <article class="wrap pg-art narrow-art">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/blog/">Blog</a></li><li aria-current="page">Gold spread in MT5: when trading is expensive and how an EA handles it</li></ol></nav>
+      <header class="pg-head">
+        <div class="eyebrow">Blog · <time datetime="2026-12-04">Published on 4 December 2026</time> · By <a href="/en/author/" rel="author">Jackz Maertens</a></div>
+        <h1>Gold spread in MT5: when trading is expensive and how an EA handles it</h1>
+        <p class="lead">The spread is the first thing you pay on every trade, win or lose. On gold it is usually small, but not always, and it is not the same at every broker. Here we measure it on our own account, turn it into dollars and explain what a JAIAK EA does when the spread widens.</p>
+        <p class="pg-disc">Transparency: we are an FP Trading affiliate and earn a commission if you open an account through our link, at no cost to you (<a href="/en/legal/affiliate/">disclosure</a>). EA results verified on <a href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" target="_blank" rel="noopener">Myfxbook</a>. CFDs are high risk: <a href="/en/legal/risk/">read the warning</a>.</p>
+      </header>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Share</span><a class="sh sh-x" href="https://x.com/intent/post?text=Gold%20spread%20in%20MT5%3A%20when%20trading%20is%20expensive%20and%20how%20an%20EA%20handles%20it&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Share: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F&amp;text=Gold%20spread%20in%20MT5%3A%20when%20trading%20is%20expensive%20and%20how%20an%20EA%20handles%20it" target="_blank" rel="noopener" aria-label="Share: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=Gold%20spread%20in%20MT5%3A%20when%20trading%20is%20expensive%20and%20how%20an%20EA%20handles%20it%20https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F" target="_blank" rel="noopener" aria-label="Share: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F" target="_blank" rel="noopener" aria-label="Share: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F" target="_blank" rel="noopener" aria-label="Share: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <figure class="pcover"><img src="/img/blog/spread-oro-en.webp" width="1200" height="630" fetchpriority="high" alt="Gold spread in MT5: when trading is expensive and how an EA handles it"></figure>
+      <div class="prose">
+<p>Quick summary: on our FP Trading account, the gold (XAUUSD) spread sat at 20 points almost all the time, which is 0.20 USD for every 0.01 lots. It jumps at specific moments, such as the weekly open, and that is why every JAIAK EA has a filter that does not open trades when the spread is too high.</p>
+<figure class="pfig pvid"><video controls playsinline preload="metadata" width="1280" height="720" poster="/img/blog/spread-oro-video.webp"><source src="/img/blog/spread-oro.mp4" type="video/mp4"></video><figcaption>The gold spread in 17 seconds.</figcaption></figure>
+<h2>What the spread is and what it costs on gold</h2>
+<p>The spread is the difference between the buy price (ask) and the sell price (bid). When you open a buy, you get in at the ask; to close it you sell at the bid. So every trade starts by losing the spread, and you pay it whether you win or lose.</p>
+<p>On XAUUSD, quoted with two decimals, one point is 0.01 USD of price: 20 points are 0.20 USD. And since one lot is 100 ounces (see <a href="/en/blog/gold-ea-risk-management-03-per-trade/">our 0.3% per trade post</a>), the cost in money is:</p>
+<ul>
+<li>0.01 lots with a 20-point spread → <b>0.20 USD</b> per trade.</li>
+<li>0.10 lots → <b>2 USD</b>.</li>
+<li>1 lot → <b>20 USD</b>.</li>
+</ul>
+<h2>What we measured on our FP Trading account</h2>
+<p>We logged the XAUUSD spread on our FP Trading account minute by minute on Monday 16 November 2026, from the weekly open (01:00 server time, GMT+2) to 14:50: <b>830 minutes</b> and about 420,000 ticks. This is what came out:</p>
+<ul>
+<li>The median of the per-minute average spread was <b>20 points</b>, with a low of 19.</li>
+<li>In 829 of the 830 minutes, the average spread did not go above 22 points.</li>
+<li>In the first minute of the week the average spread was 35 points, with a high of 50.</li>
+<li>At 07:49 there was a moment at 50 points, in a minute with 1,393 ticks, almost three times a normal minute (about 500).</li>
+</ul>
+<figure class="pfig"><img src="/img/blog/spread-oro-minutos-en.webp" width="1200" height="700" loading="lazy" alt="Average and highest XAUUSD spread per minute on FP Trading on 16 November 2026, with the spread limits of the 4 JAIAK EAs"><figcaption>830 minutes of spread on our account: almost always between 19 and 22 points, with spikes to 50 at the weekly open and at 07:49.</figcaption></figure>
+<p>This is one day and one session: it does not include the daily break or big news days. Use it to see the order of magnitude, not as a promise of what you will see on your account. Further down we explain how to measure it yourself.</p>
+<h2>When trading gold gets expensive</h2>
+<p><b>1. When the spread widens.</b> We saw it at the weekly open. It also happens at gold's daily break and at the reopen, when spreads are usually wider for a few minutes.</p>
+<p><b>2. When the market barely moves.</b> The same spread weighs more when the candle is small. In our <a href="/en/studies/gold-xauusd-volatility/">volatility study</a>, the one-hour candle at 14:00 UTC moves 24.93 USD on average and the one at 04:00 UTC only 10.55 USD. A 0.20 USD spread is 0.8% of the average range of the first and 1.9% of the second.</p>
+<p><b>3. When your broker charges more.</b> This is where it shows most. With an 8 USD stop (800 points, the stop cap of <a href="/en/ea/trend-jury/">Trend Jury</a>), this is how the cost changes with the spread:</p>
+<table class="lvtab sptab"><thead><tr><th>Spread</th><th>With 0.01 lots</th><th>With 1 lot</th><th>% of an 8 USD stop</th></tr></thead><tbody><tr><td>20 points (FP Trading, our log)</td><td>0.20 USD</td><td>20 USD</td><td>2.5%</td></tr><tr><td>39 points (FTMO, average in our test)</td><td>0.39 USD</td><td>39 USD</td><td>4.9%</td></tr><tr><td>60 points (prop preset filter)</td><td>0.60 USD</td><td>60 USD</td><td>7.5%</td></tr></tbody></table>
+<p>At 60 points, 7.5% of the stop is gone before the trade even starts to move. That is why a strategy tuned on 20 points can stop working at 40. We saw it in our test from 1 to 27 November 2026: Trend Jury made money on FP Trading and lost on FXIFY and FTMO, and on FTMO, with an average spread of 39 points, Breakout Rider and Angle Shift did not trade at all with their standard spread filter.</p>
+<h2>How a JAIAK EA handles it</h2>
+<p>All 4 EAs have a spread filter: if the spread is above the limit, they do not open new trades. Each EA's page states the spread it is built for:</p>
+<ul>
+<li><b><a href="/en/ea/breakout-rider/">Breakout Rider</a></b> and <b><a href="/en/ea/angle-shift/">Angle Shift</a></b>: below 30 points.</li>
+<li><b><a href="/en/ea/ice-cross/">Ice Cross</a></b>: below 40 points.</li>
+<li><b><a href="/en/ea/trend-jury/">Trend Jury</a></b>: below 50 points.</li>
+</ul>
+<p>In our log, the spread went above 30 points in only three of the 830 minutes: the first two of the week and the moment at 07:49. That is exactly the kind of moment the filter is there to skip. For prop-firm accounts, where spreads are often higher, we include prop presets with the filter at 60 points (more in <a href="/en/blog/ea-prop-firm-accounts/">Using an EA on a prop-firm account</a>).</p>
+<p>One tip: do not raise the filter just to make the EA trade more. The parameters are optimised on FP Trading data, with a spread of about 20 points. If your broker is almost always above the limit, the EA will hardly trade, and that is telling you the broker does not suit the strategy, not that the filter is wrong.</p>
+<h2>How to see the spread in your MetaTrader 5</h2>
+<ol>
+<li>In the Market Watch window, right-click → Columns → Spread. You will see each symbol's spread in points, live.</li>
+<li>On the chart, open Properties (F8) and turn on the Ask line: the distance between the Bid and Ask lines is the spread.</li>
+<li>Check it at several times, including the Monday open and around the daily break, not just at a quiet moment.</li>
+<li>Run a <a href="/en/blog/backtest-ea-mt5-real-ticks/">backtest with real ticks</a>: that way the tester uses your broker's real spread.</li>
+</ol>
+<p>We build and test the EAs on FP Trading; if you want to use the same broker, here is how to <a href="/en/blog/open-fp-trading-account-free-jaiak-eas/">open an FP Trading account and get the 4 EAs free</a>. A low spread does not guarantee profits: it only lowers a cost you pay on every trade.</p>
+</div>
+      
+      
+      <aside class="tgbox" data-jaiak="tg"><div class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></div><div class="tb-c"><h2>Get every trade live</h2><p>Join the free Telegram channel <b>@jaiakgoldsignals</b>: every entry of the 4 EAs with its stop and target, the result of every trade (losses too), gold levels every morning and a daily recap.</p><p class="cta-row"><a class="btn btn-cyan" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Join the free channel →</a></p></div></aside>
+      <aside class="affbox" data-jaiak="aff"><h2>Trade gold with the broker we use</h2><p>The JAIAK EAs are built and tested on <b>FP Trading</b>: tight XAUUSD spreads, MetaTrader 5 and, with an FP Trading account, all 4 EAs are free.</p><p class="cta-row"><a class="btn btn-cyan" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Open an FP Trading account →</a></p><p class="fine">Affiliate link: if you open an account, BestGlobalBroker.com may receive a commission from the broker at no cost to you. CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.</p></aside>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Share</span><a class="sh sh-x" href="https://x.com/intent/post?text=Gold%20spread%20in%20MT5%3A%20when%20trading%20is%20expensive%20and%20how%20an%20EA%20handles%20it&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Share: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F&amp;text=Gold%20spread%20in%20MT5%3A%20when%20trading%20is%20expensive%20and%20how%20an%20EA%20handles%20it" target="_blank" rel="noopener" aria-label="Share: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=Gold%20spread%20in%20MT5%3A%20when%20trading%20is%20expensive%20and%20how%20an%20EA%20handles%20it%20https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F" target="_blank" rel="noopener" aria-label="Share: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F" target="_blank" rel="noopener" aria-label="Share: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fgold-spread-mt5-when-expensive-ea%2F" target="_blank" rel="noopener" aria-label="Share: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <section class="pg-sec buybox">
+        <h2>The 4 JAIAK V1 EAs</h2>
+        <div class="minis"><a class="mini acc-jury" href="/en/ea/trend-jury/"><b>JAIAK Trend Jury</b><span>Vote-based trend EA for XAUUSD M1</span></a><a class="mini acc-angle" href="/en/ea/angle-shift/"><b>JAIAK Angle Shift</b><span>Slope-angle momentum EA for XAUUSD M5</span></a><a class="mini acc-rider" href="/en/ea/breakout-rider/"><b>JAIAK Breakout Rider</b><span>Trend-flip and breakout EA for XAUUSD M1</span></a><a class="mini acc-ice" href="/en/ea/ice-cross/"><b>JAIAK Ice Cross</b><span>Filtered EMA crossover for XAUUSD M1</span></a></div>
+      </section>
+      <section class="pg-sec">
+        <h2>You may also like</h2>
+        <ul class="morelist"><li><a href="/en/blog/ea-prop-firm-accounts/">Using an EA on a prop-firm account: what to check</a></li><li><a href="/en/blog/gold-ea-risk-management-03-per-trade/">Gold EA risk management: 0.3% per trade in numbers</a></li><li><a href="/en/blog/backtest-ea-mt5-real-ticks/">How to backtest an EA in MT5 with real ticks</a></li><li><a href="/en/studies/gold-xauusd-volatility/">Study: gold volatility by hour, day and month (2025-2026)</a></li></ul>
+      </section>
+      <p class="fine">Trading leveraged CFDs and forex carries a high risk of loss. Past results, live or simulated, do not guarantee future results. This content is not financial advice.</p>
+    </article>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p class="pg-footnav"><a href="/en/">BestGlobalBroker.com</a> · <a href="/en/#eas">EAs</a> · <a href="/en/blog/">Blog</a> · <a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Signals channel @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener">YouTube</a> · <a href="https://t.me/jackzmaertens" target="_blank" rel="noopener">Contact</a></p>
+      <p class="pg-footnav pg-legal"><a href="/en/legal/terms/">Terms</a> · <a href="/en/legal/privacy/">Privacy</a> · <a href="/en/legal/risk/">Risk warning</a> · <a href="/en/legal/affiliate/">Affiliate disclosure</a> · <a href="/en/gold-levels/">Gold levels</a> · <a href="/en/studies/gold-xauusd-volatility/">Volatility study</a> · <a href="/en/about/">About</a> · <a href="/en/author/">Author</a></p>
+      <p class="riskbox">Trading leveraged CFDs and forex carries a high risk of loss. Past results, live or simulated, do not guarantee future results. This content is not financial advice.</p>
+      <p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>
+    </div>
+  </footer>
+  <a class="tg" href="https://t.me/jackzmaertens" target="_blank" rel="noopener" aria-label="Telegram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+  </a>
+  <a class="tgjoin" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Gold signals channel on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span class="tj-live"></span><span class="tj-t">Free gold signals<small> · live</small></span></a>
+</body>
+</html>

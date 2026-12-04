@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spread del oro en MT5: cuándo es caro y cómo lo filtra un EA</title>
+  <meta name="description" content="Medimos el spread del oro en FP Trading minuto a minuto: 20 puntos (0,20 USD por 0,01 lotes), cuándo se dispara y cómo lo filtran los EAs JAIAK.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#060c12">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://bestglobalbroker.com/blog/spread-oro-mt5-cuando-es-caro-ea/">
+  <link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/spread-oro-mt5-cuando-es-caro-ea/">
+  <link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-spread-mt5-when-expensive-ea/">
+  <link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/spread-oro-mt5-cuando-es-caro-ea/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bestglobalbroker.com/blog/spread-oro-mt5-cuando-es-caro-ea/">
+  <meta property="og:site_name" content="BestGlobalBroker.com">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Spread del oro en MT5: cuándo es caro y cómo lo filtra un EA">
+  <meta property="og:description" content="Medimos el spread del oro en FP Trading minuto a minuto: 20 puntos (0,20 USD por 0,01 lotes), cuándo se dispara y cómo lo filtran los EAs JAIAK.">
+  <meta property="og:image" content="https://bestglobalbroker.com/img/blog/spread-oro-es.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:video" content="https://bestglobalbroker.com/img/blog/spread-oro.mp4">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@JackzMaertens">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/Inter-latin-UcC73FwrK3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">
+  <link rel="stylesheet" href="/style.css?v=13">
+  <link rel="stylesheet" href="/pages.css?v=14">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Spread del oro en MT5: cuándo es caro operar y cómo lo maneja un EA",
+   "description": "Medimos el spread del oro en FP Trading minuto a minuto: 20 puntos (0,20 USD por 0,01 lotes), cuándo se dispara y cómo lo filtran los EAs JAIAK.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-04",
+   "dateModified": "2026-12-04",
+   "mainEntityOfPage": "https://bestglobalbroker.com/blog/spread-oro-mt5-cuando-es-caro-ea/",
+   "image": "https://bestglobalbroker.com/img/blog/spread-oro-es.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://bestglobalbroker.com/autor/#person",
+    "name": "Jackz Maertens",
+    "url": "https://bestglobalbroker.com/autor/",
+    "sameAs": [
+     "https://x.com/JackzMaertens",
+     "https://www.youtube.com/@BestGlobalBroker",
+     "https://t.me/jaiakgoldsignals"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "BestGlobalBroker.com",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://bestglobalbroker.com/apple-touch-icon.png"
+    }
+   },
+   "video": {
+    "@type": "VideoObject",
+    "name": "Gold spread in MT5: when it costs more and how an EA filters it",
+    "description": "Medimos el spread del oro en FP Trading minuto a minuto: 20 puntos (0,20 USD por 0,01 lotes), cuándo se dispara y cómo lo filtran los EAs JAIAK.",
+    "thumbnailUrl": "https://bestglobalbroker.com/img/blog/spread-oro-video.jpg",
+    "contentUrl": "https://bestglobalbroker.com/img/blog/spread-oro.mp4",
+    "uploadDate": "2026-12-04T12:00:00+01:00",
+    "duration": "PT17S"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://bestglobalbroker.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://bestglobalbroker.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Spread del oro en MT5: cuándo es caro operar y cómo lo maneja un EA"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body class="pg">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="/" aria-label="BestGlobalBroker.com">
+        <svg class="brand-ic" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8"/><path d="M7 22 L13 15 L18 18 L25 9"/><circle cx="25" cy="9" r="2.4"/></svg>
+        <span class="brand-tx">BestGlobal<b>Broker</b></span>
+      </a>
+      <nav class="pg-links" aria-label="Main">
+        <a href="/#eas">EAs</a>
+        <a href="/#precios">Precios</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+      <div class="nav-r">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <a href="/blog/spread-oro-mt5-cuando-es-caro-ea/" class="on" hreflang="es">ES</a>
+          <a href="/en/blog/gold-spread-mt5-when-expensive-ea/" class="" hreflang="en">EN</a>
+        </div>
+        <a class="btn btn-cyan btn-sm hide-sm" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Abrir cuenta FPTrading</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pg-main">
+    <article class="wrap pg-art narrow-art">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Inicio</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Spread del oro en MT5: cuándo es caro operar y cómo lo maneja un EA</li></ol></nav>
+      <header class="pg-head">
+        <div class="eyebrow">Blog · <time datetime="2026-12-04">Publicado el 4 de diciembre de 2026</time> · Por <a href="/autor/" rel="author">Jackz Maertens</a></div>
+        <h1>Spread del oro en MT5: cuándo es caro operar y cómo lo maneja un EA</h1>
+        <p class="lead">El spread es lo primero que pagas en cada operación, ganes o pierdas. En el oro suele ser pequeño, pero no siempre, y no es igual en todos los brókers. Aquí lo medimos en nuestra cuenta, lo pasamos a dólares y explicamos qué hace un EA JAIAK cuando el spread se abre.</p>
+        <p class="pg-disc">Transparencia: somos afiliados de FP Trading y cobramos una comisión si abres cuenta con nuestro enlace, sin coste para ti (<a href="/legal/afiliacion/">divulgación</a>). Resultados de los EAs verificados en <a href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" target="_blank" rel="noopener">Myfxbook</a>. Los CFD son de alto riesgo: <a href="/legal/riesgo/">lee el aviso</a>.</p>
+      </header>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Compartir</span><a class="sh sh-x" href="https://x.com/intent/post?text=Spread%20del%20oro%20en%20MT5%3A%20cu%C3%A1ndo%20es%20caro%20operar%20y%20c%C3%B3mo%20lo%20maneja%20un%20EA&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Compartir: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F&amp;text=Spread%20del%20oro%20en%20MT5%3A%20cu%C3%A1ndo%20es%20caro%20operar%20y%20c%C3%B3mo%20lo%20maneja%20un%20EA" target="_blank" rel="noopener" aria-label="Compartir: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=Spread%20del%20oro%20en%20MT5%3A%20cu%C3%A1ndo%20es%20caro%20operar%20y%20c%C3%B3mo%20lo%20maneja%20un%20EA%20https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F" target="_blank" rel="noopener" aria-label="Compartir: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F" target="_blank" rel="noopener" aria-label="Compartir: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F" target="_blank" rel="noopener" aria-label="Compartir: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <figure class="pcover"><img src="/img/blog/spread-oro-es.webp" width="1200" height="630" fetchpriority="high" alt="Spread del oro en MT5: cuándo es caro operar y cómo lo maneja un EA"></figure>
+      <div class="prose">
+<p>Resumen rápido: en nuestra cuenta de FP Trading, el spread del oro (XAUUSD) estuvo en 20 puntos casi todo el tiempo, es decir, 0,20 USD por cada 0,01 lotes. Se dispara en momentos concretos, como la apertura de la semana, y por eso cada EA JAIAK lleva un filtro que no abre operaciones cuando el spread está demasiado alto.</p>
+<figure class="pfig pvid"><video controls playsinline preload="metadata" width="1280" height="720" poster="/img/blog/spread-oro-video.webp"><source src="/img/blog/spread-oro.mp4" type="video/mp4"></video><figcaption>El spread del oro en 17 segundos. Vídeo en inglés, como en nuestro X.</figcaption></figure>
+<h2>Qué es el spread y cuánto cuesta en el oro</h2>
+<p>El spread es la diferencia entre el precio de compra (ask) y el de venta (bid). Si abres una compra, entras al ask; para cerrarla vendes al bid. Así que cada operación empieza perdiendo el spread, y lo pagas tanto si ganas como si pierdes.</p>
+<p>En XAUUSD, con dos decimales, un punto son 0,01 USD de precio: 20 puntos son 0,20 USD. Y como un lote son 100 onzas (lo explicamos en <a href="/blog/gestion-riesgo-oro-ea-03-por-operacion/">el post del 0,3% por operación</a>), el coste en dinero es:</p>
+<ul>
+<li>0,01 lotes con 20 puntos de spread → <b>0,20 USD</b> por operación.</li>
+<li>0,10 lotes → <b>2 USD</b>.</li>
+<li>1 lote → <b>20 USD</b>.</li>
+</ul>
+<h2>Lo que medimos en nuestra cuenta de FP Trading</h2>
+<p>Registramos el spread de XAUUSD en nuestra cuenta de FP Trading minuto a minuto el lunes 16 de noviembre de 2026, desde la apertura de la semana (01:00 hora del servidor, GMT+2) hasta las 14:50: <b>830 minutos</b> y unos 420.000 ticks. Esto es lo que salió:</p>
+<ul>
+<li>El spread medio del minuto fue de <b>20 puntos</b> en la mediana, con un mínimo de 19.</li>
+<li>En 829 de los 830 minutos, el spread medio no pasó de 22 puntos.</li>
+<li>En el primer minuto de la semana el spread medio fue de 35 puntos, con un máximo de 50.</li>
+<li>A las 07:49 hubo un instante con 50 puntos, en un minuto con 1.393 ticks, casi el triple de un minuto normal (unos 500).</li>
+</ul>
+<figure class="pfig"><img src="/img/blog/spread-oro-minutos-es.webp" width="1200" height="700" loading="lazy" alt="Spread medio y máximo de XAUUSD por minuto en FP Trading el 16 de noviembre de 2026, con los filtros de spread de los 4 EAs JAIAK"><figcaption>830 minutos de spread en nuestra cuenta: casi siempre entre 19 y 22 puntos, con picos de 50 en la apertura semanal y a las 07:49.</figcaption></figure>
+<p>Es un solo día y una sola sesión: no incluye la pausa diaria ni días de noticias importantes. Sirve para ver el orden de magnitud, no como promesa de lo que verás en tu cuenta. Más abajo explicamos cómo medirlo tú.</p>
+<h2>Cuándo sale caro operar oro</h2>
+<p><b>1. Cuando el spread se abre.</b> Lo vimos en la apertura semanal. También pasa en la pausa diaria del oro y en la reapertura, cuando los spreads suelen estar más abiertos durante unos minutos (lo contamos en <a href="/blog/horario-oro-xauusd-mexico/">el horario del oro desde México</a>).</p>
+<p><b>2. Cuando el mercado se mueve poco.</b> El mismo spread pesa más si la vela es pequeña. En nuestro <a href="/estudios/volatilidad-oro-xauusd/">estudio de volatilidad</a>, la vela de una hora a las 14:00 UTC mueve de media 24,93 USD y la de las 04:00 UTC solo 10,55 USD. Un spread de 0,20 USD es el 0,8% del recorrido medio de la primera y el 1,9% de la segunda.</p>
+<p><b>3. Cuando tu bróker cobra más.</b> Aquí es donde más se nota. Con un stop de 8 USD (800 puntos, el tope de stop de <a href="/ea/trend-jury/">Trend Jury</a>), así cambia el coste según el spread:</p>
+<table class="lvtab sptab"><thead><tr><th>Spread</th><th>Con 0,01 lotes</th><th>Con 1 lote</th><th>% de un stop de 8 USD</th></tr></thead><tbody><tr><td>20 puntos (FP Trading, nuestro registro)</td><td>0,20 USD</td><td>20 USD</td><td>2,5%</td></tr><tr><td>39 puntos (FTMO, media en nuestra prueba)</td><td>0,39 USD</td><td>39 USD</td><td>4,9%</td></tr><tr><td>60 puntos (filtro de los presets prop)</td><td>0,60 USD</td><td>60 USD</td><td>7,5%</td></tr></tbody></table>
+<p>Con 60 puntos, un 7,5% del stop se va antes de que la operación empiece a moverse. Por eso una estrategia ajustada con 20 puntos puede dejar de funcionar con 40. Lo vimos en nuestra prueba del 1 al 27 de noviembre de 2026: Trend Jury ganó en FP Trading y perdió en FXIFY y FTMO, y en FTMO, con un spread medio de 39 puntos, Breakout Rider y Angle Shift no llegaron a operar con su filtro de spread estándar.</p>
+<h2>Cómo lo maneja un EA JAIAK</h2>
+<p>Los 4 EAs llevan un filtro de spread: si el spread supera el máximo, no abren operaciones nuevas. Cada uno indica en su página el spread con el que está pensado:</p>
+<ul>
+<li><b><a href="/ea/breakout-rider/">Breakout Rider</a></b> y <b><a href="/ea/angle-shift/">Angle Shift</a></b>: por debajo de 30 puntos.</li>
+<li><b><a href="/ea/ice-cross/">Ice Cross</a></b>: por debajo de 40 puntos.</li>
+<li><b><a href="/ea/trend-jury/">Trend Jury</a></b>: por debajo de 50 puntos.</li>
+</ul>
+<p>En nuestro registro, el spread solo pasó de 30 puntos en tres de los 830 minutos: los dos primeros de la semana y el instante de las 07:49. Es justo el tipo de momento que el filtro está para evitar. Para cuentas de fondeo, donde el spread suele ser mayor, incluimos presets prop con el filtro en 60 puntos (más en <a href="/blog/ea-cuentas-fondeo-prop-firm/">EA en cuenta de fondeo</a>).</p>
+<p>Un consejo: no subas el filtro solo para que el EA opere más. Los parámetros están optimizados con datos de FP Trading, con un spread de unos 20 puntos. Si tu bróker está casi siempre por encima del máximo, el EA casi no operará, y eso te está diciendo que ese bróker no encaja con la estrategia, no que el filtro esté mal.</p>
+<h2>Cómo ver el spread en tu MetaTrader 5</h2>
+<ol>
+<li>En la ventana Observación de Mercado, clic derecho → Columnas → Spread. Verás el spread en puntos de cada símbolo, en directo.</li>
+<li>En el gráfico, abre Propiedades (F8) y activa la línea Ask: la distancia entre la línea Bid y la Ask es el spread.</li>
+<li>Míralo a varias horas, también el lunes en la apertura y alrededor de la pausa diaria, no solo en un momento tranquilo.</li>
+<li>Haz el <a href="/blog/backtest-ea-mt5-ticks-reales/">backtest con ticks reales</a>: así el probador usa el spread real de tu bróker.</li>
+</ol>
+<p>Nosotros desarrollamos y probamos los EAs en FP Trading; si quieres usar el mismo bróker, aquí explicamos cómo <a href="/blog/abrir-cuenta-fp-trading-eas-jaiak-gratis/">abrir cuenta en FP Trading y usar los 4 EAs gratis</a>. Un spread bajo no garantiza beneficios: solo reduce un coste que se paga en todas las operaciones.</p>
+</div>
+      <aside class="tgbox" data-jaiak="tg"><div class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></div><div class="tb-c"><h2>Recibe cada operación en directo</h2><p>Únete gratis al canal de Telegram <b>@jaiakgoldsignals</b>: cada entrada de los 4 EAs con su stop y objetivo, el resultado de todas las operaciones (también las perdedoras), los niveles del oro cada mañana y el resumen del día.</p><p class="cta-row"><a class="btn btn-cyan" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Unirme al canal gratis →</a></p></div></aside>
+      <aside class="affbox" data-jaiak="aff"><h2>Opera el oro con el bróker que usamos</h2><p>Los EAs JAIAK se desarrollan y prueban en <b>FP Trading</b>: spreads ajustados en XAUUSD, MetaTrader 5 y, con cuenta FP Trading, los 4 EAs son gratis.</p><p class="cta-row"><a class="btn btn-cyan" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Abrir cuenta en FP Trading →</a></p><p class="fine">Enlace de afiliado: si abres una cuenta, BestGlobalBroker.com puede recibir una comisión del bróker, sin coste para ti. Los CFD son instrumentos complejos y conllevan un alto riesgo de perder dinero rápidamente debido al apalancamiento.</p></aside>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Compartir</span><a class="sh sh-x" href="https://x.com/intent/post?text=Spread%20del%20oro%20en%20MT5%3A%20cu%C3%A1ndo%20es%20caro%20operar%20y%20c%C3%B3mo%20lo%20maneja%20un%20EA&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Compartir: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F&amp;text=Spread%20del%20oro%20en%20MT5%3A%20cu%C3%A1ndo%20es%20caro%20operar%20y%20c%C3%B3mo%20lo%20maneja%20un%20EA" target="_blank" rel="noopener" aria-label="Compartir: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=Spread%20del%20oro%20en%20MT5%3A%20cu%C3%A1ndo%20es%20caro%20operar%20y%20c%C3%B3mo%20lo%20maneja%20un%20EA%20https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F" target="_blank" rel="noopener" aria-label="Compartir: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F" target="_blank" rel="noopener" aria-label="Compartir: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fspread-oro-mt5-cuando-es-caro-ea%2F" target="_blank" rel="noopener" aria-label="Compartir: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <section class="pg-sec buybox">
+        <h2>Los 4 EAs JAIAK V1</h2>
+        <div class="minis"><a class="mini acc-jury" href="/ea/trend-jury/"><b>JAIAK Trend Jury</b><span>EA de tendencia por votación para XAUUSD M1</span></a><a class="mini acc-angle" href="/ea/angle-shift/"><b>JAIAK Angle Shift</b><span>EA de momentum por ángulo de pendiente para XAUUSD M5</span></a><a class="mini acc-rider" href="/ea/breakout-rider/"><b>JAIAK Breakout Rider</b><span>EA de giros de tendencia y rupturas para XAUUSD M1</span></a><a class="mini acc-ice" href="/ea/ice-cross/"><b>JAIAK Ice Cross</b><span>Cruce de EMAs filtrado para XAUUSD M1</span></a></div>
+      </section>
+      <section class="pg-sec">
+        <h2>Te puede interesar</h2>
+        <ul class="morelist"><li><a href="/blog/horario-oro-xauusd-mexico/">Horario del oro (XAUUSD) en México: cuándo se mueve más</a></li><li><a href="/blog/ea-cuentas-fondeo-prop-firm/">EA en cuenta de fondeo (prop firm): qué revisar antes</a></li><li><a href="/blog/gestion-riesgo-oro-ea-03-por-operacion/">Riesgo en oro con un EA: el 0,3% por operación en números</a></li><li><a href="/estudios/volatilidad-oro-xauusd/">Estudio: volatilidad del oro por hora, día y mes (2025-2026)</a></li></ul>
+      </section>
+      <p class="fine">Operar con CFDs y divisas apalancadas conlleva un alto riesgo de pérdida. Los resultados pasados, reales o simulados, no garantizan resultados futuros. Este contenido no es asesoramiento financiero.</p>
+    </article>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p class="pg-footnav"><a href="/">BestGlobalBroker.com</a> · <a href="/#eas">EAs</a> · <a href="/blog/">Blog</a> · <a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Canal de señales @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener">YouTube</a> · <a href="https://t.me/jackzmaertens" target="_blank" rel="noopener">Contacto</a></p>
+      <p class="pg-footnav pg-legal"><a href="/legal/terminos/">Términos</a> · <a href="/legal/privacidad/">Privacidad</a> · <a href="/legal/riesgo/">Aviso de riesgo</a> · <a href="/legal/afiliacion/">Afiliación</a> · <a href="/niveles-oro/">Niveles del oro</a> · <a href="/estudios/volatilidad-oro-xauusd/">Estudio de volatilidad</a> · <a href="/sobre-nosotros/">Sobre nosotros</a> · <a href="/autor/">Autor</a></p>
+      <p class="riskbox">Operar con CFDs y divisas apalancadas conlleva un alto riesgo de pérdida. Los resultados pasados, reales o simulados, no garantizan resultados futuros. Este contenido no es asesoramiento financiero.</p>
+      <p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>
+    </div>
+  </footer>
+  <a class="tg" href="https://t.me/jackzmaertens" target="_blank" rel="noopener" aria-label="Telegram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+  </a>
+  <a class="tgjoin" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Canal de señales de oro en Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span class="tj-live"></span><span class="tj-t">Señales de oro gratis<small> · en directo</small></span></a>
+</body>
+</html>
