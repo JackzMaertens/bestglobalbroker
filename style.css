@@ -423,3 +423,36 @@ body.lock { overflow: hidden; }
 .tgbox p { color: var(--muted, #a8cddc); }
 @media (max-width: 560px) { .tgbox { flex-direction: column; gap: 12px; } }
 @media print { .tgjoin, .tgbox { display: none; } }
+
+/* 6 Dec 2026: hero offer, free-route stepper, capital guide, real-chart gallery */
+.hero-offer { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 18px; padding: 12px 16px; border: 1px solid rgba(255,214,90,.55); border-radius: 12px; background: linear-gradient(90deg, rgba(255,214,90,.12), rgba(255,214,90,.03)); color: #fff3cf; font-size: 15px; line-height: 1.45; transition: border-color .2s, background .2s; }
+.hero-offer:hover { border-color: var(--warn); background: linear-gradient(90deg, rgba(255,214,90,.2), rgba(255,214,90,.05)); }
+.ho-tag { flex: 0 0 auto; padding: 3px 9px; border-radius: 6px; background: var(--warn); color: #1a1200; font: 800 12px var(--mono); letter-spacing: .06em; }
+.ho-txt { flex: 1 1 220px; } .ho-txt b { color: #fff; }
+.ho-cta { flex: 0 0 auto; color: var(--warn); font-weight: 700; font-size: 14px; }
+.gs { margin: 48px auto 0; max-width: 1080px; }
+.gs-title { text-align: center; font-size: 24px; } .gs-desc { text-align: center; color: #a8cddc; margin: 8px auto 24px; max-width: 640px; }
+.gs-steps { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; counter-reset: none; }
+.gs-step { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 18px 20px; }
+.gs-step:not(:last-child)::after { content: "→"; position: absolute; right: -14px; top: 30px; color: var(--cyan); font: 700 18px var(--mono); }
+.gs-n { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: rgba(0,230,220,.12); border: 1px solid var(--cyan); color: var(--cyan); font: 800 15px var(--mono); margin-bottom: 12px; }
+.gs-step h3 { font-size: 16.5px; margin-bottom: 6px; } .gs-step p { color: #b9dbe8; font-size: 14px; }
+.gs-need { text-align: center; color: var(--muted); font-size: 14px; margin-top: 18px; }
+.gs-cta { text-align: center; margin-top: 16px; }
+.capital { margin: 44px auto 0; max-width: 920px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--warn); border-radius: var(--radius); padding: 26px 28px; }
+.capital h3 { font-size: 21px; margin-bottom: 8px; } .capital > p { color: #b9dbe8; }
+.cap-wrap { overflow-x: auto; margin: 16px 0 12px; }
+.cap-t { width: 100%; border-collapse: collapse; font-size: 15px;  }
+.cap-t th, .cap-t td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+.cap-t thead th { color: var(--muted); font-weight: 600; font-size: 13px; vertical-align: bottom; } .cap-t thead small { font-weight: 400; color: var(--dim); }
+.cap-t tbody th { color: #fff; font-weight: 600; } .cap-t td b { color: var(--up); } .cap-all th, .cap-all td { border-bottom: 0; background: rgba(0,230,220,.05); }
+.cap-note { color: var(--muted); font-size: 13px; }
+.gal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 1080px; margin: 0 auto; }
+.gal-f { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.gal-f img { display: block; width: 100%; height: auto; } .gal-f figcaption { padding: 10px 14px; color: #a8cddc; font-size: 14px; }
+.gal-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+@media (max-width: 980px) { .gs-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gs-step:not(:last-child)::after { display: none; } }
+@media (max-width: 560px) { .gs-steps, .gal { grid-template-columns: 1fr; } .capital { padding: 20px 14px; } .hero-offer { font-size: 14px; } .cap-t { font-size: 13.5px; } .cap-t th, .cap-t td { padding: 9px 6px; } .cap-t thead small { display: block; } }
+
+/* mobile: floating Telegram pill appears after the hero so it does not cover the free offer */
+@media (max-width: 760px) { body.tgjoin-hide .tgjoin { opacity: 0; pointer-events: none; transform: translateY(12px); } .tgjoin { transition: opacity .25s, transform .25s; } }

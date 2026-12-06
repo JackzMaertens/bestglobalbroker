@@ -220,3 +220,6 @@
     var h = location.hash.slice(1); if (["terms", "privacy", "risk", "affiliate"].indexOf(h) >= 0) openModal(h);
   });
 })();
+
+/* hide the floating Telegram pill on mobile while the hero is on screen */
+(function () { var hero = document.querySelector(".hero"); if (!hero || !window.IntersectionObserver) return; document.body.classList.add("tgjoin-hide"); new IntersectionObserver(function (e) { document.body.classList.toggle("tgjoin-hide", e[0].isIntersecting); }, { threshold: 0.35 }).observe(hero); })();

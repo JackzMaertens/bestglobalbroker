@@ -133,3 +133,8 @@ figure img { display: block; width: 100%; height: auto; border-radius: var(--rad
 .pg-disc a{color:#FED36D}
 .vfig{margin:22px 0;padding:16px 14px 10px;background:#060C12;border:1px solid rgba(150,170,180,.15);border-radius:12px}
 .vfig figcaption{margin-top:8px;color:#96AAB4;font-size:.8rem;line-height:1.45}
+
+.depnote{margin:22px 0 0;padding:18px 20px;border:1px solid rgba(150,170,180,.2);border-left:3px solid #FED36D;border-radius:0 10px 10px 0;background:rgba(254,211,109,.05)}
+.depnote h3{font-size:1.05rem;margin:0 0 8px}
+.depnote ul{margin:0;padding-left:18px}
+.depnote li{margin:6px 0;color:#b9d3dc;font-size:.95rem}

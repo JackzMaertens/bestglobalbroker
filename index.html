@@ -44,7 +44,7 @@
 
   <link rel="preload" href="/fonts/Inter-latin-UcC73FwrK3.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css?v=1">
-  <link rel="stylesheet" href="/style.css?v=13">
+  <link rel="stylesheet" href="/style.css?v=15">
 
   <script type="application/ld+json">
 {
@@ -299,7 +299,7 @@
      "name": "¿Qué capital necesito?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "FPTrading permite abrir cuenta desde $100, pero en oro el lote mínimo (0.01) ya arriesga unos $6–8 por operación con los stops de estos EAs. Para usar el riesgo por defecto (0,3% por operación) recomendamos unos $3.000 por EA; con menos capital el riesgo real de cada operación será mayor que el configurado (o el EA la omitirá). Desde la versión 1.20 se incluyen ajustes para cuentas pequeñas: Trend Jury, Breakout Rider e Ice Cross desde 500 USD y Angle Shift desde 1.000 USD, al 1% de riesgo y sin que el lote mínimo arriesgue nunca más del 2% de la cuenta."
+      "text": "FPTrading permite abrir cuenta desde 100 USD y con eso ya recibes los EAs, pero no recomendamos operarlos con ese saldo: en el oro el lote mínimo (0,01) arriesga entre 3 y 21 USD por operación con los stops de estos EAs. Con los ajustes para cuentas pequeñas (1% de riesgo) el mínimo es 500 USD para Trend Jury, Breakout Rider e Ice Cross y 1.000 USD para Angle Shift (2.500 USD los 4 a la vez). Para el riesgo estándar (0,3% por operación) recomendamos 3.000 USD para Trend Jury y Breakout Rider, 2.000 para Ice Cross y 5.000 para Angle Shift. Tienes la tabla completa en la guía de capital."
      }
     },
     {
@@ -330,7 +330,7 @@
   }
  ]
 }
-  </script>
+</script>
 </head>
 <body>
   <a class="skip" href="#main">Saltar al contenido</a>
@@ -380,9 +380,10 @@
           <h1><span data-i18n="hero_t1">Cuatro algoritmos para el oro.</span> <span class="glow" data-i18n="hero_t2">Una sola familia.</span></h1>
           <p class="lead" data-i18n="hero_lead">Expert Advisors para MetaTrader 5 diseñados para operar <b>XAUUSD en paralelo</b>, cada uno con su propia estrategia, su propio número mágico y la misma gestión de riesgo. Pago único, archivos .ex5 descargables y paneles en gráfico que te enseñan en cada momento qué está pensando el EA.</p>
           <div class="cta-row">
-            <a class="btn btn-cyan" href="#eas"><span data-i18n="hero_cta1">Ver los 4 EAs</span> →</a>
-            <a class="btn btn-ghost" href="#precios"><span data-i18n="hero_cta2">Gratis con FPTrading</span></a>
+            <a class="btn btn-cyan" href="#gratis"><span data-i18n="hero_cta_free">Los 4 EAs gratis</span> →</a>
+            <a class="btn btn-ghost" href="#eas"><span data-i18n="hero_cta1">Ver los 4 EAs</span></a>
           </div>
+          <a class="hero-offer" href="#gratis"><span class="ho-tag" data-i18n="hero_offer_tag">GRATIS</span><span class="ho-txt" data-i18n="hero_offer"><b>Los 4 EAs gratis</b> con tu cuenta FPTrading: la abres, depositas y te los enviamos.</span><span class="ho-cta" data-i18n="hero_offer_cta">Cómo funciona →</span></a>
           <a class="hero-live" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><span class="live-dot"></span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span data-i18n="hero_live">Señales en directo en Telegram</span> <b>@jaiakgoldsignals</b></a>
           <p class="sub" data-i18n="hero_sub">Licencia de por vida · Pago en USDT o USDC · Soporte por Telegram</p>
           <ul class="facts">
@@ -609,6 +610,24 @@
     </section>
 
     <!-- TEAM -->
+    <!-- REAL CHARTS -->
+    <section id="en-vivo" class="sec">
+      <div class="wrap">
+        <header class="sec-h">
+          <div class="eyebrow" data-i18n="gal_eyebrow">EN TU GRÁFICO</div>
+          <h2 data-i18n="gal_title">Así son los paneles de cada EA</h2>
+          <p data-i18n="gal_desc">Cada EA dibuja en tu MetaTrader 5 un panel que muestra qué ve y qué decide en cada momento. Las operaciones de la cuenta de seguimiento se publican en directo en Telegram y sus resultados están en Myfxbook.</p>
+        </header>
+        <div class="gal">
+          <figure class="gal-f"><a href="/ea/trend-jury/" data-href-en="/en/ea/trend-jury/"><img src="/img/ea/trend-jury-panel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Trend Jury: votación de 4 indicadores" data-alt-en="Trend Jury: 4-indicator vote"></a><figcaption data-i18n="gal_c1">Trend Jury: votación de 4 indicadores</figcaption></figure>
+          <figure class="gal-f"><a href="/ea/angle-shift/" data-href-en="/en/ea/angle-shift/"><img src="/img/ea/angle-shift-panel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Angle Shift: ángulo de la tendencia en M5" data-alt-en="Angle Shift: M5 trend angle"></a><figcaption data-i18n="gal_c2">Angle Shift: ángulo de la tendencia en M5</figcaption></figure>
+          <figure class="gal-f"><a href="/ea/breakout-rider/" data-href-en="/en/ea/breakout-rider/"><img src="/img/ea/breakout-rider-panel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Breakout Rider: rupturas con perfil de volumen" data-alt-en="Breakout Rider: breakouts with volume profile"></a><figcaption data-i18n="gal_c3">Breakout Rider: rupturas con perfil de volumen</figcaption></figure>
+          <figure class="gal-f"><a href="/ea/ice-cross/" data-href-en="/en/ea/ice-cross/"><img src="/img/ea/ice-cross-panel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Ice Cross: cruces de medias filtrados" data-alt-en="Ice Cross: filtered EMA crosses"></a><figcaption data-i18n="gal_c4">Ice Cross: cruces de medias filtrados</figcaption></figure>
+        </div>
+        <div class="gal-links"><a class="btn btn-ghost" href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" target="_blank" rel="noopener"><span data-i18n="gal_mfx">Ver resultados en Myfxbook →</span></a><a class="btn btn-ghost" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><span data-i18n="gal_tg">Operaciones en directo en Telegram →</span></a></div>
+      </div>
+    </section>
+
     <section id="equipo" class="sec alt">
       <div class="wrap">
         <header class="sec-h">
@@ -656,7 +675,7 @@
             <div class="plan-tag" data-i18n="plan1_tag">RECOMENDADO</div>
             <h3 data-i18n="plan1_name">Con cuenta FPTrading</h3>
             <div class="price"><b data-i18n="plan1_price">$0</b><span data-i18n="plan1_per">los 4 EAs incluidos</span></div>
-            <p data-i18n="plan1_desc">Abre tu cuenta en FPTrading con nuestro enlace, deposita al menos $100 (es tu dinero, retirable cuando quieras) y te damos acceso a la descarga.</p>
+            <p data-i18n="plan1_desc">Abre tu cuenta en FPTrading con nuestro enlace, deposita (mínimo 100 USD; para operar con los EAs recomendamos desde 500 USD) y te damos acceso a la descarga.</p>
             <ul class="ticks">
               <li data-i18n="plan1_f1">Los 4 EAs JAIAK V1 y sus archivos .set optimizados</li><li data-i18n="plan1_f2">Para usar en tu cuenta FPTrading</li>
               <li data-i18n="plan1_f3">Actualizaciones V1.x incluidas</li><li data-i18n="plan1_f4">Ayuda de instalación por Telegram</li>
@@ -674,6 +693,33 @@
             <a class="btn btn-ghost btn-block" href="#eas"><span data-i18n="plan2_btn">Elegir EA →</span></a>
             <p class="nocrypto" data-i18n="nocrypto">¿No puedes pagar en cripto? <a href="https://t.me/jackzmaertens" target="_blank" rel="noopener">Escríbenos por Telegram</a> y buscamos otra forma de pago.</p>
           </article>
+        </div>
+        <div class="gs" id="gratis">
+          <h3 class="gs-title" data-i18n="gs_title">Los 4 EAs gratis en 4 pasos</h3>
+          <p class="gs-desc" data-i18n="gs_desc">Esto es exactamente lo que pasa desde que abres la cuenta hasta que el primer EA está en tu gráfico.</p>
+          <ol class="gs-steps">
+            <li class="gs-step"><span class="gs-n">1</span><h3 data-i18n="gs1_t">Abre tu cuenta</h3><p data-i18n="gs1_d">Regístrate en FPTrading con nuestro enlace y verifica tu identidad (documento y justificante de domicilio). Elige una cuenta MT5.</p></li>
+            <li class="gs-step"><span class="gs-n">2</span><h3 data-i18n="gs2_t">Deposita</h3><p data-i18n="gs2_d">El mínimo de FPTrading es 100 USD, pero para operar con los EAs recomendamos desde 500 USD (mira la guía de capital de abajo). Es tu dinero y lo retiras cuando quieras.</p></li>
+            <li class="gs-step"><span class="gs-n">3</span><h3 data-i18n="gs3_t">Envíanos tu número de cuenta</h3><p data-i18n="gs3_d">Desde el formulario o por Telegram. Solo necesitamos el número de cuenta MT5, nunca tu contraseña.</p></li>
+            <li class="gs-step"><span class="gs-n">4</span><h3 data-i18n="gs4_t">Recibe e instala</h3><p data-i18n="gs4_d">Comprobamos que la cuenta está con nosotros y te enviamos los 4 EAs con sus archivos .set. En FPTrading no necesitan clave. Si te atascas, te ayudamos por Telegram.</p></li>
+          </ol>
+          <p class="gs-need" data-i18n="gs_need">Qué necesitas: documento de identidad · MetaTrader 5 en tu PC · un VPS (recomendado) para que los EAs operen 24/5</p>
+          <div class="gs-cta"><a class="btn btn-cyan" href="https://portal.fptrading.com/register?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored"><span data-i18n="gs_btn">Abrir cuenta FPTrading →</span></a></div>
+        </div>
+        <div class="capital" id="capital">
+          <h3 data-i18n="cap_title">¿Con cuánto capital empezar?</h3>
+          <p data-i18n="cap_desc">Con 100 USD puedes abrir la cuenta y recibir los EAs, pero no recomendamos operarlos con ese saldo: en el oro el lote mínimo es 0,01 y, con los stops de estos EAs, una sola operación arriesgaría entre el 3% y el 20% de la cuenta.</p>
+          <div class="cap-wrap"><table class="cap-t">
+            <thead><tr><th scope="col" data-i18n="cap_h_ea">EA</th><th scope="col" data-i18n="cap_h_min">Mínimo<br><small>ajustes de cuenta pequeña, 1% de riesgo</small></th><th scope="col" data-i18n="cap_h_rec">Recomendado<br><small>riesgo estándar, 0,3% por operación</small></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Trend Jury</th><td><b>500 USD</b></td><td>3.000 USD</td></tr>
+              <tr><th scope="row">Breakout Rider</th><td><b>500 USD</b></td><td>3.000 USD</td></tr>
+              <tr><th scope="row">Ice Cross</th><td><b>500 USD</b></td><td>2.000 USD</td></tr>
+              <tr><th scope="row">Angle Shift</th><td><b>1.000 USD</b></td><td>5.000 USD</td></tr>
+              <tr class="cap-all"><th scope="row" data-i18n="cap_all">Los 4 a la vez</th><td><b>2.500 USD</b></td><td>13.000 USD</td></tr>
+            </tbody>
+          </table></div>
+          <p class="cap-note" data-i18n="cap_note">Cálculo: el stop típico de cada EA con 0,01 lotes (unos 3–21 USD según el EA, datos de backtest de septiembre a diciembre de 2026) dividido por el riesgo por operación. Con menos capital del indicado, el riesgo real de cada operación es mayor que el configurado o el EA la omite. Las cifras son orientativas y no garantizan resultados.</p>
         </div>
       </div>
     </section>
@@ -698,7 +744,7 @@
           <div class="path">
             <h3 data-i18n="dl_b_title">Gratis con FPTrading</h3>
             <ol>
-              <li data-i18n="dl_b1">Abre tu cuenta con nuestro enlace de afiliado.</li><li data-i18n="dl_b2">Deposita al menos $100.</li>
+              <li data-i18n="dl_b1">Abre tu cuenta con nuestro enlace de afiliado.</li><li data-i18n="dl_b2">Deposita: mínimo 100 USD, recomendado desde 500 USD para operar.</li>
               <li data-i18n="dl_b3">Envíanos tu número de cuenta en el formulario.</li><li data-i18n="dl_b4">Lo verificamos y te enviamos la descarga (en FPTrading no hace falta clave).</li>
             </ol>
           </div>
@@ -785,7 +831,7 @@
           <details><summary data-i18n="faq_q9">¿En qué redes puedo pagar?</summary><p data-i18n="faq_a9">USDT y USDC en las redes que muestra la pasarela de pago al pagar (por ejemplo TRON, Ethereum, BNB Chain o Solana). Elige siempre la misma red en tu wallet que en la pantalla de pago: un envío por la red equivocada puede perderse.</p></details>
           <details><summary data-i18n="faq_q10">¿Y si no puedo pagar con USDT o USDC?</summary><p data-i18n="faq_a10">Escríbenos por Telegram (botón azul de la esquina) y te proponemos otra forma de pago. El resto del proceso es igual: nos das tu número de cuenta MT5 y te enviamos el EA con tu clave de licencia.</p></details>
           <details><summary data-i18n="faq_q3">¿Funcionan con otros brokers?</summary><p data-i18n="faq_a3">La licencia individual funciona con cualquier broker MT5, pero los parámetros están optimizados con datos de FPTrading (spread del oro de unos 20 puntos) y el resultado cambia con el spread de cada broker. En nuestra prueba del 1 al 27 de noviembre de 2026, Trend Jury ganó en FPTrading y perdió en FXIFY y FTMO, y en FTMO (spread medio de 39 puntos) Breakout Rider y Angle Shift no llegaron a operar con su filtro de spread estándar. Para cuentas de fondeo incluimos presets prop (filtro de spread 60, pérdida diaria máxima 2%).</p></details>
-          <details><summary data-i18n="faq_q4">¿Qué capital necesito?</summary><p data-i18n="faq_a4">FPTrading permite abrir cuenta desde $100, pero en oro el lote mínimo (0.01) ya arriesga unos $6–8 por operación con los stops de estos EAs. Para usar el riesgo por defecto (0,3% por operación) recomendamos unos $3.000 por EA; con menos capital el riesgo real de cada operación será mayor que el configurado (o el EA la omitirá). Desde la versión 1.20 se incluyen ajustes para cuentas pequeñas: Trend Jury, Breakout Rider e Ice Cross desde 500 USD y Angle Shift desde 1.000 USD, al 1% de riesgo y sin que el lote mínimo arriesgue nunca más del 2% de la cuenta.</p></details>
+          <details><summary data-i18n="faq_q4">¿Qué capital necesito?</summary><p data-i18n="faq_a4">FPTrading permite abrir cuenta desde 100 USD y con eso ya recibes los EAs, pero no recomendamos operarlos con ese saldo: en el oro el lote mínimo (0,01) arriesga entre 3 y 21 USD por operación con los stops de estos EAs. Con los ajustes para cuentas pequeñas (1% de riesgo) el mínimo es 500 USD para Trend Jury, Breakout Rider e Ice Cross y 1.000 USD para Angle Shift (2.500 USD los 4 a la vez). Para el riesgo estándar (0,3% por operación) recomendamos 3.000 USD para Trend Jury y Breakout Rider, 2.000 para Ice Cross y 5.000 para Angle Shift. Tienes la tabla completa en <a href="#capital">la guía de capital</a>.</p></details>
           <details><summary data-i18n="faq_q5">¿Necesito un VPS?</summary><p data-i18n="faq_a5">Es muy recomendable: los EAs solo operan mientras MT5 está abierto y conectado. Un VPS cerca del servidor del broker lo mantiene 24/5.</p></details>
           <details><summary data-i18n="faq_q6">¿Están garantizados los resultados?</summary><p data-i18n="faq_a6">No. Ningún EA puede garantizar beneficios. Publicamos cómo los validamos y te enseñamos los informes de backtest, pero el rendimiento pasado no asegura el futuro y puedes perder dinero.</p></details>
           <details><summary data-i18n="faq_q7">¿Qué pasa con las actualizaciones?</summary><p data-i18n="faq_a7">Las mejoras de la versión V1 (V1.1, V1.2…) son gratuitas para quien ya tiene el EA. Te avisamos por email cuando haya una nueva.</p></details>
@@ -844,8 +890,8 @@
   </div>
 
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
-  <script src="/translations.js?v=14" defer></script>
-  <script src="/script.js?v=9" defer></script>
+  <script src="/translations.js?v=15" defer></script>
+  <script src="/script.js?v=10" defer></script>
   <a class="tgjoin" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Canal de señales de oro en Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span class="tj-live"></span><span class="tj-t" data-i18n="tgjoin">Señales de oro gratis<small> · en directo</small></span></a>
 </body>
 </html>
