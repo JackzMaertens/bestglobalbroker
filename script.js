@@ -223,3 +223,30 @@
 
 /* hide the floating Telegram pill on mobile while the hero is on screen */
 (function () { var hero = document.querySelector(".hero"); if (!hero || !window.IntersectionObserver) return; document.body.classList.add("tgjoin-hide"); new IntersectionObserver(function (e) { document.body.classList.toggle("tgjoin-hide", e[0].isIntersecting); }, { threshold: 0.35 }).observe(hero); })();
+
+/* Newsletter (EmailOctopus form): page language, translated labels, required consent */
+(function () {
+  var box = document.getElementById("nl-box"); if (!box) return;
+  function L() { return (document.documentElement.lang || "es").slice(0, 2) === "en" ? "en" : "es"; }
+  function T(k) { var tr = window.translations; return (tr && tr[L()] && tr[L()][k]) || ""; }
+  var ERR = { "Your email address is required.": "nl_err_email", "Your email address looks incorrect, please try again.": "nl_err_email",
+    "Please check the checkbox to indicate your consent.": "nl_err_consent", "Sorry, an unknown error has occurred. Please try again later.": "nl_err" };
+  var busy = false;
+  function fix() {
+    if (busy) return; busy = true;
+    try {
+      var f = box.querySelector("form.emailoctopus-form");
+      if (f) {
+        var hid = f.querySelector('input[type=hidden][aria-label="Idioma"]'); if (hid) hid.value = L();
+        var em = f.querySelector("input[type=email]"); if (em && T("nl_ph") && em.placeholder !== T("nl_ph")) { em.placeholder = T("nl_ph"); em.setAttribute("aria-label", T("nl_ph")); }
+        var sb = f.querySelector("[type=submit]"); if (sb && T("nl_btn") && sb.value !== T("nl_btn")) sb.value = T("nl_btn");
+        var c = f.querySelector(".emailoctopus-form-row-consent input"); if (c) c.required = true;
+        var lb = f.querySelector(".emailoctopus-form-row-consent label"); if (lb && T("nl_consent") && !lb.getAttribute("data-tr")) { lb.innerHTML = T("nl_consent"); lb.setAttribute("data-tr", "1"); }
+      }
+      var ok = box.querySelector(".emailoctopus-success-message"); if (ok && ok.textContent && T("nl_ok") && ok.textContent !== T("nl_ok")) ok.textContent = T("nl_ok");
+      var er = box.querySelector(".emailoctopus-error-message"); if (er && ERR[er.textContent] && T(ERR[er.textContent])) er.textContent = T(ERR[er.textContent]);
+    } finally { busy = false; }
+  }
+  new MutationObserver(fix).observe(box, { childList: true, subtree: true, characterData: true });
+  fix();
+})();

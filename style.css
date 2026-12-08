@@ -456,3 +456,29 @@ body.lock { overflow: hidden; }
 
 /* mobile: floating Telegram pill appears after the hero so it does not cover the free offer */
 @media (max-width: 760px) { body.tgjoin-hide .tgjoin { opacity: 0; pointer-events: none; transform: translateY(12px); } .tgjoin { transition: opacity .25s, transform .25s; } }
+
+/* ---------- Newsletter (EmailOctopus) ---------- */
+.nl { display: grid; grid-template-columns: 1.05fr 1fr; gap: 34px; align-items: center; background: linear-gradient(135deg, #0a1c2a, #060c12); border: 1px solid var(--line-2); border-radius: var(--radius); padding: 34px 36px; box-shadow: var(--shadow); }
+.nl-t h2 { font-size: clamp(24px, 3vw, 34px); font-weight: 800; margin: 6px 0 12px; }
+.nl-t p { color: #b9dbe8; font-size: 16px; }
+.nl-ticks { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 6px; color: #b9dbe8; font-size: 15px; }
+.nl-ticks li::before { content: "✓"; color: var(--up); margin-right: 8px; font-weight: 700; }
+.nl-box { min-height: 150px; }
+.nl-note { margin-top: 10px; color: var(--muted); font-size: 12.5px; }
+#newsletter .inline-container { background: transparent !important; padding: 0 !important; max-width: none !important; }
+#newsletter .emailoctopus-form-wrapper { margin: 0 !important; }
+#newsletter .emailoctopus-form input[type=email] { width: 100%; height: 50px; border-radius: 10px; border: 1px solid var(--line-2); background: #050c13; color: var(--text); padding: 0 14px; font: 400 16px var(--font); }
+#newsletter .emailoctopus-form input[type=email]::placeholder { color: var(--muted); }
+#newsletter .emailoctopus-form input[type=email]:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(0, 230, 220, .18); }
+#newsletter .emailoctopus-form input[type=submit] { width: 100%; height: 50px; border: 0; border-radius: 10px; background: var(--up); color: #04140d; font: 800 16px var(--font); cursor: pointer; margin-top: 4px; }
+#newsletter .emailoctopus-form input[type=submit]:hover { filter: brightness(1.08); }
+#newsletter .emailoctopus-form input[type=submit][disabled] { opacity: .6; cursor: wait; }
+#newsletter .emailoctopus-form-row-consent { display: flex; gap: 10px; align-items: flex-start; margin-top: 10px; color: #b9dbe8; font-size: 13px; line-height: 1.45; }
+#newsletter .emailoctopus-form-row-consent input { margin-top: 3px; width: 16px; height: 16px; accent-color: var(--up); flex: none; }
+#newsletter .emailoctopus-form-row-consent a { color: var(--cyan); text-decoration: underline; }
+#newsletter .emailoctopus-success-message { color: var(--up); font-weight: 700; font-size: 16px; }
+#newsletter .emailoctopus-error-message { color: #ff8a8a; font-size: 14px; }
+#newsletter .mastfoot p, #newsletter .mastfoot a { color: var(--dim) !important; font-size: 11px; text-align: left; }
+#newsletter .emailoctopus-form-row-consent label, #newsletter .emailoctopus-form-row-consent { color: #b9dbe8 !important; font-size: 13px !important; opacity: 1 !important; }
+#newsletter .emailoctopus-form-row-consent input[type=checkbox] { -webkit-appearance: auto !important; appearance: auto !important; width: 16px !important; height: 16px !important; min-width: 16px; border-radius: 3px !important; padding: 0 !important; background: none !important; box-shadow: none !important; }
+@media (max-width: 860px) { .nl { grid-template-columns: 1fr; padding: 26px 20px; gap: 20px; } }
