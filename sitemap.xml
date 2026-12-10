@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://bestglobalbroker.com/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/"/>
@@ -101,7 +101,7 @@
   </url>
   <url>
     <loc>https://bestglobalbroker.com/en/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/"/>
@@ -412,5 +412,21 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/oro-xauusd-niveles-semana-7-diciembre-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-xauusd-levels-week-7-december-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/oro-xauusd-niveles-semana-7-diciembre-2026/"/>
+  </url>
+  <url>
+    <loc>https://bestglobalbroker.com/blog/cuenta-standard-vs-raw-fp-trading-coste-oro/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/cuenta-standard-vs-raw-fp-trading-coste-oro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/fp-trading-standard-vs-raw-gold-cost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/cuenta-standard-vs-raw-fp-trading-coste-oro/"/>
+  </url>
+  <url>
+    <loc>https://bestglobalbroker.com/en/blog/fp-trading-standard-vs-raw-gold-cost/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/cuenta-standard-vs-raw-fp-trading-coste-oro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/fp-trading-standard-vs-raw-gold-cost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/cuenta-standard-vs-raw-fp-trading-coste-oro/"/>
   </url>
 </urlset>
