@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Retroceso a la EMA: estrategia de oro para la app de MT5</title>
+  <meta name="description" content="Opera oro desde la app de MT5 con EMA 200, EMA 9 y 21 y ATR: configuración paso a paso, las 6 reglas, stop, objetivo, lotaje y cuándo no operar.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#060c12">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://bestglobalbroker.com/blog/estrategia-retroceso-ema-oro-app-mt5/">
+  <link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/estrategia-retroceso-ema-oro-app-mt5/">
+  <link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/ema-trend-pullback-phone-strategy/">
+  <link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/estrategia-retroceso-ema-oro-app-mt5/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bestglobalbroker.com/blog/estrategia-retroceso-ema-oro-app-mt5/">
+  <meta property="og:site_name" content="BestGlobalBroker.com">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Retroceso a la EMA: estrategia de oro para la app de MT5">
+  <meta property="og:description" content="Opera oro desde la app de MT5 con EMA 200, EMA 9 y 21 y ATR: configuración paso a paso, las 6 reglas, stop, objetivo, lotaje y cuándo no operar.">
+  <meta property="og:image" content="https://bestglobalbroker.com/img/blog/lab1-ema-pullback-es.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:video" content="https://bestglobalbroker.com/img/blog/lab1-ema-pullback.mp4">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@JackzMaertens">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/Inter-latin-UcC73FwrK3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">
+  <link rel="stylesheet" href="/style.css?v=16">
+  <link rel="stylesheet" href="/pages.css?v=15">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Retroceso a la EMA: una estrategia de oro para operar desde la app de MT5",
+   "description": "Opera oro desde la app de MT5 con EMA 200, EMA 9 y 21 y ATR: configuración paso a paso, las 6 reglas, stop, objetivo, lotaje y cuándo no operar.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "mainEntityOfPage": "https://bestglobalbroker.com/blog/estrategia-retroceso-ema-oro-app-mt5/",
+   "image": "https://bestglobalbroker.com/img/blog/lab1-ema-pullback-es.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://bestglobalbroker.com/autor/#person",
+    "name": "Jackz Maertens",
+    "url": "https://bestglobalbroker.com/autor/",
+    "sameAs": [
+     "https://x.com/JackzMaertens",
+     "https://www.youtube.com/@BestGlobalBroker",
+     "https://t.me/jaiakgoldsignals"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "BestGlobalBroker.com",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://bestglobalbroker.com/apple-touch-icon.png"
+    }
+   },
+   "video": {
+    "@type": "VideoObject",
+    "name": "EMA trend pullback: a gold strategy for the MT5 phone app",
+    "description": "Opera oro desde la app de MT5 con EMA 200, EMA 9 y 21 y ATR: configuración paso a paso, las 6 reglas, stop, objetivo, lotaje y cuándo no operar.",
+    "thumbnailUrl": "https://bestglobalbroker.com/img/blog/lab1-ema-pullback-video.jpg",
+    "contentUrl": "https://bestglobalbroker.com/img/blog/lab1-ema-pullback.mp4",
+    "uploadDate": "2026-12-14T20:00:00+01:00",
+    "duration": "PT19S"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://bestglobalbroker.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://bestglobalbroker.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Retroceso a la EMA: una estrategia de oro para operar desde la app de MT5"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+<!--soc:css--><style id="soc-css">
+.soc{display:inline-flex;gap:6px;align-items:center;margin-right:10px}
+.soc a{display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;border-radius:8px;color:#96AAB4;border:1px solid #16242f;transition:color .15s,border-color .15s}
+.soc a:hover{color:#FED36D;border-color:#FED36D}
+.soc svg{width:16px;height:16px}
+@media(max-width:720px){.soc{display:none}}
+@media(max-width:1640px){.nav-in:has(#navlinks) .soc{display:none}}
+@media(min-width:981px){#navlinks a{white-space:nowrap}}
+@media(min-width:981px) and (max-width:1380px){#navlinks{gap:12px;font-size:13.5px}}
+@media(min-width:981px) and (max-width:1180px){#navlinks a[href="/en/desk/"]{display:none}}
+@media(min-width:981px) and (max-width:1060px){#navlinks{gap:9px;font-size:13px}.nav-in:has(#navlinks) .btn-cyan{padding-left:12px;padding-right:12px;font-size:13px}.nav-in:has(#navlinks) .brand-tx{font-size:16px}}
+.socf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.socf a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #16242f;border-radius:999px;color:#c9d6dc;text-decoration:none;font-size:14px}
+.socf a:hover{border-color:#FED36D;color:#FED36D}
+.socf svg{width:16px;height:16px}
+.fstrip{max-width:1080px;margin:36px auto 8px;padding:0 20px}
+.fstrip-in{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #16242f;border-radius:14px;padding:18px 20px;background:linear-gradient(120deg,#071019,#060c12)}
+.fstrip h3{margin:0 0 4px;font-size:18px;color:#E8F1F5}
+.fstrip p{margin:0;color:#96AAB4;font-size:14px;max-width:520px}
+.fstrip .fb{display:flex;gap:10px;flex-wrap:wrap}
+.fstrip .fb a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid}
+.fstrip .fb svg{width:16px;height:16px}
+.fb .fx{color:#E8F1F5;border-color:#2a3a45}.fb .fy{color:#ff5a5a;border-color:#5a2730}.fb .ft{color:#22D3EE;border-color:#164b57}
+.fstrip .fb a:hover{border-color:#FED36D;color:#FED36D}
+.folg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'y x' 'y t';gap:16px;margin-top:8px;max-width:980px;margin-left:auto;margin-right:auto}
+.folc.fy{grid-area:y}.folc.fx{grid-area:x}.folc.ft{grid-area:t}
+.folc{border:1px solid #16242f;border-radius:14px;padding:20px;background:#071019;display:flex;flex-direction:column;gap:10px}
+.folc .fh{display:flex;align-items:center;gap:10px;font-weight:700;color:#E8F1F5}
+.folc .fh svg{width:22px;height:22px}
+.folc.fx,.folc.ft{justify-content:center}.folc.fx p,.folc.ft p{flex:0}
+.folc p{margin:0;color:#96AAB4;font-size:14.5px;flex:1}
+.folc .fa{color:#FED36D;text-decoration:none;font-weight:600}
+.folc.fy .fh svg{color:#ff4b4b}.folc.ft .fh svg{color:#22D3EE}
+.ytl{position:relative;display:block;width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#000;border:0;padding:0;cursor:pointer}
+.ytl img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.ytl span{position:absolute;inset:auto 0 0 0;padding:10px 12px;background:linear-gradient(transparent,#000c);color:#fff;font-weight:600;font-size:13px;text-align:left}
+.ytl i{position:absolute;left:50%;top:45%;width:58px;height:40px;margin:-20px 0 0 -29px;border-radius:12px;background:#ff0033}
+.ytl i:after{content:"";position:absolute;left:23px;top:11px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.ytl iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:860px){.folg{grid-template-columns:minmax(0,1fr);grid-template-areas:'x' 'y' 't'}.ytl{max-width:340px;margin:0 auto}}
+</style><!--/soc:css--></head>
+<body class="pg">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="/" aria-label="BestGlobalBroker.com">
+        <svg class="brand-ic" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8"/><path d="M7 22 L13 15 L18 18 L25 9"/><circle cx="25" cy="9" r="2.4"/></svg>
+        <span class="brand-tx">BestGlobal<b>Broker</b></span>
+      </a>
+      <nav class="pg-links" aria-label="Main">
+        <a href="/#eas">EAs</a>
+        <a href="/#precios">Precios</a>
+        <a href="/blog/">Blog</a>
+        <a href="/en/desk/" hreflang="en">Desk</a>
+      </nav>
+      <div class="nav-r">
+        <!--soc:head--><div class="soc"><a class="soc-x" href="https://x.com/JackzMaertens" target="_blank" rel="noopener me" aria-label="Síguenos en X" title="Síguenos en X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a><a class="soc-y" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me" aria-label="Canal de YouTube" title="Canal de YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="soc-t" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Señales en Telegram" title="Señales en Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a></div><!--/soc:head--><div class="lang" role="group" aria-label="Idioma / Language">
+          <a href="/blog/estrategia-retroceso-ema-oro-app-mt5/" class="on" hreflang="es">ES</a>
+          <a href="/en/blog/ema-trend-pullback-phone-strategy/" class="" hreflang="en">EN</a>
+        </div>
+        <a class="btn btn-cyan btn-sm hide-sm" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Abrir cuenta FPTrading</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pg-main">
+    <article class="wrap pg-art narrow-art">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Inicio</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Retroceso a la EMA: una estrategia de oro para operar desde la app de MT5</li></ol></nav>
+      <header class="pg-head">
+        <div class="eyebrow">Blog · Laboratorio de estrategias #1 · <time datetime="2026-12-14">Publicado el 14 de diciembre de 2026</time> · Por <a href="/autor/" rel="author">Jackz Maertens</a></div>
+        <h1>Retroceso a la EMA: una estrategia de oro para operar desde la app de MT5</h1>
+        <p class="lead">La mayoría de quienes operan desde el móvil pierden porque persiguen cada movimiento del gráfico de 1 minuto. Esta estrategia hace lo contrario: espera a que el oro marque tendencia, espera un retroceso y solo entonces se une al movimiento. Necesitas un gráfico y cuatro indicadores que ya trae la app.</p>
+        <p class="pg-disc">Transparencia: somos afiliados de FP Trading y cobramos una comisión si abres cuenta con nuestro enlace, sin coste para ti (<a href="/legal/afiliacion/">divulgación</a>). Resultados de los EAs verificados en <a href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" target="_blank" rel="noopener">Myfxbook</a>. Los CFD son de alto riesgo: <a href="/legal/riesgo/">lee el aviso</a>.</p>
+      </header>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Compartir</span><a class="sh sh-x" href="https://x.com/intent/post?text=Retroceso%20a%20la%20EMA%3A%20una%20estrategia%20de%20oro%20para%20operar%20desde%20la%20app%20de%20MT5&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Compartir: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F&amp;text=Retroceso%20a%20la%20EMA%3A%20una%20estrategia%20de%20oro%20para%20operar%20desde%20la%20app%20de%20MT5" target="_blank" rel="noopener" aria-label="Compartir: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=Retroceso%20a%20la%20EMA%3A%20una%20estrategia%20de%20oro%20para%20operar%20desde%20la%20app%20de%20MT5%20https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F" target="_blank" rel="noopener" aria-label="Compartir: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F" target="_blank" rel="noopener" aria-label="Compartir: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F" target="_blank" rel="noopener" aria-label="Compartir: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <figure class="pcover"><img src="/img/blog/lab1-ema-pullback-es.webp" width="1200" height="630" fetchpriority="high" alt="Retroceso a la EMA: una estrategia de oro para operar desde la app de MT5"></figure>
+      <div class="prose">
+<p>Resumen rápido: oro (XAUUSD) en <b>M15</b>. Solo compras si el precio está por encima de la <b>EMA 200</b> y solo ventas si está por debajo. Entras cuando el precio retrocede a la <b>EMA 9</b> y la vela siguiente cierra de nuevo a favor de la tendencia. Stop a <b>2 veces el ATR</b>, objetivo a <b>2 veces el stop</b>. Es contenido educativo: así funciona la estrategia, no es una señal ni una promesa.</p>
+<figure class="pfig pvid"><video controls playsinline preload="metadata" width="1280" height="720" poster="/img/blog/lab1-ema-pullback-video.webp"><source src="/img/blog/lab1-ema-pullback.mp4" type="video/mp4"></video><figcaption>La estrategia en 19 segundos (ilustración, vídeo en inglés como en nuestro X).</figcaption></figure>
+<h2>Qué necesitas</h2>
+<ul>
+<li>La app de MetaTrader 5 en iPhone o Android, con tu cuenta del bróker (practica primero en una cuenta de práctica).</li>
+<li>Un gráfico: XAUUSD (oro) en temporalidad <b>M15</b>.</li>
+<li>Cuatro indicadores que ya trae la app: EMA 200, EMA 9, EMA 21 y ATR 14.</li>
+</ul>
+<h2>Configúrala en el móvil</h2>
+<ol>
+<li>Abre el gráfico de XAUUSD y elige <b>M15</b> en la barra de temporalidades.</li>
+<li>Toca el gráfico y elige <b>Indicadores</b> (o el icono <b>f</b> de arriba). En <b>Main window</b>, toca + y añade <b>Moving Average</b>: periodo 200, método <b>Exponential</b>, aplicar a <b>Close</b>. Es tu filtro de tendencia.</li>
+<li>Añade dos Moving Average más igual: periodo 9 y periodo 21, las dos Exponential sobre Close. Ponles colores distintos (por ejemplo verde y rojo).</li>
+<li>En el apartado de osciladores añade <b>Average True Range</b> con periodo 14. Te dice cuánto se mueve el oro de media en una vela de 15 minutos.</li>
+</ol>
+<figure class="pfig"><img src="/img/blog/lab1-ema-pullback-app-es.webp" width="1200" height="690" loading="lazy" alt="Cuatro capturas de la app de MetaTrader 5 en iPhone: menú Indicadores, lista Add Indicator, propiedades de la media móvil con periodo 200 y método Exponential, y el gráfico de XAUUSD M15 con las tres EMAs y el ATR(14)"><figcaption>La configuración en la app de MT5 (iPhone). En Android los menús son casi iguales.</figcaption></figure>
+<p>Cuando grabamos estas capturas, el 14 de diciembre de 2026 por la tarde, el ATR(14) de M15 marcaba <b>7,56</b>: una vela media de 15 minutos movía unos 7,50 dólares. Ese número es la base del stop.</p>
+<h2>Las reglas</h2>
+<ol>
+<li><b>Tendencia (EMA 200).</b> Precio por encima de la EMA 200: solo compras. Por debajo: solo ventas. Si el precio la cruza una y otra vez, no hay operación.</li>
+<li><b>Impulso (EMA 9 y 21).</b> Para comprar, la EMA 9 debe estar por encima de la 21 y no deben haberse cruzado en las últimas 10 velas. Dos líneas planas y enredadas son un mercado lateral: fuera.</li>
+<li><b>El retroceso.</b> Espera una vela que vuelva a tocar la EMA 9 (o entre en el hueco entre la 9 y la 21).</li>
+<li><b>La señal.</b> La vela siguiente debe cerrar otra vez por encima de la EMA 9 y ser verde. Ese cierre es la señal: entras al empezar la vela siguiente.</li>
+<li><b>Stop loss = 2 × ATR.</b> Mira el ATR en la vela de la señal, ya cerrada, y multiplícalo por 2. Si marca 7,50, el stop va 15,00 por debajo de tu entrada.</li>
+<li><b>Objetivo = 2 × el stop.</b> Con un stop de 15,00, el objetivo está 30,00 por encima de la entrada. Pon los dos antes de pulsar Comprar.</li>
+</ol>
+<p>Las ventas son el espejo: precio por debajo de la EMA 200, EMA 9 por debajo de la 21, retroceso hasta la EMA 9 y una vela roja que cierra otra vez por debajo.</p>
+<figure class="pfig"><img src="/img/blog/lab1-ema-pullback-chart-es.webp" width="1200" height="700" loading="lazy" alt="Ilustración de la estrategia en un gráfico M15 de oro: precio sobre la EMA 200, retroceso a la EMA 9, vela de cierre por encima, entrada, stop a 2 ATR y objetivo a 2 veces el stop"><figcaption>Ilustración de una operación de compra (velas de ejemplo, no un resultado real).</figcaption></figure>
+<h2>¿Con cuánto lotaje?</h2>
+<p>Arriesga una parte fija de la cuenta en cada operación, entre el 0,5% y el 1%. En el oro, 1 lote gana o pierde unos 100 USD por cada dólar que se mueve el precio (más en <a href="/blog/gestion-riesgo-oro-ea-03-por-operacion/">el post del 0,3% por operación</a>). La fórmula: lotes = dinero que arriesgas ÷ (distancia del stop × 100).</p>
+<p>Ejemplo: cuenta de 5.000 USD, riesgo del 1% (50 USD) y stop de 15,00: 50 ÷ (15 × 100) = 0,033, es decir, 0,03 lotes. En una cuenta de 1.000 USD la misma operación saldría a 0,0067 lotes, por debajo del mínimo de 0,01: es demasiado grande para esa cuenta, así que no se opera.</p>
+<h2>Cuándo no operar</h2>
+<ul>
+<li>Fuera de las horas con movimiento. Lo mejor: la apertura de Londres y la de Nueva York (más o menos de 09:00 a 11:00 y de 14:30 a 17:00, hora de Madrid). Más en <a href="/blog/horario-oro-xauusd-mexico/">el horario del oro</a>.</li>
+<li>15 minutos antes y después de noticias fuertes de EE. UU. (IPC, empleo, Reserva Federal): el spread se abre y los stops pueden saltar.</li>
+<li>Cuando la EMA 9 y la 21 están planas y se cruzan una y otra vez.</li>
+<li>Después de dos operaciones perdedoras en el día. Cierra la app: el mercado seguirá ahí mañana.</li>
+</ul>
+<h2>¿Por qué M15 y no el gráfico de 1 minuto?</h2>
+<p>Probamos esta misma idea en M1 en nuestro probador de MT5, con ticks reales de FP Trading del 1 de enero de 2025 al 11 de diciembre de 2026: <b>5.367 operaciones</b> (unas 11 al día), un 37,6% ganadoras y un factor de beneficio de <b>0,90</b>, es decir, perdía. Con stops pequeños y muchas operaciones, el <a href="/blog/spread-oro-mt5-cuando-es-caro-ea/">spread</a> se come una parte grande de cada una. En gráficos más lentos hay menos entradas, más limpias, y el coste pesa mucho menos.</p>
+<h2>Errores habituales</h2>
+<ul>
+<li>Comprar porque el precio “parece bajo” cuando está por debajo de la EMA 200.</li>
+<li>Alejar el stop cuando la operación va en contra.</li>
+<li>Entrar antes de que cierre la vela de la señal.</li>
+<li>Usar dinero real antes de practicar 20 o 30 operaciones en una cuenta de práctica.</li>
+</ul>
+<p><b>¿Prefieres que lo haga un programa?</b> Nuestros <a href="/#eas">EAs JAIAK</a> siguen sistemas de tendencia con reglas fijas en el oro, publican cada operación en directo en Telegram y sus resultados están verificados en Myfxbook. Con una cuenta de FP Trading, los cuatro son gratis: <a href="/blog/abrir-cuenta-fp-trading-eas-jaiak-gratis/">así se abre</a>.</p>
+<p>Contenido educativo, no es asesoramiento financiero. Ninguna estrategia gana siempre: practica antes de arriesgar dinero real.</p>
+</div>
+      <aside class="tgbox" data-jaiak="tg"><div class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></div><div class="tb-c"><h2>Recibe cada operación en directo</h2><p>Únete gratis al canal de Telegram <b>@jaiakgoldsignals</b>: cada entrada de los 4 EAs con su stop y objetivo, el resultado de todas las operaciones (también las perdedoras), los niveles del oro cada mañana y el resumen del día.</p><p class="cta-row"><a class="btn btn-cyan" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Unirme al canal gratis →</a></p></div></aside>
+      <aside class="affbox" data-jaiak="aff"><h2>Opera el oro con el bróker que usamos</h2><p>Los EAs JAIAK se desarrollan y prueban en <b>FP Trading</b>: spreads ajustados en XAUUSD, MetaTrader 5 y, con cuenta FP Trading, los 4 EAs son gratis.</p><p class="cta-row"><a class="btn btn-cyan" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Abrir cuenta en FP Trading →</a></p><p class="fine">Enlace de afiliado: si abres una cuenta, BestGlobalBroker.com puede recibir una comisión del bróker, sin coste para ti. Los CFD son instrumentos complejos y conllevan un alto riesgo de perder dinero rápidamente debido al apalancamiento.</p></aside>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Compartir</span><a class="sh sh-x" href="https://x.com/intent/post?text=Retroceso%20a%20la%20EMA%3A%20una%20estrategia%20de%20oro%20para%20operar%20desde%20la%20app%20de%20MT5&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Compartir: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F&amp;text=Retroceso%20a%20la%20EMA%3A%20una%20estrategia%20de%20oro%20para%20operar%20desde%20la%20app%20de%20MT5" target="_blank" rel="noopener" aria-label="Compartir: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=Retroceso%20a%20la%20EMA%3A%20una%20estrategia%20de%20oro%20para%20operar%20desde%20la%20app%20de%20MT5%20https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F" target="_blank" rel="noopener" aria-label="Compartir: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F" target="_blank" rel="noopener" aria-label="Compartir: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Festrategia-retroceso-ema-oro-app-mt5%2F" target="_blank" rel="noopener" aria-label="Compartir: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <section class="pg-sec buybox">
+        <h2>Los 4 EAs JAIAK V1</h2>
+        <div class="minis"><a class="mini acc-jury" href="/ea/trend-jury/"><b>JAIAK Trend Jury</b><span>EA de tendencia por votación para XAUUSD M1</span></a><a class="mini acc-angle" href="/ea/angle-shift/"><b>JAIAK Angle Shift</b><span>EA de momentum por ángulo de pendiente para XAUUSD M5</span></a><a class="mini acc-rider" href="/ea/breakout-rider/"><b>JAIAK Breakout Rider</b><span>EA de giros de tendencia y rupturas para XAUUSD M1</span></a><a class="mini acc-ice" href="/ea/ice-cross/"><b>JAIAK Ice Cross</b><span>Cruce de EMAs filtrado para XAUUSD M1</span></a></div>
+      </section>
+      <section class="pg-sec">
+        <h2>Te puede interesar</h2>
+        <ul class="morelist"><li><a href="/blog/gestion-riesgo-oro-ea-03-por-operacion/">Riesgo en oro con un EA: el 0,3% por operación en números</a></li><li><a href="/blog/spread-oro-mt5-cuando-es-caro-ea/">Spread del oro en MT5: cuándo es caro y cómo lo filtra un EA</a></li><li><a href="/blog/horario-oro-xauusd-mexico/">Horario del oro (XAUUSD): cuándo se mueve más</a></li><li><a href="/blog/abrir-cuenta-fp-trading-eas-jaiak-gratis/">Cómo abrir cuenta en FP Trading y usar los 4 EAs JAIAK gratis</a></li></ul>
+      </section>
+      <p class="fine">Operar con CFDs y divisas apalancadas conlleva un alto riesgo de pérdida. Los resultados pasados, reales o simulados, no garantizan resultados futuros. Este contenido no es asesoramiento financiero.</p>
+    </article>
+  </main>
+  <!--soc:strip--><aside class="fstrip" aria-label="¿Te ha servido? Síguenos"><div class="fstrip-in"><div><h3>¿Te ha servido? Síguenos</h3><p>Niveles del oro dos veces al día en X, operaciones reales en YouTube y cada trade en directo en Telegram.</p></div><div class="fb"><a class="fx" href="https://x.com/JackzMaertens" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg>Seguir</a><a class="fy" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Suscribirse</a><a class="ft" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Unirse</a></div></div></aside><!--/soc:strip--><footer class="foot">
+    <div class="wrap">
+      <p class="pg-footnav"><a href="/">BestGlobalBroker.com</a> · <a href="/#eas">EAs</a> · <a href="/blog/">Blog</a> · <a href="/en/desk/" hreflang="en">Desk</a> · <a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Canal de señales @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener">YouTube</a> · <a href="https://t.me/jackzmaertens" target="_blank" rel="noopener">Contacto</a></p>
+      <p class="pg-footnav pg-legal"><a href="/legal/terminos/">Términos</a> · <a href="/legal/privacidad/">Privacidad</a> · <a href="/legal/riesgo/">Aviso de riesgo</a> · <a href="/legal/afiliacion/">Afiliación</a> · <a href="/niveles-oro/">Niveles del oro</a> · <a href="/estudios/volatilidad-oro-xauusd/">Estudio de volatilidad</a> · <a href="/sobre-nosotros/">Sobre nosotros</a> · <a href="/autor/">Autor</a></p>
+      <!--soc:foot--><div class="socf"><a href="https://x.com/JackzMaertens" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@JackzMaertens</span></a><a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a><a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a></div><!--/soc:foot--><p class="riskbox">Operar con CFDs y divisas apalancadas conlleva un alto riesgo de pérdida. Los resultados pasados, reales o simulados, no garantizan resultados futuros. Este contenido no es asesoramiento financiero.</p>
+      <p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>
+    </div>
+  </footer>
+  <a class="tg" href="https://t.me/jackzmaertens" target="_blank" rel="noopener" aria-label="Telegram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+  </a>
+  <a class="tgjoin" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Canal de señales de oro en Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span class="tj-live"></span><span class="tj-t">Señales de oro gratis<small> · en directo</small></span></a>
+</body>
+</html>
