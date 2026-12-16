@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Drawdown en un EA de oro: qué es y cuánto es normal</title>
+  <meta name="description" content="Qué es el drawdown, cómo se mide y cuánto es normal en un EA de oro, con el backtest de los 4 EAs JAIAK y nuestra cuenta real: 1,52% máximo.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#060c12">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://bestglobalbroker.com/blog/drawdown-ea-oro-cuanto-es-normal/">
+  <link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/drawdown-ea-oro-cuanto-es-normal/">
+  <link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-ea-drawdown-how-much-is-normal/">
+  <link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/drawdown-ea-oro-cuanto-es-normal/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bestglobalbroker.com/blog/drawdown-ea-oro-cuanto-es-normal/">
+  <meta property="og:site_name" content="BestGlobalBroker.com">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Drawdown en un EA de oro: qué es y cuánto es normal">
+  <meta property="og:description" content="Qué es el drawdown, cómo se mide y cuánto es normal en un EA de oro, con el backtest de los 4 EAs JAIAK y nuestra cuenta real: 1,52% máximo.">
+  <meta property="og:image" content="https://bestglobalbroker.com/img/blog/drawdown-ea-es.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:video" content="https://bestglobalbroker.com/img/blog/drawdown-ea.mp4">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@JackzMaertens">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/Inter-latin-UcC73FwrK3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">
+  <link rel="stylesheet" href="/style.css?v=16">
+  <link rel="stylesheet" href="/pages.css?v=15">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Qué es el drawdown y cuánto es normal en un EA de oro",
+   "description": "Qué es el drawdown, cómo se mide y cuánto es normal en un EA de oro, con el backtest de los 4 EAs JAIAK y nuestra cuenta real: 1,52% máximo.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "mainEntityOfPage": "https://bestglobalbroker.com/blog/drawdown-ea-oro-cuanto-es-normal/",
+   "image": "https://bestglobalbroker.com/img/blog/drawdown-ea-es.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://bestglobalbroker.com/autor/#person",
+    "name": "Jackz Maertens",
+    "url": "https://bestglobalbroker.com/autor/",
+    "sameAs": [
+     "https://x.com/JackzMaertens",
+     "https://www.youtube.com/@BestGlobalBroker",
+     "https://t.me/jaiakgoldsignals"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "BestGlobalBroker.com",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://bestglobalbroker.com/apple-touch-icon.png"
+    }
+   },
+   "video": {
+    "@type": "VideoObject",
+    "name": "How much drawdown is normal for a gold EA?",
+    "description": "Qué es el drawdown, cómo se mide y cuánto es normal en un EA de oro, con el backtest de los 4 EAs JAIAK y nuestra cuenta real: 1,52% máximo.",
+    "thumbnailUrl": "https://bestglobalbroker.com/img/blog/drawdown-ea-video.jpg",
+    "contentUrl": "https://bestglobalbroker.com/img/blog/drawdown-ea.mp4",
+    "uploadDate": "2026-12-16T12:00:00+01:00",
+    "duration": "PT19S"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://bestglobalbroker.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://bestglobalbroker.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Qué es el drawdown y cuánto es normal en un EA de oro"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+<!--soc:css--><style id="soc-css">
+.soc{display:inline-flex;gap:6px;align-items:center;margin-right:10px}
+.soc a{display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;border-radius:8px;color:#96AAB4;border:1px solid #16242f;transition:color .15s,border-color .15s}
+.soc a:hover{color:#FED36D;border-color:#FED36D}
+.soc svg{width:16px;height:16px}
+@media(max-width:720px){.soc{display:none}}
+@media(max-width:1640px){.nav-in:has(#navlinks) .soc{display:none}}
+@media(min-width:981px){#navlinks a{white-space:nowrap}}
+@media(min-width:981px) and (max-width:1380px){#navlinks{gap:12px;font-size:13.5px}}
+@media(min-width:981px) and (max-width:1180px){#navlinks a[href="/en/desk/"]{display:none}}
+@media(min-width:981px) and (max-width:1060px){#navlinks{gap:9px;font-size:13px}.nav-in:has(#navlinks) .btn-cyan{padding-left:12px;padding-right:12px;font-size:13px}.nav-in:has(#navlinks) .brand-tx{font-size:16px}}
+.socf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.socf a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #16242f;border-radius:999px;color:#c9d6dc;text-decoration:none;font-size:14px}
+.socf a:hover{border-color:#FED36D;color:#FED36D}
+.socf svg{width:16px;height:16px}
+.fstrip{max-width:1080px;margin:36px auto 8px;padding:0 20px}
+.fstrip-in{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #16242f;border-radius:14px;padding:18px 20px;background:linear-gradient(120deg,#071019,#060c12)}
+.fstrip h3{margin:0 0 4px;font-size:18px;color:#E8F1F5}
+.fstrip p{margin:0;color:#96AAB4;font-size:14px;max-width:520px}
+.fstrip .fb{display:flex;gap:10px;flex-wrap:wrap}
+.fstrip .fb a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid}
+.fstrip .fb svg{width:16px;height:16px}
+.fb .fx{color:#E8F1F5;border-color:#2a3a45}.fb .fy{color:#ff5a5a;border-color:#5a2730}.fb .ft{color:#22D3EE;border-color:#164b57}
+.fstrip .fb a:hover{border-color:#FED36D;color:#FED36D}
+.folg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'y x' 'y t';gap:16px;margin-top:8px;max-width:980px;margin-left:auto;margin-right:auto}
+.folc.fy{grid-area:y}.folc.fx{grid-area:x}.folc.ft{grid-area:t}
+.folc{border:1px solid #16242f;border-radius:14px;padding:20px;background:#071019;display:flex;flex-direction:column;gap:10px}
+.folc .fh{display:flex;align-items:center;gap:10px;font-weight:700;color:#E8F1F5}
+.folc .fh svg{width:22px;height:22px}
+.folc.fx,.folc.ft{justify-content:center}.folc.fx p,.folc.ft p{flex:0}
+.folc p{margin:0;color:#96AAB4;font-size:14.5px;flex:1}
+.folc .fa{color:#FED36D;text-decoration:none;font-weight:600}
+.folc.fy .fh svg{color:#ff4b4b}.folc.ft .fh svg{color:#22D3EE}
+.ytl{position:relative;display:block;width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#000;border:0;padding:0;cursor:pointer}
+.ytl img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.ytl span{position:absolute;inset:auto 0 0 0;padding:10px 12px;background:linear-gradient(transparent,#000c);color:#fff;font-weight:600;font-size:13px;text-align:left}
+.ytl i{position:absolute;left:50%;top:45%;width:58px;height:40px;margin:-20px 0 0 -29px;border-radius:12px;background:#ff0033}
+.ytl i:after{content:"";position:absolute;left:23px;top:11px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.ytl iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:860px){.folg{grid-template-columns:minmax(0,1fr);grid-template-areas:'x' 'y' 't'}.ytl{max-width:340px;margin:0 auto}}
+</style><!--/soc:css--></head>
+<body class="pg">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="/" aria-label="BestGlobalBroker.com">
+        <svg class="brand-ic" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8"/><path d="M7 22 L13 15 L18 18 L25 9"/><circle cx="25" cy="9" r="2.4"/></svg>
+        <span class="brand-tx">BestGlobal<b>Broker</b></span>
+      </a>
+      <nav class="pg-links" aria-label="Main">
+        <a href="/#eas">EAs</a>
+        <a href="/#precios">Precios</a>
+        <a href="/blog/">Blog</a>
+        <a href="/en/desk/" hreflang="en">Desk</a>
+      </nav>
+      <div class="nav-r">
+        <!--soc:head--><div class="soc"><a class="soc-x" href="https://x.com/JackzMaertens" target="_blank" rel="noopener me" aria-label="Síguenos en X" title="Síguenos en X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a><a class="soc-y" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me" aria-label="Canal de YouTube" title="Canal de YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="soc-t" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Señales en Telegram" title="Señales en Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a></div><!--/soc:head--><div class="lang" role="group" aria-label="Idioma / Language">
+          <a href="/blog/drawdown-ea-oro-cuanto-es-normal/" class="on" hreflang="es">ES</a>
+          <a href="/en/blog/gold-ea-drawdown-how-much-is-normal/" class="" hreflang="en">EN</a>
+        </div>
+        <a class="btn btn-cyan btn-sm hide-sm" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Abrir cuenta FPTrading</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pg-main">
+    <article class="wrap pg-art narrow-art">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Inicio</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Qué es el drawdown y cuánto es normal en un EA de oro</li></ol></nav>
+      <header class="pg-head">
+        <div class="eyebrow">Blog · <time datetime="2026-12-16">Publicado el 16 de diciembre de 2026</time> · Por <a href="/autor/" rel="author">Jackz Maertens</a></div>
+        <h1>Qué es el drawdown y cuánto es normal en un EA de oro</h1>
+        <p class="lead">Todo EA tiene rachas malas. La pregunta útil no es si va a perder, sino cuánto puede caer la cuenta antes de recuperarse y cuándo esa caída deja de ser normal. Lo explicamos con el backtest de los 4 EAs JAIAK y con nuestra cuenta real de señales.</p>
+        <p class="pg-disc">Transparencia: somos afiliados de FP Trading y cobramos una comisión si abres cuenta con nuestro enlace, sin coste para ti (<a href="/legal/afiliacion/">divulgación</a>). Resultados de los EAs verificados en <a href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" target="_blank" rel="noopener">Myfxbook</a>. Los CFD son de alto riesgo: <a href="/legal/riesgo/">lee el aviso</a>.</p>
+      </header>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Compartir</span><a class="sh sh-x" href="https://x.com/intent/post?text=Qu%C3%A9%20es%20el%20drawdown%20y%20cu%C3%A1nto%20es%20normal%20en%20un%20EA%20de%20oro&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Compartir: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F&amp;text=Qu%C3%A9%20es%20el%20drawdown%20y%20cu%C3%A1nto%20es%20normal%20en%20un%20EA%20de%20oro" target="_blank" rel="noopener" aria-label="Compartir: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=Qu%C3%A9%20es%20el%20drawdown%20y%20cu%C3%A1nto%20es%20normal%20en%20un%20EA%20de%20oro%20https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F" target="_blank" rel="noopener" aria-label="Compartir: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F" target="_blank" rel="noopener" aria-label="Compartir: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F" target="_blank" rel="noopener" aria-label="Compartir: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <figure class="pcover"><img src="/img/blog/drawdown-ea-es.webp" width="1200" height="630" fetchpriority="high" alt="Qué es el drawdown y cuánto es normal en un EA de oro"></figure>
+      <div class="prose">
+<p>Resumen rápido: el <b>drawdown</b> es la caída de la cuenta desde su último máximo hasta el mínimo siguiente, antes de marcar un máximo nuevo. Cuánto es «normal» depende sobre todo del riesgo por operación, y la mejor referencia es el backtest del propio EA con ese mismo riesgo. En nuestra cuenta de señales, con los 4 EAs JAIAK, la mayor caída hasta hoy ha sido de <b>158,64 USD, un 1,52%</b>, entre el 10 y el 15 de diciembre de 2026.</p>
+<figure class="pfig pvid"><video controls playsinline preload="metadata" width="1280" height="720" poster="/img/blog/drawdown-ea-video.webp"><source src="/img/blog/drawdown-ea.mp4" type="video/mp4"></video><figcaption>El drawdown en 19 segundos, con nuestra cuenta real. Vídeo en inglés, como en nuestro X.</figcaption></figure>
+<h2>Qué es el drawdown, con un ejemplo real</h2>
+<p>Se mide así: (mínimo − máximo anterior) ÷ máximo anterior × 100. Nuestro ejemplo: la cuenta de señales llegó a <b>10.448,66 USD</b> el 10 de diciembre y bajó hasta <b>10.290,02 USD</b> el 15 de diciembre. Son 158,64 USD menos, un −1,52% desde el máximo. Ese drawdown sigue abierto mientras la cuenta no supere los 10.448,66: el 16 de diciembre estaba 64,08 USD por debajo.</p>
+<figure class="pfig"><img src="/img/blog/drawdown-ea-curva-es.webp" width="1200" height="700" loading="lazy" alt="Saldo de la cuenta de señales operación a operación del 23 de noviembre al 16 de diciembre de 2026, con el drawdown máximo de 158,64 USD (1,52%) marcado entre el 10 y el 15 de diciembre"><figcaption>Saldo de nuestra cuenta de señales tras cada operación cerrada. En rojo, el drawdown máximo hasta hoy: del máximo del 10 de diciembre al mínimo del 15.</figcaption></figure>
+<p>En MetaTrader 5 verás dos versiones:</p>
+<ul>
+<li><b>Drawdown de saldo (balance):</b> solo cuenta las operaciones cerradas. Es el que mostramos en el gráfico de arriba.</li>
+<li><b>Drawdown de equidad:</b> incluye las pérdidas flotantes de las posiciones abiertas. Siempre es igual o mayor que el de saldo, y es el que importa para el margen y para los límites de una cuenta de fondeo.</li>
+</ul>
+<p>El informe del probador de estrategias muestra los dos. Las cifras de backtest de nuestras páginas de EAs son de equidad.</p>
+<h2>Cuánto es normal: depende del riesgo por operación</h2>
+<p>El drawdown lo crean sobre todo las rachas de pérdidas, y su tamaño depende de cuánto arriesgas en cada operación. Esta tabla es pura aritmética: lo que cae la cuenta si pierde varias operaciones seguidas a riesgo fijo.</p>
+<table class="lvtab sptab"><thead><tr><th>Riesgo por operación</th><th>5 pérdidas seguidas</th><th>10 seguidas</th><th>15 seguidas</th></tr></thead><tbody><tr><td>0,3%</td><td>−1,49%</td><td>−2,96%</td><td>−4,41%</td></tr><tr><td>1%</td><td>−4,90%</td><td>−9,56%</td><td>−13,99%</td></tr><tr><td>2%</td><td>−9,61%</td><td>−18,29%</td><td>−26,14%</td></tr></tbody></table>
+<p>Con el 0,3% por operación que usan por defecto los EAs JAIAK, 10 pérdidas seguidas dejan la cuenta un 2,96% abajo. Con el 2%, la misma racha se lleva un 18,29%. Por eso no tiene sentido preguntar «¿un 10% de drawdown es mucho?» sin saber el riesgo: con 0,3% sería una racha rarísima; con 2%, cinco pérdidas seguidas casi la alcanzan. Lo explicamos con más detalle en <a href="/blog/gestion-riesgo-oro-ea-03-por-operacion/">el post del 0,3% por operación</a>.</p>
+<h2>La referencia: el backtest de cada EA</h2>
+<p>Cada EA tiene su propio «normal». Estas son las cifras del backtest publicadas en la página de cada uno (probador de MT5 con ticks reales, del 18 de mayo al 17 de noviembre de 2026, 10.000 USD), junto a la mayor caída de cada EA en nuestra cuenta real:</p>
+<table class="lvtab sptab"><thead><tr><th>EA</th><th>Drawdown máx. backtest</th><th>Operaciones</th><th>Máx. pérdidas seguidas</th><th>Mayor caída real</th></tr></thead><tbody><tr><td><a href="/ea/trend-jury/">Trend Jury</a></td><td>4,39%</td><td>1.133</td><td>5</td><td>−214,94 USD (2,15%)</td></tr><tr><td><a href="/ea/angle-shift/">Angle Shift</a></td><td>3,17%</td><td>1.057</td><td>7</td><td>−81,73 USD (0,82%)</td></tr><tr><td><a href="/ea/breakout-rider/">Breakout Rider</a></td><td>1,60%</td><td>184</td><td>5</td><td>−73,80 USD (0,74%)</td></tr><tr><td><a href="/ea/ice-cross/">Ice Cross</a></td><td>0,88%</td><td>107</td><td>1</td><td>−31,07 USD (0,31%)</td></tr></tbody></table>
+<figure class="pfig"><img src="/img/blog/drawdown-ea-backtest-es.webp" width="1200" height="640" loading="lazy" alt="Drawdown máximo de cada EA JAIAK: backtest frente a cuenta real. Trend Jury 4,39% y 2,15%; Angle Shift 3,17% y 0,82%; Breakout Rider 1,60% y 0,74%; Ice Cross 0,88% y 0,31%"><figcaption>Azul: drawdown máximo de equidad en el backtest de cada EA. Amarillo: la mayor caída de cada EA en la cuenta real, en % de 10.000 USD.</figcaption></figure>
+<p>Trend Jury es el que más opera y el que más cae; Ice Cross opera poco y casi no tiene drawdown. Si usas varios EAs juntos, sus caídas no se suman sin más: unos ganan mientras otros pierden, como se ve en el apartado siguiente.</p>
+<h2>Lo que hemos visto en la cuenta real</h2>
+<p>Los 4 EAs operan juntos en nuestra cuenta de señales desde el 23 de noviembre de 2026: <b>141 operaciones cerradas</b> hasta el 16 de diciembre, con un saldo que ha pasado de 10.000 a 10.384,58 USD. Lo que nos ha enseñado este primer mes:</p>
+<ul>
+<li><b>Trend Jury</b> cayó 214,94 USD desde su máximo del 8 de diciembre hasta el 15 de diciembre (un 2,15% de la cuenta). Es más que el drawdown de toda la cuenta, porque en esos días los otros EAs compensaron parte de la caída. Todavía no ha recuperado su máximo.</li>
+<li><b>Angle Shift</b> cayó 81,73 USD del 7 al 11 de diciembre y <b>Breakout Rider</b> 73,80 USD del 27 de noviembre al 1 de diciembre. Los dos han marcado máximos nuevos después.</li>
+<li>Ningún EA ha pasado de su drawdown de backtest. Ojo: son solo tres semanas y media, y comparamos caídas de saldo en real con caídas de equidad en el test, así que no es una comparación exacta.</li>
+</ul>
+<p>Puedes ver cada operación, ganadoras y perdedoras, en <a href="/en/desk/" hreflang="en">nuestro Desk</a> y en <a href="https://www.myfxbook.com/members/JackzMaertens/jaiak-gold-portfolio/12327308" rel="noopener" target="_blank">Myfxbook</a>.</p>
+<h2>Por qué importa tanto: la matemática de recuperar</h2>
+<p>Una caída pide una subida mayor para volver al punto de partida. Con caídas pequeñas apenas se nota; con caídas grandes, es lo que hunde una cuenta:</p>
+<table class="lvtab sptab"><thead><tr><th>Si la cuenta cae</th><th>Para volver al máximo necesita</th></tr></thead><tbody><tr><td>5%</td><td>+5,3%</td></tr><tr><td>10%</td><td>+11,1%</td></tr><tr><td>20%</td><td>+25%</td></tr><tr><td>30%</td><td>+42,9%</td></tr><tr><td>50%</td><td>+100%</td></tr></tbody></table>
+<h2>Cuándo deja de ser normal</h2>
+<p>Ponte las reglas antes de activar el EA, no en mitad de una racha. Estas son las señales que miramos nosotros:</p>
+<ol>
+<li><b>El drawdown supera el máximo del backtest</b> con el mismo riesgo. Contar con algo más que el test es prudente (el pasado no se repite igual), pero si lo pasa con claridad, para y revisa: vuelve a hacer el <a href="/blog/backtest-ea-mt5-ticks-reales/">backtest con ticks reales</a> incluyendo los últimos meses.</li>
+<li><b>La racha de pérdidas es más larga que la del test.</b> La página de cada EA indica su máximo de pérdidas seguidas (en la tabla de arriba).</li>
+<li><b>El riesgo real es mayor que el configurado.</b> En cuentas pequeñas el lote mínimo de 0,01 puede arriesgar más del % que has puesto.</li>
+<li><b>Han cambiado las condiciones:</b> otro bróker, otro tipo de cuenta o un spread más alto. Lo vimos al comparar brókers en el <a href="/blog/spread-oro-mt5-cuando-es-caro-ea/">post del spread del oro</a>.</li>
+</ol>
+<p>Lo que no ayuda: subir el lote para recuperar antes. Con la tabla de rachas en la mano, se ve por qué: más riesgo hace más profundo el siguiente drawdown.</p>
+<h2>Cómo controlarlo en tu MT5</h2>
+<ol>
+<li>Elige el riesgo por operación con la tabla de rachas: ¿aguantarías ver la cuenta un 3%, un 10% o un 20% abajo sin tocar nada?</li>
+<li>Usa el límite de pérdida diaria y de pérdidas seguidas que llevan los EAs JAIAK, y suma el riesgo si usas varios EAs a la vez (lo explicamos en <a href="/blog/varios-ea-misma-cuenta-mt5/">el post sobre varios EAs en la misma cuenta</a>).</li>
+<li>Apunta el drawdown máximo del backtest de tu EA y compáralo cada semana con el de tu cuenta.</li>
+</ol>
+<p>Si quieres seguir los 4 EAs JAIAK en tu propia cuenta, aquí explicamos cómo <a href="/blog/abrir-cuenta-fp-trading-eas-jaiak-gratis/">abrir cuenta en FP Trading y usarlos gratis</a>. Un drawdown bajo en el pasado no garantiza que el siguiente lo sea: los resultados pasados, reales o simulados, no garantizan resultados futuros.</p>
+</div>
+      <aside class="tgbox" data-jaiak="tg"><div class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></div><div class="tb-c"><h2>Recibe cada operación en directo</h2><p>Únete gratis al canal de Telegram <b>@jaiakgoldsignals</b>: cada entrada de los 4 EAs con su stop y objetivo, el resultado de todas las operaciones (también las perdedoras), los niveles del oro cada mañana y el resumen del día.</p><p class="cta-row"><a class="btn btn-cyan" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Unirme al canal gratis →</a></p></div></aside>
+      <aside class="affbox" data-jaiak="aff"><h2>Opera el oro con el bróker que usamos</h2><p>Los EAs JAIAK se desarrollan y prueban en <b>FP Trading</b>: spreads ajustados en XAUUSD, MetaTrader 5 y, con cuenta FP Trading, los 4 EAs son gratis.</p><p class="cta-row"><a class="btn btn-cyan" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Abrir cuenta en FP Trading →</a></p><p class="fine">Enlace de afiliado: si abres una cuenta, BestGlobalBroker.com puede recibir una comisión del bróker, sin coste para ti. Los CFD son instrumentos complejos y conllevan un alto riesgo de perder dinero rápidamente debido al apalancamiento.</p></aside>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Compartir</span><a class="sh sh-x" href="https://x.com/intent/post?text=Qu%C3%A9%20es%20el%20drawdown%20y%20cu%C3%A1nto%20es%20normal%20en%20un%20EA%20de%20oro&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Compartir: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F&amp;text=Qu%C3%A9%20es%20el%20drawdown%20y%20cu%C3%A1nto%20es%20normal%20en%20un%20EA%20de%20oro" target="_blank" rel="noopener" aria-label="Compartir: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=Qu%C3%A9%20es%20el%20drawdown%20y%20cu%C3%A1nto%20es%20normal%20en%20un%20EA%20de%20oro%20https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F" target="_blank" rel="noopener" aria-label="Compartir: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F" target="_blank" rel="noopener" aria-label="Compartir: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fblog%2Fdrawdown-ea-oro-cuanto-es-normal%2F" target="_blank" rel="noopener" aria-label="Compartir: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <section class="pg-sec buybox">
+        <h2>Los 4 EAs JAIAK V1</h2>
+        <div class="minis"><a class="mini acc-jury" href="/ea/trend-jury/"><b>JAIAK Trend Jury</b><span>EA de tendencia por votación para XAUUSD M1</span></a><a class="mini acc-angle" href="/ea/angle-shift/"><b>JAIAK Angle Shift</b><span>EA de momentum por ángulo de pendiente para XAUUSD M5</span></a><a class="mini acc-rider" href="/ea/breakout-rider/"><b>JAIAK Breakout Rider</b><span>EA de giros de tendencia y rupturas para XAUUSD M1</span></a><a class="mini acc-ice" href="/ea/ice-cross/"><b>JAIAK Ice Cross</b><span>Cruce de EMAs filtrado para XAUUSD M1</span></a></div>
+      </section>
+      <section class="pg-sec">
+        <h2>Te puede interesar</h2>
+        <ul class="morelist"><li><a href="/blog/gestion-riesgo-oro-ea-03-por-operacion/">Riesgo en oro con un EA: el 0,3% por operación en números</a></li><li><a href="/blog/backtest-ea-mt5-ticks-reales/">Cómo hacer un backtest de un EA en MT5 con ticks reales</a></li><li><a href="/blog/varios-ea-misma-cuenta-mt5/">Varios EAs en la misma cuenta de MT5: números mágicos y riesgo total</a></li><li><a href="/blog/abrir-cuenta-fp-trading-eas-jaiak-gratis/">Cómo abrir cuenta en FP Trading y usar los 4 EAs JAIAK gratis</a></li></ul>
+      </section>
+      <p class="fine">Operar con CFDs y divisas apalancadas conlleva un alto riesgo de pérdida. Los resultados pasados, reales o simulados, no garantizan resultados futuros. Este contenido no es asesoramiento financiero.</p>
+    </article>
+  </main>
+  <!--soc:strip--><aside class="fstrip" aria-label="¿Te ha servido? Síguenos"><div class="fstrip-in"><div><h3>¿Te ha servido? Síguenos</h3><p>Niveles del oro dos veces al día en X, operaciones reales en YouTube y cada trade en directo en Telegram.</p></div><div class="fb"><a class="fx" href="https://x.com/JackzMaertens" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg>Seguir</a><a class="fy" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Suscribirse</a><a class="ft" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Unirse</a></div></div></aside><!--/soc:strip--><footer class="foot">
+    <div class="wrap">
+      <p class="pg-footnav"><a href="/">BestGlobalBroker.com</a> · <a href="/#eas">EAs</a> · <a href="/blog/">Blog</a> · <a href="/en/desk/" hreflang="en">Desk</a> · <a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Canal de señales @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener">YouTube</a> · <a href="https://t.me/jackzmaertens" target="_blank" rel="noopener">Contacto</a></p>
+      <p class="pg-footnav pg-legal"><a href="/legal/terminos/">Términos</a> · <a href="/legal/privacidad/">Privacidad</a> · <a href="/legal/riesgo/">Aviso de riesgo</a> · <a href="/legal/afiliacion/">Afiliación</a> · <a href="/niveles-oro/">Niveles del oro</a> · <a href="/estudios/volatilidad-oro-xauusd/">Estudio de volatilidad</a> · <a href="/sobre-nosotros/">Sobre nosotros</a> · <a href="/autor/">Autor</a></p>
+      <!--soc:foot--><div class="socf"><a href="https://x.com/JackzMaertens" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@JackzMaertens</span></a><a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a><a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a></div><!--/soc:foot--><p class="riskbox">Operar con CFDs y divisas apalancadas conlleva un alto riesgo de pérdida. Los resultados pasados, reales o simulados, no garantizan resultados futuros. Este contenido no es asesoramiento financiero.</p>
+      <p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>
+    </div>
+  </footer>
+  <a class="tg" href="https://t.me/jackzmaertens" target="_blank" rel="noopener" aria-label="Telegram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+  </a>
+  <a class="tgjoin" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Canal de señales de oro en Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span class="tj-live"></span><span class="tj-t">Señales de oro gratis<small> · en directo</small></span></a>
+</body>
+</html>
