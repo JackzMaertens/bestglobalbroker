@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://bestglobalbroker.com/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/"/>
@@ -101,7 +101,7 @@
   </url>
   <url>
     <loc>https://bestglobalbroker.com/en/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/"/>
@@ -477,5 +477,21 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/drawdown-ea-oro-cuanto-es-normal/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-ea-drawdown-how-much-is-normal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/drawdown-ea-oro-cuanto-es-normal/"/>
+  </url>
+  <url>
+    <loc>https://bestglobalbroker.com/blog/noticias-oro-nfp-ipc-fed-ea/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/noticias-oro-nfp-ipc-fed-ea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-news-nfp-cpi-fed-ea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/noticias-oro-nfp-ipc-fed-ea/"/>
+  </url>
+  <url>
+    <loc>https://bestglobalbroker.com/en/blog/gold-news-nfp-cpi-fed-ea/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/noticias-oro-nfp-ipc-fed-ea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/gold-news-nfp-cpi-fed-ea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/noticias-oro-nfp-ipc-fed-ea/"/>
   </url>
 </urlset>
