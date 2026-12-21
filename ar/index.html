@@ -31,7 +31,7 @@
   <link rel="preload" href="/fonts/Inter-latin-UcC73FwrK3.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css?v=1">
   <link rel="stylesheet" href="/style.css?v=16">
-  <link rel="stylesheet" href="/pages.css?v=15">
+  <link rel="stylesheet" href="/pages.css?v=16">
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -85,6 +85,14 @@
       "@type": "Answer",
       "text": "Sí. Con la licencia individual el EA se liga a tu número de cuenta MT5, en cualquier broker. La opción gratuita es solo para cuentas FPTrading."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo reclamar ante la CNV si opero con FP Trading?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La CNV supervisa a los agentes que figuran en sus registros. FP Trading es un broker internacional con sociedades registradas o con licencia en San Vicente y las Granadinas, Mauricio, Sudáfrica, Santa Lucía y Emiratos. Ante un problema valdría tu contrato con la sociedad extranjera, no la CNV."
+     }
     }
    ]
   }
@@ -100,7 +108,7 @@
 @media(max-width:1640px){.nav-in:has(#navlinks) .soc{display:none}}
 @media(min-width:981px){#navlinks a{white-space:nowrap}}
 @media(min-width:981px) and (max-width:1380px){#navlinks{gap:12px;font-size:13.5px}}
-@media(min-width:981px) and (max-width:1180px){#navlinks a[href="/en/desk/"]{display:none}}
+@media(min-width:981px) and (max-width:1180px){#navlinks a[href$="/desk/"]{display:none}}
 @media(min-width:981px) and (max-width:1060px){#navlinks{gap:9px;font-size:13px}.nav-in:has(#navlinks) .btn-cyan{padding-left:12px;padding-right:12px;font-size:13px}.nav-in:has(#navlinks) .brand-tx{font-size:16px}}
 .socf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
 .socf a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #16242f;border-radius:999px;color:#c9d6dc;text-decoration:none;font-size:14px}
@@ -143,7 +151,7 @@
         <a href="/#eas">EAs</a>
         <a href="/#precios">Precios</a>
         <a href="/blog/">Blog</a>
-        <a href="/en/desk/" hreflang="en">Desk</a>
+        <a href="/desk/">Desk</a>
       </nav>
       <div class="nav-r">
         <!--soc:head--><div class="soc"><a class="soc-x" href="https://x.com/JackzMaertens" target="_blank" rel="noopener me" aria-label="Síguenos en X" title="Síguenos en X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a><a class="soc-y" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me" aria-label="Canal de YouTube" title="Canal de YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="soc-t" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Señales en Telegram" title="Señales en Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a></div><!--/soc:head--><div class="lang" role="group" aria-label="Idioma / Language">
@@ -218,9 +226,15 @@
         <p class="fine">Todos llevan stop loss en cada operación, sin martingala ni grid, y están validados con ticks reales. Riesgo por defecto: 0,3% por operación; capital recomendado: unos 3.000 USD, o desde 500 USD con el ajuste para cuentas pequeñas.</p>
       </section>
 
+      <section class="pg-sec prose" id="regulacion">
+        <h2>Regulación y seguridad desde Argentina</h2>
+        <p>En Argentina el mercado de capitales lo supervisa la <a href="https://www.argentina.gob.ar/cnv" target="_blank" rel="noopener">Comisión Nacional de Valores (CNV)</a>, que publica en su web los registros de agentes autorizados y alertas sobre entidades no registradas. Un broker internacional de CFD solo está supervisado por la CNV si figura en esos registros: compruébalo antes de depositar.</p><p>Según su propia web, FP Trading opera con varias sociedades: FP Trading LLC (registrada en la FSA de San Vicente y las Granadinas), FP Trading (MU) Limited (licencia de la FSC de Mauricio), FPK Trading (Pty) Ltd (licencia de la FSCA de Sudáfrica), una sociedad registrada en Santa Lucía y FP Trading Securities L.L.C. (licencia de la CMA de Emiratos para presentar y promocionar servicios). <b>Ninguna de esas licencias es de Argentina.</b> Si tuvieras un problema con el broker, no podrías reclamar ante la CNV: valdría lo que diga tu contrato con la sociedad extranjera y su regulador.</p><p><b>Impuestos.</b> Las ganancias de un broker del exterior pueden tener que declararse ante <a href="https://www.arca.gob.ar/" target="_blank" rel="noopener">ARCA</a> (la antigua AFIP), y el saldo en el exterior puede contar para otros impuestos. Consulta a un contador; no damos asesoría fiscal.</p><h3>Antes de depositar: 5 comprobaciones</h3><ol><li>Mira en tu contrato <b>qué sociedad</b> te da de alta: de ella depende qué regulador te protege y cuánto apalancamiento tendrás.</li><li>Busca su número de licencia en la web del regulador que cite (por ejemplo, el registro de la FSC de Mauricio o de la FSCA de Sudáfrica), no solo en la web del broker.</li><li>Consulta las alertas de la CNV: si el broker aparece, no deposites.</li><li>Empieza con poco y <b>haz un retiro de prueba</b> antes de aumentar el capital.</li><li>Nunca compartas tu contraseña de MT5 ni del área de cliente. Para enviarte los EAs solo necesitamos tu <b>número de cuenta</b>.</li></ol><p>Dato del propio broker: según el aviso de riesgo de FP Trading, el <b>75,5% de las cuentas minoristas pierde dinero</b> operando CFDs con este proveedor. Un EA no cambia ese riesgo; por eso nuestros EAs arriesgan un 0,3% por operación y publicamos cada operación, también las perdedoras, en el <a href="/desk/">Desk</a> (cuenta demo).</p>
+        <p class="fine">Información general revisada el 21 de diciembre de 2026, no asesoramiento legal ni fiscal. Las normas cambian: confirma en las webs oficiales enlazadas.</p>
+      </section>
+
       <section class="pg-sec faq">
         <h2>Preguntas frecuentes</h2>
-        <details><summary>¿Puedo pagar el EA con USDT desde Argentina?</summary><p>Sí. La licencia de $49 se paga en USDT o USDC, en varias redes. Después del pago nos mandás el ID del pago y tu número de cuenta MT5, y te enviamos el EA con su clave.</p></details><details><summary>¿A qué hora se mueve más el oro en Argentina?</summary><p>Entre las 10:00 y las 13:00, de noviembre a marzo. El resto del año, entre las 9:00 y las 12:00.</p></details><details><summary>¿Puedo usar los EAs con mi broker actual?</summary><p>Sí. Con la licencia individual el EA se liga a tu número de cuenta MT5, en cualquier broker. La opción gratuita es solo para cuentas FPTrading.</p></details>
+        <details><summary>¿Puedo pagar el EA con USDT desde Argentina?</summary><p>Sí. La licencia de $49 se paga en USDT o USDC, en varias redes. Después del pago nos mandás el ID del pago y tu número de cuenta MT5, y te enviamos el EA con su clave.</p></details><details><summary>¿A qué hora se mueve más el oro en Argentina?</summary><p>Entre las 10:00 y las 13:00, de noviembre a marzo. El resto del año, entre las 9:00 y las 12:00.</p></details><details><summary>¿Puedo usar los EAs con mi broker actual?</summary><p>Sí. Con la licencia individual el EA se liga a tu número de cuenta MT5, en cualquier broker. La opción gratuita es solo para cuentas FPTrading.</p></details><details><summary>¿Puedo reclamar ante la CNV si opero con FP Trading?</summary><p>La CNV supervisa a los agentes que figuran en sus registros. FP Trading es un broker internacional con sociedades registradas o con licencia en San Vicente y las Granadinas, Mauricio, Sudáfrica, Santa Lucía y Emiratos. Ante un problema valdría tu contrato con la sociedad extranjera, no la CNV.</p></details>
       </section>
 
       <section class="pg-sec buybox">
@@ -236,7 +250,7 @@
   </main>
   <footer class="foot">
     <div class="wrap">
-      <p class="pg-footnav"><a href="/">BestGlobalBroker.com</a> · <a href="/#eas">EAs</a> · <a href="/blog/">Blog</a> · <a href="/en/desk/" hreflang="en">Desk</a> · <a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Canal de señales @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener">YouTube</a> · <a href="https://t.me/jackzmaertens" target="_blank" rel="noopener">Contacto</a></p>
+      <p class="pg-footnav"><a href="/">BestGlobalBroker.com</a> · <a href="/#eas">EAs</a> · <a href="/blog/">Blog</a> · <a href="/desk/">Desk</a> · <a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Canal de señales @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener">YouTube</a> · <a href="https://t.me/jackzmaertens" target="_blank" rel="noopener">Contacto</a></p>
       <p class="pg-footnav pg-legal"><a href="/legal/terminos/">Términos</a> · <a href="/legal/privacidad/">Privacidad</a> · <a href="/legal/riesgo/">Aviso de riesgo</a> · <a href="/legal/afiliacion/">Afiliación</a> · <a href="/niveles-oro/">Niveles del oro</a> · <a href="/estudios/volatilidad-oro-xauusd/">Estudio de volatilidad</a> · <a href="/sobre-nosotros/">Sobre nosotros</a> · <a href="/autor/">Autor</a></p>
       <!--soc:foot--><div class="socf"><a href="https://x.com/JackzMaertens" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@JackzMaertens</span></a><a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a><a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a></div><!--/soc:foot--><p class="riskbox">Operar con CFDs y divisas apalancadas conlleva un alto riesgo de pérdida. Los resultados pasados, reales o simulados, no garantizan resultados futuros. Este contenido no es asesoramiento financiero.</p>
       <p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>

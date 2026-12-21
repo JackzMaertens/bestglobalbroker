@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>How to Install an EA in MetaTrader 5: Step-by-Step Guide</title>
+<meta content="Install an Expert Advisor in MT5 in 7 steps: Experts folder, load the .set file, enable Algo Trading and check it works. Plus the most common errors." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#060c12" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<link href="https://bestglobalbroker.com/en/guides/install-ea-mt5/" rel="canonical"/>
+<link href="https://bestglobalbroker.com/guias/instalar-ea-mt5/" hreflang="es" rel="alternate"/>
+<link href="https://bestglobalbroker.com/en/guides/install-ea-mt5/" hreflang="en" rel="alternate"/>
+<link href="https://bestglobalbroker.com/guias/instalar-ea-mt5/" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="https://bestglobalbroker.com/en/guides/install-ea-mt5/" property="og:url"/>
+<meta content="BestGlobalBroker.com" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="How to Install an EA in MetaTrader 5: Step-by-Step Guide" property="og:title"/>
+<meta content="Install an Expert Advisor in MT5 in 7 steps: Experts folder, load the .set file, enable Algo Trading and check it works. Plus the most common errors." property="og:description"/>
+<meta content="https://bestglobalbroker.com/og-image-en.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="/fonts/Inter-latin-UcC73FwrK3.woff2" rel="preload" type="font/woff2"/>
+<link href="/fonts/fonts.css?v=1" rel="stylesheet"/>
+<link href="/style.css?v=16" rel="stylesheet"/>
+<link href="/pages.css?v=16" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://bestglobalbroker.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Install an EA in MT5"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "How to Install an EA in MetaTrader 5: Step-by-Step Guide",
+   "description": "Install an Expert Advisor in MT5 in 7 steps: Experts folder, load the .set file, enable Algo Trading and check it works. Plus the most common errors.",
+   "inLanguage": "en",
+   "url": "https://bestglobalbroker.com/en/guides/install-ea-mt5/",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "author": {
+    "@id": "https://bestglobalbroker.com/autor/#person"
+   },
+   "publisher": {
+    "@id": "https://bestglobalbroker.com/#org"
+   }
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to install an EA in MetaTrader 5, step by step",
+   "inLanguage": "en",
+   "totalTime": "PT5M",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Copy the EA into the Experts folder",
+     "text": "In MetaTrader 5: File → Open Data Folder. Go to MQL5\\Experts and paste the .ex5 file there. If you got a .set file, paste it into MQL5\\Presets."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Refresh the Navigator",
+     "text": "Back in MT5, in the Navigator window (Ctrl+N), right-click Expert Advisors → Refresh. The EA appears in the list. If not, close and reopen MT5."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Open the right chart",
+     "text": "Open a XAUUSD chart (or your broker's gold symbol) on the timeframe stated on the EA's page. One EA, one chart."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Drag the EA onto the chart",
+     "text": "Drag the EA from the Navigator onto the chart. Its settings window opens."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Allow algo trading",
+     "text": "On the Common tab, tick Allow Algo Trading."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Load the .set file",
+     "text": "On the Inputs tab, click Load and pick the .set file. Check the risk per trade before you accept, then click OK."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Turn on the Algo Trading button",
+     "text": "On the toolbar, the Algo Trading button must be on (green). If it is off, no EA opens trades."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!--soc:css--><style id="soc-css">
+.soc{display:inline-flex;gap:6px;align-items:center;margin-right:10px}
+.soc a{display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;border-radius:8px;color:#96AAB4;border:1px solid #16242f;transition:color .15s,border-color .15s}
+.soc a:hover{color:#FED36D;border-color:#FED36D}
+.soc svg{width:16px;height:16px}
+@media(max-width:720px){.soc{display:none}}
+@media(max-width:1640px){.nav-in:has(#navlinks) .soc{display:none}}
+@media(min-width:981px){#navlinks a{white-space:nowrap}}
+@media(min-width:981px) and (max-width:1380px){#navlinks{gap:12px;font-size:13.5px}}
+@media(min-width:981px) and (max-width:1180px){#navlinks a[href$="/desk/"]{display:none}}
+@media(min-width:981px) and (max-width:1060px){#navlinks{gap:9px;font-size:13px}.nav-in:has(#navlinks) .btn-cyan{padding-left:12px;padding-right:12px;font-size:13px}.nav-in:has(#navlinks) .brand-tx{font-size:16px}}
+.socf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.socf a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #16242f;border-radius:999px;color:#c9d6dc;text-decoration:none;font-size:14px}
+.socf a:hover{border-color:#FED36D;color:#FED36D}
+.socf svg{width:16px;height:16px}
+.fstrip{max-width:1080px;margin:36px auto 8px;padding:0 20px}
+.fstrip-in{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #16242f;border-radius:14px;padding:18px 20px;background:linear-gradient(120deg,#071019,#060c12)}
+.fstrip h3{margin:0 0 4px;font-size:18px;color:#E8F1F5}
+.fstrip p{margin:0;color:#96AAB4;font-size:14px;max-width:520px}
+.fstrip .fb{display:flex;gap:10px;flex-wrap:wrap}
+.fstrip .fb a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid}
+.fstrip .fb svg{width:16px;height:16px}
+.fb .fx{color:#E8F1F5;border-color:#2a3a45}.fb .fy{color:#ff5a5a;border-color:#5a2730}.fb .ft{color:#22D3EE;border-color:#164b57}
+.fstrip .fb a:hover{border-color:#FED36D;color:#FED36D}
+.folg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'y x' 'y t';gap:16px;margin-top:8px;max-width:980px;margin-left:auto;margin-right:auto}
+.folc.fy{grid-area:y}.folc.fx{grid-area:x}.folc.ft{grid-area:t}
+.folc{border:1px solid #16242f;border-radius:14px;padding:20px;background:#071019;display:flex;flex-direction:column;gap:10px}
+.folc .fh{display:flex;align-items:center;gap:10px;font-weight:700;color:#E8F1F5}
+.folc .fh svg{width:22px;height:22px}
+.folc.fx,.folc.ft{justify-content:center}.folc.fx p,.folc.ft p{flex:0}
+.folc p{margin:0;color:#96AAB4;font-size:14.5px;flex:1}
+.folc .fa{color:#FED36D;text-decoration:none;font-weight:600}
+.folc.fy .fh svg{color:#ff4b4b}.folc.ft .fh svg{color:#22D3EE}
+.ytl{position:relative;display:block;width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#000;border:0;padding:0;cursor:pointer}
+.ytl img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.ytl span{position:absolute;inset:auto 0 0 0;padding:10px 12px;background:linear-gradient(transparent,#000c);color:#fff;font-weight:600;font-size:13px;text-align:left}
+.ytl i{position:absolute;left:50%;top:45%;width:58px;height:40px;margin:-20px 0 0 -29px;border-radius:12px;background:#ff0033}
+.ytl i:after{content:"";position:absolute;left:23px;top:11px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.ytl iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:860px){.folg{grid-template-columns:minmax(0,1fr);grid-template-areas:'x' 'y' 't'}.ytl{max-width:340px;margin:0 auto}}
+</style><!--/soc:css--></head>
+<body class="pg">
+<header class="nav">
+<div class="wrap nav-in">
+<a aria-label="BestGlobalBroker.com" class="brand" href="/en/">
+<svg aria-hidden="true" class="brand-ic" viewbox="0 0 32 32"><rect height="30" rx="8" width="30" x="1" y="1"></rect><path d="M7 22 L13 15 L18 18 L25 9"></path><circle cx="25" cy="9" r="2.4"></circle></svg>
+<span class="brand-tx">BestGlobal<b>Broker</b></span>
+</a>
+<nav aria-label="Main" class="pg-links">
+<a href="/en/#eas">EAs</a>
+<a href="/en/#precios">Pricing</a>
+<a href="/en/blog/">Blog</a>
+<a href="/en/desk/">Desk</a>
+</nav>
+<div class="nav-r">
+<!--soc:head--><div class="soc"><a class="soc-x" href="https://x.com/JackzMaertens" target="_blank" rel="noopener me" aria-label="Follow on X" title="Follow on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a><a class="soc-y" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me" aria-label="YouTube channel" title="YouTube channel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="soc-t" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Telegram signals" title="Telegram signals"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a></div><!--/soc:head--><div aria-label="Idioma / Language" class="lang" role="group">
+<a class="" href="/guias/instalar-ea-mt5/" hreflang="es">ES</a>
+<a class="on" href="/en/guides/install-ea-mt5/" hreflang="en">EN</a>
+</div>
+<a class="btn btn-cyan btn-sm hide-sm" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank">Open FPTrading account</a>
+</div>
+</div>
+</header>
+<main class="pg-main" id="main"><div class="wrap pg-art"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/en/">Home</a></li><li aria-current="page">Guides</li><li aria-current="page">Install an EA in MT5</li></ol></nav><header class="pg-head"><h1>How to install an EA in MetaTrader 5, step by step</h1><p class="lead">Seven steps, about 5 minutes. It works for any Expert Advisor (.ex5) and for the JAIAK EAs with their .set file.</p></header><div class="prose"><h2>The 7 steps</h2><ol class="howto"><li><b>Copy the EA into the Experts folder.</b> In MetaTrader 5: <b>File → Open Data Folder</b>. Go to <code>MQL5\Experts</code> and paste the <code>.ex5</code> file there. If you got a <code>.set</code> file, paste it into <code>MQL5\Presets</code>.</li><li><b>Refresh the Navigator.</b> Back in MT5, in the <b>Navigator</b> window (Ctrl+N), right-click <b>Expert Advisors</b> → <b>Refresh</b>. The EA appears in the list. If not, close and reopen MT5.</li><li><b>Open the right chart.</b> Open a <b>XAUUSD</b> chart (or your broker's gold symbol) on the timeframe stated on the EA's page. One EA, one chart.</li><li><b>Drag the EA onto the chart.</b> Drag the EA from the Navigator onto the chart. Its settings window opens.</li><li><b>Allow algo trading.</b> On the <b>Common</b> tab, tick <b>Allow Algo Trading</b>.</li><li><b>Load the .set file.</b> On the <b>Inputs</b> tab, click <b>Load</b> and pick the <code>.set</code> file. Check the risk per trade before you accept, then click <b>OK</b>.</li><li><b>Turn on the Algo Trading button.</b> On the toolbar, the <b>Algo Trading</b> button must be on (green). If it is off, no EA opens trades.</li></ol><h2>How to tell the EA is running</h2><ul><li>The EA's name shows in the top-right corner of the chart with its icon active.</li><li>In the <b>Toolbox</b> window (Ctrl+T), <b>Experts</b> tab, you see a load line with no errors.</li><li>No trade right away is normal: it waits for its conditions.</li></ul><h2>Common errors</h2><ul><li><b>"Algo trading is disabled"</b>: step 5 or 7 is missing. Also check <b>Tools → Options → Expert Advisors → Allow algorithmic trading</b>.</li><li><b>The EA is not in the Navigator</b>: the file went into another folder (for example another MT5 terminal's). Always use "Open Data Folder" of the terminal you will trade on.</li><li><b>Invalid licence or account</b>: the JAIAK EAs are tied to your MT5 <b>account number</b>. If you change accounts, ask us for a new build.</li><li><b>Bigger lot than expected</b>: risk is computed on the balance; check the risk input of the .set before you accept.</li><li><b>The computer goes to sleep</b>: the EA only runs while MT5 is open. To trade 24 hours use a VPS, a server that keeps MT5 running (MetaTrader 5 offers one built in).</li></ul><h2>How we run them</h2><p>On our signals demo account each EA runs on its own XAUUSD M5 chart with its own magic number, and all of them share a cap on open risk. Several EAs on one account work fine as long as each has its own chart: see <a href="/en/blog/multiple-eas-same-account-mt5/">multiple EAs on the same MT5 account</a>.</p><p>Don't have the EAs yet? All 4 are free with an <a href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank">FP Trading</a> account (affiliate link), or 49 USD per EA with your own broker: <a href="/en/#precios">pricing</a>.</p><h2>Keep reading</h2><ul class="morelist"><li><a href="/en/guides/install-ea-mt5/">How to install an EA in MetaTrader 5, step by step</a></li><li><a href="/en/guides/mt4-vs-mt5/">MT4 vs MT5 for trading gold with EAs</a></li><li><a href="/en/guides/gold-xauusd-glossary/">Gold (XAUUSD) and EA glossary</a></li><li><a href="/en/blog/open-fp-trading-account-free-jaiak-eas/">How to get the 4 EAs free with FP Trading (4 steps)</a></li><li><a href="/en/desk/">Desk: every EA trade on our demo account</a></li></ul><p class="fine">Trading CFDs carries a high risk of loss. Past results, live or simulated, do not guarantee future results. Not financial advice. We are an FP Trading affiliate: see the <a href="/en/legal/affiliate/">affiliate disclosure</a>.</p></div></div></main>
+<footer class="foot">
+<div class="wrap">
+<p class="pg-footnav"><a href="/en/">BestGlobalBroker.com</a> · <a href="/en/#eas">EAs</a> · <a href="/en/blog/">Blog</a> · <a href="/en/desk/">Desk</a> · <a href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank">Signals channel @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" rel="noopener" target="_blank">YouTube</a> · <a href="https://t.me/jackzmaertens" rel="noopener" target="_blank">Contact</a></p>
+<p class="pg-footnav pg-legal"><a href="/en/legal/terms/">Terms</a> · <a href="/en/legal/privacy/">Privacy</a> · <a href="/en/legal/risk/">Risk warning</a> · <a href="/en/legal/affiliate/">Affiliate disclosure</a> · <a href="/en/gold-levels/">Gold levels</a> · <a href="/en/studies/gold-xauusd-volatility/">Volatility study</a> · <a href="/en/about/">About</a> · <a href="/en/author/">Author</a></p>
+<!--soc:foot--><div class="socf"><a href="https://x.com/JackzMaertens" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@JackzMaertens</span></a><a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a><a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a></div><!--/soc:foot--><p class="riskbox">Trading leveraged CFDs and forex carries a high risk of loss. Past results, live or simulated, do not guarantee future results. This content is not financial advice.</p>
+<p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>
+</div>
+</footer>
+<a aria-label="Telegram" class="tg" href="https://t.me/jackzmaertens" rel="noopener" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+</a>
+<a aria-label="Gold signals channel on Telegram" class="tgjoin" href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="currentColor"></path></svg><span class="tj-live"></span><span class="tj-t">Free gold signals<small> · live</small></span></a>
+</body>
+</html>

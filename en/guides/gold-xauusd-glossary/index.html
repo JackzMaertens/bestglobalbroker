@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Gold (XAUUSD) and EA Glossary: 29 Terms Explained</title>
+<meta content="Lot, spread, swap, leverage, R, drawdown, profit factor, ATR, pivots, real ticks and more: 29 gold and MT5 EA terms, each explained in a sentence or two." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#060c12" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<link href="https://bestglobalbroker.com/en/guides/gold-xauusd-glossary/" rel="canonical"/>
+<link href="https://bestglobalbroker.com/guias/glosario-oro-xauusd/" hreflang="es" rel="alternate"/>
+<link href="https://bestglobalbroker.com/en/guides/gold-xauusd-glossary/" hreflang="en" rel="alternate"/>
+<link href="https://bestglobalbroker.com/guias/glosario-oro-xauusd/" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="https://bestglobalbroker.com/en/guides/gold-xauusd-glossary/" property="og:url"/>
+<meta content="BestGlobalBroker.com" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Gold (XAUUSD) and EA Glossary: 29 Terms Explained" property="og:title"/>
+<meta content="Lot, spread, swap, leverage, R, drawdown, profit factor, ATR, pivots, real ticks and more: 29 gold and MT5 EA terms, each explained in a sentence or two." property="og:description"/>
+<meta content="https://bestglobalbroker.com/og-image-en.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="/fonts/Inter-latin-UcC73FwrK3.woff2" rel="preload" type="font/woff2"/>
+<link href="/fonts/fonts.css?v=1" rel="stylesheet"/>
+<link href="/style.css?v=16" rel="stylesheet"/>
+<link href="/pages.css?v=16" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://bestglobalbroker.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Glossary"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Gold (XAUUSD) and EA Glossary: 29 Terms Explained",
+   "description": "Lot, spread, swap, leverage, R, drawdown, profit factor, ATR, pivots, real ticks and more: 29 gold and MT5 EA terms, each explained in a sentence or two.",
+   "inLanguage": "en",
+   "url": "https://bestglobalbroker.com/en/guides/gold-xauusd-glossary/",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "author": {
+    "@id": "https://bestglobalbroker.com/autor/#person"
+   },
+   "publisher": {
+    "@id": "https://bestglobalbroker.com/#org"
+   }
+  },
+  {
+   "@type": "DefinedTermSet",
+   "name": "Gold (XAUUSD) and EA glossary",
+   "inLanguage": "en",
+   "url": "https://bestglobalbroker.com/en/guides/gold-xauusd-glossary/",
+   "hasDefinedTerm": [
+    {
+     "@type": "DefinedTerm",
+     "name": "XAUUSD",
+     "description": "Gold priced in US dollars: how many USD one troy ounce costs. It is the symbol our EAs trade (some brokers add a suffix)."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Lot",
+     "description": "Trade size. In gold, 1 lot is usually 100 ounces: a 1 USD price move makes or loses 100 USD on 1 lot and 1 USD on 0.01 lot. Check the contract size at your broker."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Spread",
+     "description": "The gap between the buy and sell price. It is a cost on every trade, and in gold it widens in the daily break and around news. See when the gold spread is expensive."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Commission",
+     "description": "What the broker charges per trade on top of the spread. On FP Trading's Raw account it is 3 USD per side per lot; the Standard account has no commission but a wider spread. See Standard vs Raw."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Swap",
+     "description": "Interest charged or paid for holding a position overnight."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Leverage",
+     "description": "Lets you open positions bigger than your balance. FP Trading offers up to 500:1. It multiplies gains and losses alike."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Margin",
+     "description": "The part of your balance the broker holds as collateral while a position is open. If free margin runs out, the broker closes positions (stop out)."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Stop loss (SL)",
+     "description": "The price where a trade closes to cap the loss. Every JAIAK EA sets a stop loss on every trade."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Take profit (TP)",
+     "description": "The price where a trade closes in profit."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Break-even",
+     "description": "Moving the stop to the entry price so the trade can no longer lose (apart from costs and slippage)."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Partial close",
+     "description": "Closing part of a position and letting the rest run."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "R",
+     "description": "The risk of one trade: stop distance times size. +2R means winning twice the risk; −1R, losing the risk. It lets us compare trades of different sizes."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Drawdown",
+     "description": "The fall from a balance peak to the next low. See how much drawdown is normal."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Profit factor",
+     "description": "Gross profit divided by gross loss. Above 1 the system makes money; below 1 it loses."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Win rate",
+     "description": "Share of winning trades. On its own it says little: read it together with the average win and loss."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "ATR",
+     "description": "Average True Range: the average range of recent candles. Used to size stops and targets to current volatility."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "EMA",
+     "description": "Exponential moving average: an average that weighs recent prices more. See the EMA pullback strategy."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Pivot points",
+     "description": "Levels computed from the previous period's high, low and close: P = (high + low + close) / 3, then R1, R2, S1 and S2. We publish them weekly: gold levels."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "London–New York overlap",
+     "description": "The hours when both sessions are open (13:00–16:00 UTC). Usually gold's busiest hours. See the volatility study."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "NFP, CPI, Fed",
+     "description": "US data and decisions that move gold a lot: jobs (NFP), inflation (CPI) and interest rates (Fed). See gold and the news."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Expert Advisor (EA)",
+     "description": "A program that trades on its own inside MetaTrader by fixed rules. See how to install an EA."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": ".set file",
+     "description": "A file with an EA's inputs, ready to load in MT5 from the Inputs tab."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Magic number",
+     "description": "An ID an EA stamps on its trades to recognise them. It lets several EAs share one account without mixing trades."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Backtest",
+     "description": "Testing an EA on past data. See real-tick backtests."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Real ticks",
+     "description": "The MT5 tester mode that uses the prices and spreads your broker really had instead of rebuilding them."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Out of sample",
+     "description": "A period the EA did not see while being tuned. Results there are more credible."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Demo account",
+     "description": "An account with simulated money and real prices. Our Desk and signals channel use a demo account."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "VPS",
+     "description": "A server that keeps MT5 running 24 hours so the EA does not depend on your computer."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Martingale and grid",
+     "description": "Systems that add positions or double the size after a loss. They can look smooth for months and wipe the account in a day. The JAIAK EAs use neither."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!--soc:css--><style id="soc-css">
+.soc{display:inline-flex;gap:6px;align-items:center;margin-right:10px}
+.soc a{display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;border-radius:8px;color:#96AAB4;border:1px solid #16242f;transition:color .15s,border-color .15s}
+.soc a:hover{color:#FED36D;border-color:#FED36D}
+.soc svg{width:16px;height:16px}
+@media(max-width:720px){.soc{display:none}}
+@media(max-width:1640px){.nav-in:has(#navlinks) .soc{display:none}}
+@media(min-width:981px){#navlinks a{white-space:nowrap}}
+@media(min-width:981px) and (max-width:1380px){#navlinks{gap:12px;font-size:13.5px}}
+@media(min-width:981px) and (max-width:1180px){#navlinks a[href$="/desk/"]{display:none}}
+@media(min-width:981px) and (max-width:1060px){#navlinks{gap:9px;font-size:13px}.nav-in:has(#navlinks) .btn-cyan{padding-left:12px;padding-right:12px;font-size:13px}.nav-in:has(#navlinks) .brand-tx{font-size:16px}}
+.socf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.socf a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #16242f;border-radius:999px;color:#c9d6dc;text-decoration:none;font-size:14px}
+.socf a:hover{border-color:#FED36D;color:#FED36D}
+.socf svg{width:16px;height:16px}
+.fstrip{max-width:1080px;margin:36px auto 8px;padding:0 20px}
+.fstrip-in{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #16242f;border-radius:14px;padding:18px 20px;background:linear-gradient(120deg,#071019,#060c12)}
+.fstrip h3{margin:0 0 4px;font-size:18px;color:#E8F1F5}
+.fstrip p{margin:0;color:#96AAB4;font-size:14px;max-width:520px}
+.fstrip .fb{display:flex;gap:10px;flex-wrap:wrap}
+.fstrip .fb a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid}
+.fstrip .fb svg{width:16px;height:16px}
+.fb .fx{color:#E8F1F5;border-color:#2a3a45}.fb .fy{color:#ff5a5a;border-color:#5a2730}.fb .ft{color:#22D3EE;border-color:#164b57}
+.fstrip .fb a:hover{border-color:#FED36D;color:#FED36D}
+.folg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'y x' 'y t';gap:16px;margin-top:8px;max-width:980px;margin-left:auto;margin-right:auto}
+.folc.fy{grid-area:y}.folc.fx{grid-area:x}.folc.ft{grid-area:t}
+.folc{border:1px solid #16242f;border-radius:14px;padding:20px;background:#071019;display:flex;flex-direction:column;gap:10px}
+.folc .fh{display:flex;align-items:center;gap:10px;font-weight:700;color:#E8F1F5}
+.folc .fh svg{width:22px;height:22px}
+.folc.fx,.folc.ft{justify-content:center}.folc.fx p,.folc.ft p{flex:0}
+.folc p{margin:0;color:#96AAB4;font-size:14.5px;flex:1}
+.folc .fa{color:#FED36D;text-decoration:none;font-weight:600}
+.folc.fy .fh svg{color:#ff4b4b}.folc.ft .fh svg{color:#22D3EE}
+.ytl{position:relative;display:block;width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#000;border:0;padding:0;cursor:pointer}
+.ytl img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.ytl span{position:absolute;inset:auto 0 0 0;padding:10px 12px;background:linear-gradient(transparent,#000c);color:#fff;font-weight:600;font-size:13px;text-align:left}
+.ytl i{position:absolute;left:50%;top:45%;width:58px;height:40px;margin:-20px 0 0 -29px;border-radius:12px;background:#ff0033}
+.ytl i:after{content:"";position:absolute;left:23px;top:11px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.ytl iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:860px){.folg{grid-template-columns:minmax(0,1fr);grid-template-areas:'x' 'y' 't'}.ytl{max-width:340px;margin:0 auto}}
+</style><!--/soc:css--></head>
+<body class="pg">
+<header class="nav">
+<div class="wrap nav-in">
+<a aria-label="BestGlobalBroker.com" class="brand" href="/en/">
+<svg aria-hidden="true" class="brand-ic" viewbox="0 0 32 32"><rect height="30" rx="8" width="30" x="1" y="1"></rect><path d="M7 22 L13 15 L18 18 L25 9"></path><circle cx="25" cy="9" r="2.4"></circle></svg>
+<span class="brand-tx">BestGlobal<b>Broker</b></span>
+</a>
+<nav aria-label="Main" class="pg-links">
+<a href="/en/#eas">EAs</a>
+<a href="/en/#precios">Pricing</a>
+<a href="/en/blog/">Blog</a>
+<a href="/en/desk/">Desk</a>
+</nav>
+<div class="nav-r">
+<!--soc:head--><div class="soc"><a class="soc-x" href="https://x.com/JackzMaertens" target="_blank" rel="noopener me" aria-label="Follow on X" title="Follow on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a><a class="soc-y" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me" aria-label="YouTube channel" title="YouTube channel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="soc-t" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Telegram signals" title="Telegram signals"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a></div><!--/soc:head--><div aria-label="Idioma / Language" class="lang" role="group">
+<a class="" href="/guias/glosario-oro-xauusd/" hreflang="es">ES</a>
+<a class="on" href="/en/guides/gold-xauusd-glossary/" hreflang="en">EN</a>
+</div>
+<a class="btn btn-cyan btn-sm hide-sm" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank">Open FPTrading account</a>
+</div>
+</div>
+</header>
+<main class="pg-main" id="main"><div class="wrap pg-art"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/en/">Home</a></li><li aria-current="page">Guides</li><li aria-current="page">Glossary</li></ol></nav><header class="pg-head"><h1>Gold (XAUUSD) and EA glossary</h1><p class="lead">The terms we use on the site, the Desk and the signals channel, each in one or two sentences, with a link to the long guide where there is one.</p></header><div class="prose"><style>.gloss dt{font-weight:700;color:var(--text,#E8F1F5);margin-top:18px}.gloss dd{margin:4px 0 0;color:var(--muted,#a8cddc)}</style><dl class="gloss"><dt id="xauusd">XAUUSD</dt><dd>Gold priced in US dollars: how many USD one troy ounce costs. It is the symbol our EAs trade (some brokers add a suffix).</dd><dt id="lot">Lot</dt><dd>Trade size. In gold, 1 lot is usually 100 ounces: a 1 USD price move makes or loses 100 USD on 1 lot and 1 USD on 0.01 lot. Check the contract size at your broker.</dd><dt id="spread">Spread</dt><dd>The gap between the buy and sell price. It is a cost on every trade, and in gold it widens in the daily break and around news. See <a href="/en/blog/gold-spread-mt5-when-expensive-ea/">when the gold spread is expensive</a>.</dd><dt id="commission">Commission</dt><dd>What the broker charges per trade on top of the spread. On FP Trading's Raw account it is 3 USD per side per lot; the Standard account has no commission but a wider spread. See <a href="/en/blog/fp-trading-standard-vs-raw-gold-cost/">Standard vs Raw</a>.</dd><dt id="swap">Swap</dt><dd>Interest charged or paid for holding a position overnight.</dd><dt id="leverage">Leverage</dt><dd>Lets you open positions bigger than your balance. FP Trading offers up to 500:1. It multiplies gains and losses alike.</dd><dt id="margin">Margin</dt><dd>The part of your balance the broker holds as collateral while a position is open. If free margin runs out, the broker closes positions (stop out).</dd><dt id="stop-loss-sl">Stop loss (SL)</dt><dd>The price where a trade closes to cap the loss. Every JAIAK EA sets a stop loss on every trade.</dd><dt id="take-profit-tp">Take profit (TP)</dt><dd>The price where a trade closes in profit.</dd><dt id="break-even">Break-even</dt><dd>Moving the stop to the entry price so the trade can no longer lose (apart from costs and slippage).</dd><dt id="partial-close">Partial close</dt><dd>Closing part of a position and letting the rest run.</dd><dt id="r">R</dt><dd>The risk of one trade: stop distance times size. +2R means winning twice the risk; −1R, losing the risk. It lets us compare trades of different sizes.</dd><dt id="drawdown">Drawdown</dt><dd>The fall from a balance peak to the next low. See <a href="/en/blog/gold-ea-drawdown-how-much-is-normal/">how much drawdown is normal</a>.</dd><dt id="profit-factor">Profit factor</dt><dd>Gross profit divided by gross loss. Above 1 the system makes money; below 1 it loses.</dd><dt id="win-rate">Win rate</dt><dd>Share of winning trades. On its own it says little: read it together with the average win and loss.</dd><dt id="atr">ATR</dt><dd>Average True Range: the average range of recent candles. Used to size stops and targets to current volatility.</dd><dt id="ema">EMA</dt><dd>Exponential moving average: an average that weighs recent prices more. See <a href="/en/blog/ema-trend-pullback-phone-strategy/">the EMA pullback strategy</a>.</dd><dt id="pivot-points">Pivot points</dt><dd>Levels computed from the previous period's high, low and close: P = (high + low + close) / 3, then R1, R2, S1 and S2. We publish them weekly: <a href="/en/gold-levels/">gold levels</a>.</dd><dt id="london-new-york-overlap">London–New York overlap</dt><dd>The hours when both sessions are open (13:00–16:00 UTC). Usually gold's busiest hours. See the <a href="/en/studies/gold-xauusd-volatility/">volatility study</a>.</dd><dt id="nfp-cpi-fed">NFP, CPI, Fed</dt><dd>US data and decisions that move gold a lot: jobs (NFP), inflation (CPI) and interest rates (Fed). See <a href="/en/blog/gold-news-nfp-cpi-fed-ea/">gold and the news</a>.</dd><dt id="expert-advisor-ea">Expert Advisor (EA)</dt><dd>A program that trades on its own inside MetaTrader by fixed rules. See <a href="/en/guides/install-ea-mt5/">how to install an EA</a>.</dd><dt id="set-file">.set file</dt><dd>A file with an EA's inputs, ready to load in MT5 from the Inputs tab.</dd><dt id="magic-number">Magic number</dt><dd>An ID an EA stamps on its trades to recognise them. It lets several EAs share one account without mixing trades.</dd><dt id="backtest">Backtest</dt><dd>Testing an EA on past data. See <a href="/en/blog/backtest-ea-mt5-real-ticks/">real-tick backtests</a>.</dd><dt id="real-ticks">Real ticks</dt><dd>The MT5 tester mode that uses the prices and spreads your broker really had instead of rebuilding them.</dd><dt id="out-of-sample">Out of sample</dt><dd>A period the EA did not see while being tuned. Results there are more credible.</dd><dt id="demo-account">Demo account</dt><dd>An account with simulated money and real prices. Our <a href="/en/desk/">Desk</a> and signals channel use a demo account.</dd><dt id="vps">VPS</dt><dd>A server that keeps MT5 running 24 hours so the EA does not depend on your computer.</dd><dt id="martingale-and-grid">Martingale and grid</dt><dd>Systems that add positions or double the size after a loss. They can look smooth for months and wipe the account in a day. The JAIAK EAs use neither.</dd></dl><h2>Keep reading</h2><ul class="morelist"><li><a href="/en/guides/install-ea-mt5/">How to install an EA in MetaTrader 5, step by step</a></li><li><a href="/en/guides/mt4-vs-mt5/">MT4 vs MT5 for trading gold with EAs</a></li><li><a href="/en/guides/gold-xauusd-glossary/">Gold (XAUUSD) and EA glossary</a></li><li><a href="/en/blog/open-fp-trading-account-free-jaiak-eas/">How to get the 4 EAs free with FP Trading (4 steps)</a></li><li><a href="/en/desk/">Desk: every EA trade on our demo account</a></li></ul><p class="fine">Trading CFDs carries a high risk of loss. Past results, live or simulated, do not guarantee future results. Not financial advice. We are an FP Trading affiliate: see the <a href="/en/legal/affiliate/">affiliate disclosure</a>.</p></div></div></main>
+<footer class="foot">
+<div class="wrap">
+<p class="pg-footnav"><a href="/en/">BestGlobalBroker.com</a> · <a href="/en/#eas">EAs</a> · <a href="/en/blog/">Blog</a> · <a href="/en/desk/">Desk</a> · <a href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank">Signals channel @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" rel="noopener" target="_blank">YouTube</a> · <a href="https://t.me/jackzmaertens" rel="noopener" target="_blank">Contact</a></p>
+<p class="pg-footnav pg-legal"><a href="/en/legal/terms/">Terms</a> · <a href="/en/legal/privacy/">Privacy</a> · <a href="/en/legal/risk/">Risk warning</a> · <a href="/en/legal/affiliate/">Affiliate disclosure</a> · <a href="/en/gold-levels/">Gold levels</a> · <a href="/en/studies/gold-xauusd-volatility/">Volatility study</a> · <a href="/en/about/">About</a> · <a href="/en/author/">Author</a></p>
+<!--soc:foot--><div class="socf"><a href="https://x.com/JackzMaertens" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@JackzMaertens</span></a><a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a><a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a></div><!--/soc:foot--><p class="riskbox">Trading leveraged CFDs and forex carries a high risk of loss. Past results, live or simulated, do not guarantee future results. This content is not financial advice.</p>
+<p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>
+</div>
+</footer>
+<a aria-label="Telegram" class="tg" href="https://t.me/jackzmaertens" rel="noopener" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+</a>
+<a aria-label="Gold signals channel on Telegram" class="tgjoin" href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="currentColor"></path></svg><span class="tj-live"></span><span class="tj-t">Free gold signals<small> · live</small></span></a>
+</body>
+</html>

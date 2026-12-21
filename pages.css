@@ -58,7 +58,7 @@ figure img { display: block; width: 100%; height: auto; border-radius: var(--rad
   .pg-links { gap: 14px; font-size: 13.5px; }
 }
 @media (max-width: 560px) {
-  .pg-links { display: none; }
+  .pg-links { display: flex; }
   .buybox { padding: 20px; }
   .st b { font-size: 19px; }
 }
@@ -138,3 +138,12 @@ figure img { display: block; width: 100%; height: auto; border-radius: var(--rad
 .depnote h3{font-size:1.05rem;margin:0 0 8px}
 .depnote ul{margin:0;padding-left:18px}
 .depnote li{margin:6px 0;color:#b9d3dc;font-size:.95rem}
+
+/* 21 Dec 2026: mobile menu row (inner pages) + room for the floating Telegram buttons */
+@media (max-width: 560px) {
+  .nav-in:has(.pg-links) { flex-wrap: wrap; height: auto; padding: 10px 0 0; row-gap: 2px; column-gap: 12px; }
+  .nav-in:has(.pg-links) .pg-links { order: 3; flex: 0 0 100%; gap: 20px; overflow-x: auto; white-space: nowrap; padding: 6px 0 10px; font-size: 14px; scrollbar-width: none; }
+  .nav-in:has(.pg-links) .pg-links::-webkit-scrollbar { display: none; }
+}
+@media (max-width: 760px) { body.pg .foot { padding-bottom: 84px; } }
+.pcard .pdate { display: block; color: var(--muted); font-size: 12.5px; margin: -2px 0 10px; }
