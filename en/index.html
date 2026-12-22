@@ -40,7 +40,7 @@
 <link href="/site.webmanifest" rel="manifest"/>
 <link as="font" crossorigin="" href="/fonts/Inter-latin-UcC73FwrK3.woff2" rel="preload" type="font/woff2"/>
 <link href="/fonts/fonts.css?v=1" rel="stylesheet"/>
-<link href="/style.css?v=16" rel="stylesheet"/>
+<link href="/style.css?v=17" rel="stylesheet"/>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -243,6 +243,26 @@
     "name": "JAIAK Trading"
    }
   },
+  {
+ "@type": "SoftwareApplication",
+ "name": "JAIAK Aurora",
+ "applicationCategory": "FinanceApplication",
+ "operatingSystem": "Windows (MetaTrader 5)",
+ "description": "Our main system in one payment, ready to load with the settings of our signals demo account. Angle Shift + Trend Jury + Breakout Rider.",
+ "softwareVersion": "1.0",
+ "url": "https://bestglobalbroker.com/en/#sys-1",
+ "offers": {
+  "@type": "Offer",
+  "price": "147.00",
+  "priceCurrency": "USD",
+  "availability": "https://schema.org/InStock",
+  "url": "https://bestglobalbroker.com/en/#sys-1"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "JAIAK Trading"
+ }
+},
   {
    "@type": "FAQPage",
    "mainEntity": [
@@ -475,7 +495,10 @@
               </div>
             </div>
             <p data-i18n="sys1_desc">Angle Shift, Trend Jury and Breakout Rider trade XAUUSD together on M5, with 0.3% risk per trade and at most 0.9% open at once. It is the system on our signals demo account: every trade goes out on Telegram and the full history is on the Desk and on Myfxbook. Au is gold's chemical symbol.</p>
+            <ul class="ticks"><li data-i18n="sys1_f1">Three EAs with the settings of our signals demo account</li><li data-i18n="sys1_f2">No new trade if total open risk would pass 0.9%</li><li data-i18n="sys1_f3">Licence for one MT5 account, with V1.x updates</li></ul>
+            <p class="sys-note" data-i18n="sys1_note">These settings run since 19 December 2026; earlier trades in the history used other settings. For brokers with a normal gold spread (up to 30 points). Our demo account has about 10,000 USD: smaller accounts skip more trades.</p>
             <a class="card-more" href="/en/desk/"><span data-i18n="sys1_more">See every trade on the Desk →</span></a>
+            <div class="card-act"><a class="btn btn-acc btn-sm" data-buy="aurora" href="#solicitud"><span data-i18n="sys1_buy">Buy Aurora · $147</span></a></div>
           </article>
           <article class="card acc-rider reveal" id="sys-2">
             <div class="card-top">
@@ -754,17 +777,17 @@
 <div class="wrap">
 <header class="sec-h">
 <div class="eyebrow" data-i18n="price_eyebrow">CLEAR PRICING</div>
-<h2 data-i18n="price_title">Two ways to get them</h2>
+<h2 data-i18n="price_title">Three ways to get them</h2>
 <p data-i18n="price_desc">No subscriptions. Pay once, or get them free by trading with our partner broker.</p>
 </header>
-<div class="plans">
+<div class="plans plans3">
 <article class="plan feat">
 <div class="plan-tag" data-i18n="plan1_tag">RECOMMENDED</div>
 <h3 data-i18n="plan1_name">With an FPTrading account</h3>
 <div class="price"><b data-i18n="plan1_price">$0</b><span data-i18n="plan1_per">all 4 EAs included</span></div>
 <p data-i18n="plan1_desc">Open your FPTrading account through our link, fund it (minimum 100 USD; to trade with the EAs we recommend 500 USD or more) and we give you access to the download.</p>
 <ul class="ticks">
-<li data-i18n="plan1_f1">All 4 JAIAK V1 EAs and their optimised .set files</li><li data-i18n="plan1_f2">For use on your FPTrading account</li>
+<li data-i18n="plan1_f1">All 4 JAIAK V1 EAs with their optimised .set files, and the JAIAK Aurora settings</li><li data-i18n="plan1_f2">For use on your FPTrading account</li>
 <li data-i18n="plan1_f3">V1.x updates included</li><li data-i18n="plan1_f4">Installation help on Telegram</li>
 </ul>
 <a class="btn btn-cyan btn-block" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" rel="noopener sponsored" target="_blank"><span data-i18n="plan1_btn">Open FPTrading account →</span></a>
@@ -779,6 +802,16 @@
 </ul>
 <a class="btn btn-ghost btn-block" href="#eas"><span data-i18n="plan2_btn">Choose an EA →</span></a>
 <p class="nocrypto" data-i18n="nocrypto">Can't pay in crypto? <a href="https://t.me/jackzmaertens" rel="noopener" target="_blank">Message us on Telegram</a> and we'll find another way to pay.</p>
+</article>
+<article class="plan" id="plan-aurora">
+<h3 data-i18n="plan4_name">JAIAK Aurora</h3>
+<div class="price"><b data-i18n="plan4_price">$147</b><span data-i18n="plan4_per">3 EAs · one-time payment</span></div>
+<p data-i18n="plan4_desc">Our main system in one payment, ready to load with the settings of our signals demo account.</p>
+<ul class="ticks">
+<li data-i18n="plan4_f1">Angle Shift + Trend Jury + Breakout Rider</li><li data-i18n="plan4_f2">3 presets for XAUUSD M5, instructions in English and Spanish</li>
+<li data-i18n="plan4_f3">Keys bound to one MT5 account, on any broker</li><li data-i18n="plan4_f4">Pay in USDT or USDC (several networks)</li>
+</ul>
+<a class="btn btn-ghost btn-block" href="#sys-1"><span data-i18n="plan4_btn">See Aurora →</span></a>
 </article>
 </div>
 <div class="gs" id="gratis">
@@ -862,6 +895,7 @@
 <label><span data-i18n="form_type">Reason</span>
 <select id="form-reason" name="reason">
 <option data-i18n="form_opt0" value="crypto_purchase">I bought an EA with USDT / USDC</option>
+<option value="crypto_purchase_aurora" data-i18n="form_opt5">I bought the JAIAK Aurora package</option>
 <option data-i18n="form_opt1" value="free_fptrading">Free access with FPTrading (all 4 EAs)</option>
 <option data-i18n="form_opt2" value="question">Question before buying</option>
 <option data-i18n="form_opt3" value="support">Installation support</option>
@@ -971,8 +1005,8 @@
 </div>
 </div>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
-<script defer="" src="/translations.js?v=16"></script>
-<script defer="" src="/script.js?v=11"></script>
+<script defer="" src="/translations.js?v=17"></script>
+<script defer="" src="/script.js?v=12"></script>
 <a aria-label="Canal de señales de oro en Telegram" class="tgjoin" href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="currentColor"></path></svg><span class="tj-live"></span><span class="tj-t" data-i18n="tgjoin">Free gold signals<small> · live</small></span></a>
 </body>
 </html>

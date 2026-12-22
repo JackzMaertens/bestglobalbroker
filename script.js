@@ -14,6 +14,7 @@
     jury:  "https://nowpayments.io/payment/?iid=5262230301",
     angle: "https://nowpayments.io/payment/?iid=5262230301",
     rider: "https://nowpayments.io/payment/?iid=5262230301",
+    aurora: "https://nowpayments.io/payment/?iid=4598031821",  // JAIAK Aurora package, $147
     ice:   "https://nowpayments.io/payment/?iid=5262230301"
   };
   var FORM_ENDPOINT = "https://formsubmit.co/ajax/jackzmaertens@gmail.com";
@@ -189,8 +190,8 @@
         var key = b.getAttribute("data-buy"), url = CHECKOUT[key];
         if (url) window.open(url, "_blank", "noopener");
         var reason = $("#form-reason"), msg = $("#claim-form textarea");
-        if (reason) reason.value = "crypto_purchase";
-        if (msg && !msg.value) msg.value = (lang === "es" ? "Quiero comprar JAIAK " : "I want to buy JAIAK ") + b.closest(".card").querySelector("h3").textContent + " V1";
+        if (reason) reason.value = ({ aurora: "crypto_purchase_aurora" })[key] || "crypto_purchase";
+        if (msg && !msg.value) msg.value = (lang === "es" ? "Quiero comprar JAIAK " : "I want to buy JAIAK ") + (({ aurora: "Aurora ($147)" })[key] || b.closest(".card").querySelector("h3").textContent + " V1");
       });
     });
 
