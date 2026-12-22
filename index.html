@@ -257,7 +257,7 @@
      "name": "¿Puedo usar los cuatro EAs a la vez?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sí. Cada uno tiene su número mágico y solo gestiona sus operaciones. Lo normal es abrir un gráfico de XAUUSD por EA (M1 para TREND JURY, BREAKOUT RIDER e ICE CROSS; M5 para ANGLE SHIFT)."
+      "text": "Sí. Cada uno tiene su número mágico y solo gestiona sus operaciones; se usa un gráfico de XAUUSD por EA. Nosotros los combinamos en sistemas: JAIAK Aurora usa Angle Shift, Trend Jury y Breakout Rider, los tres en M5, y JAIAK Prop Firm & High Spread usa Angle Shift y Breakout Rider en M5. Ice Cross (M1) no está ahora en ningún sistema."
      }
     },
     {
@@ -396,7 +396,8 @@
         <span class="brand-tx">BestGlobal<b>Broker</b></span>
       </a>
       <nav class="links" id="navlinks" aria-label="Principal">
-        <a href="#eas" data-i18n="nav_eas">EAs</a>
+        <a href="#sistemas" data-i18n="nav_sys">Sistemas</a>
+          <a href="#eas" data-i18n="nav_eas">EAs</a>
         <a href="#indicadores" data-i18n="nav_ind">Indicadores</a>
         <a href="#equipo" data-i18n="nav_team">Cómo trabajan</a>
         <a href="#validacion" data-i18n="nav_valid">Validación</a>
@@ -424,17 +425,17 @@
       <div class="wrap hero-in">
         <div class="hero-copy">
           <div class="eyebrow" data-i18n="hero_eyebrow">JAIAK V1 · METATRADER 5 · XAUUSD</div>
-          <h1><span data-i18n="hero_t1">Cuatro algoritmos para el oro.</span> <span class="glow" data-i18n="hero_t2">Una sola familia.</span></h1>
+          <h1><span data-i18n="hero_t1">Sistemas automáticos para el oro.</span> <span class="glow" data-i18n="hero_t2">EAs que trabajan en equipo.</span></h1>
           <p class="lead" data-i18n="hero_lead">Expert Advisors para MetaTrader 5 diseñados para operar <b>XAUUSD en paralelo</b>, cada uno con su propia estrategia, su propio número mágico y la misma gestión de riesgo. Pago único, archivos .ex5 descargables y paneles en gráfico que te enseñan en cada momento qué está pensando el EA.</p>
           <div class="cta-row">
             <a class="btn btn-cyan" href="#gratis"><span data-i18n="hero_cta_free">Los 4 EAs gratis</span> →</a>
-            <a class="btn btn-ghost" href="#eas"><span data-i18n="hero_cta1">Ver los 4 EAs</span></a>
+            <a class="btn btn-ghost" href="#sistemas"><span data-i18n="hero_cta1">Ver los 2 sistemas</span></a>
           </div>
           <a class="hero-offer" href="#gratis"><span class="ho-tag" data-i18n="hero_offer_tag">GRATIS</span><span class="ho-txt" data-i18n="hero_offer"><b>Los 4 EAs gratis</b> con tu cuenta FPTrading: la abres, depositas y te los enviamos.</span><span class="ho-cta" data-i18n="hero_offer_cta">Cómo funciona →</span></a>
           <a class="hero-live" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><span class="live-dot"></span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span data-i18n="hero_live">Señales en directo en Telegram</span> <b>@jaiakgoldsignals</b></a>
           <p class="sub" data-i18n="hero_sub">Licencia de por vida · Pago en USDT o USDC · Soporte por Telegram</p>
           <ul class="facts">
-            <li><b data-i18n="fact1_v">4</b><span data-i18n="fact1_l">EAs V1</span></li>
+            <li><b data-i18n="fact1_v">2</b><span data-i18n="fact1_l">sistemas · 4 EAs</span></li>
             <li><b data-i18n="fact2_v">XAUUSD</b><span data-i18n="fact2_l">M1 · M5</span></li>
             <li><b data-i18n="fact3_v">100%</b><span data-i18n="fact3_l">ticks reales en el test</span></li>
             <li><b data-i18n="fact4_v">$0</b><span data-i18n="fact4_l">cuotas mensuales</span></li>
@@ -464,6 +465,43 @@
           </div>
           <figcaption data-i18n="panel_caption">Vista de ejemplo del panel que cada EA dibuja en tu gráfico</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- SYSTEMS (22 Dec 2026) -->
+    <section id="sistemas" class="sec">
+      <div class="wrap">
+        <header class="sec-h">
+          <div class="eyebrow" data-i18n="sys_eyebrow">SISTEMAS JAIAK</div>
+          <h2 data-i18n="sys_title">Dos sistemas, no EAs sueltos</h2>
+          <p data-i18n="sys_desc">Los EAs JAIAK trabajan en equipo. Hoy usamos dos sistemas, cada uno con los EAs que encajan con su tipo de cuenta. Un EA nuevo entra en un sistema solo después de probarlo.</p>
+        </header>
+        <div class="cards">
+          <article class="card acc-jury reveal" id="sys-1">
+            <div class="card-top">
+              <span class="card-ic" aria-hidden="true">✦</span>
+              <div>
+                <div class="card-brand">JAIAK <em>SISTEMA 1</em></div>
+                <h3 data-i18n="sys1_name">JAIAK AURORA</h3>
+                <div class="card-tag" data-i18n="sys1_tag">Sistema principal · 3 EAs</div>
+              </div>
+            </div>
+            <p data-i18n="sys1_desc">Angle Shift, Trend Jury y Breakout Rider operan XAUUSD juntos en M5, con un 0,3% de riesgo por operación y como máximo un 0,9% abierto a la vez. Es el sistema de nuestra cuenta demo de señales: cada operación sale en Telegram y todo el historial está en el Desk y en Myfxbook. Au es el símbolo químico del oro.</p>
+            <a class="card-more" href="/desk/"><span data-i18n="sys1_more">Ver cada operación en el Desk →</span></a>
+          </article>
+          <article class="card acc-rider reveal" id="sys-2">
+            <div class="card-top">
+              <span class="card-ic" aria-hidden="true">⛨</span>
+              <div>
+                <div class="card-brand">JAIAK <em>SISTEMA 2</em></div>
+                <h3 data-i18n="sys2_name">JAIAK PROP FIRM &amp; HIGH SPREAD</h3>
+                <div class="card-tag" data-i18n="sys2_tag">Para prop firms y brokers con spread alto · 2 EAs</div>
+              </div>
+            </div>
+            <p data-i18n="sys2_desc">Angle Shift y Breakout Rider en M5: los dos EAs que usamos en cuentas de prop firms y en brokers con spread alto. Ahora funciona en una cuenta demo de prop firm, con un 1% de riesgo por operación y un tope del 2,5% de riesgo abierto.</p>
+            <a class="card-more" href="/blog/ea-cuentas-fondeo-prop-firm/"><span data-i18n="sys2_more">Leer: EAs en cuentas de prop firm →</span></a>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -647,7 +685,7 @@
         </div>
         <p class="note" data-i18n="ind_note">Descarga directa desde MQL5 Market, la tienda oficial de MetaTrader: se instala solo en tu terminal. Las señales no son una promesa de beneficio.</p>
         <div class="live">
-          <div class="live-t"><span class="live-dot"></span><h3 data-i18n="live_h">Síguelo en directo</h3><p data-i18n="live_p">Los 4 EAs operan juntos en una cuenta demo de seguimiento. Cada operación se publica al momento en Telegram, y el historial completo está verificado en Myfxbook: ganadoras y perdedoras.</p></div>
+          <div class="live-t"><span class="live-dot"></span><h3 data-i18n="live_h">Síguelo en directo</h3><p data-i18n="live_p">El sistema JAIAK Aurora (Angle Shift, Trend Jury y Breakout Rider) opera en una cuenta demo de seguimiento. Cada operación se publica al momento en Telegram, y el historial completo está verificado en Myfxbook: ganadoras y perdedoras.</p></div>
           <div class="live-l">
             <a class="live-a tgc" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span><b data-i18n="live_tg">Canal de señales en Telegram</b><small>@jaiakgoldsignals · <span data-i18n="live_tg_s">Entrada, stop, objetivo y resultado de cada operación</span></small></span></a>
             <a class="live-a fxb" href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><span><b data-i18n="live_fx">Historial verificado en Myfxbook</b><small data-i18n="live_fx_s">Track record y privilegios de trading verificados</small></span></a>
@@ -693,7 +731,7 @@
         </div>
         <div class="gal-links"><a class="btn btn-ghost" href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" target="_blank" rel="noopener"><span data-i18n="gal_mfx">Ver resultados en Myfxbook →</span></a><a class="btn btn-ghost" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><span data-i18n="gal_tg">Operaciones en directo en Telegram →</span></a></div>
       </div>
-    </section><!--soc:home--><section id="siguenos" class="sec alt"><div class="wrap"><header class="sec-h"><div class="eyebrow" data-i18n="fol_eyebrow">SÍGUENOS</div><h2 data-i18n="fol_title">Sigue a JAIAK donde prefieras</h2><p data-i18n="fol_desc">Publicamos cada día. Los mismos datos de la cuenta demo, con pérdidas incluidas, en tres formatos.</p></header><div class="folg"><div class="folc fx"><div class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span data-i18n="fol_x_t">X · @JackzMaertens</span></div><p data-i18n="fol_x_d">Niveles del oro antes de Nueva York y al cierre, y los resultados de los EAs.</p><a class="fa" href="https://x.com/JackzMaertens" target="_blank" rel="noopener"><span data-i18n="fol_x_b">Seguir en X →</span></a></div><div class="folc fy"><div class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span data-i18n="fol_yt_t">YouTube · BestGlobalBroker</span></div><button type="button" class="ytl" data-yt="2o2E-VEd0h0" aria-label="Ver el último Short"><img src="https://i.ytimg.com/vi/2o2E-VEd0h0/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><i></i><span data-i18n="fol_yt_play">Ver el último Short</span></button><p data-i18n="fol_yt_d">Shorts con operaciones de los EAs en cuenta demo y lo que pasó en el oro.</p><a class="fa" href="https://www.youtube.com/@BestGlobalBroker/shorts" target="_blank" rel="noopener"><span data-i18n="fol_yt_b">Ver el canal →</span></a></div><div class="folc ft"><div class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span data-i18n="fol_tg_t">Telegram · @jaiakgoldsignals</span></div><p data-i18n="fol_tg_d">Cada operación de los 4 EAs en el momento: entrada, stop, objetivo y resultado.</p><a class="fa" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><span data-i18n="fol_tg_b">Unirse al canal →</span></a></div></div></div></section><script>document.addEventListener('click',function(e){var b=e.target.closest('.ytl');if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='YouTube';b.appendChild(f);});</script><!--/soc:home-->
+    </section><!--soc:home--><section id="siguenos" class="sec alt"><div class="wrap"><header class="sec-h"><div class="eyebrow" data-i18n="fol_eyebrow">SÍGUENOS</div><h2 data-i18n="fol_title">Sigue a JAIAK donde prefieras</h2><p data-i18n="fol_desc">Publicamos cada día. Los mismos datos de la cuenta demo, con pérdidas incluidas, en tres formatos.</p></header><div class="folg"><div class="folc fx"><div class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span data-i18n="fol_x_t">X · @JackzMaertens</span></div><p data-i18n="fol_x_d">Niveles del oro antes de Nueva York y al cierre, y los resultados de los EAs.</p><a class="fa" href="https://x.com/JackzMaertens" target="_blank" rel="noopener"><span data-i18n="fol_x_b">Seguir en X →</span></a></div><div class="folc fy"><div class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span data-i18n="fol_yt_t">YouTube · BestGlobalBroker</span></div><button type="button" class="ytl" data-yt="2o2E-VEd0h0" aria-label="Ver el último Short"><img src="https://i.ytimg.com/vi/2o2E-VEd0h0/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><i></i><span data-i18n="fol_yt_play">Ver el último Short</span></button><p data-i18n="fol_yt_d">Shorts con operaciones de los EAs en cuenta demo y lo que pasó en el oro.</p><a class="fa" href="https://www.youtube.com/@BestGlobalBroker/shorts" target="_blank" rel="noopener"><span data-i18n="fol_yt_b">Ver el canal →</span></a></div><div class="folc ft"><div class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span data-i18n="fol_tg_t">Telegram · @jaiakgoldsignals</span></div><p data-i18n="fol_tg_d">Cada operación del sistema JAIAK Aurora en el momento: entrada, stop, objetivo y resultado.</p><a class="fa" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><span data-i18n="fol_tg_b">Unirse al canal →</span></a></div></div></div></section><script>document.addEventListener('click',function(e){var b=e.target.closest('.ytl');if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='YouTube';b.appendChild(f);});</script><!--/soc:home-->
 
     <section id="equipo" class="sec alt">
       <div class="wrap">
@@ -892,7 +930,7 @@
           <h2 data-i18n="faq_title">Resolvemos tus dudas</h2>
         </header>
         <div class="faq">
-          <details open><summary data-i18n="faq_q1">¿Puedo usar los cuatro EAs a la vez?</summary><p data-i18n="faq_a1">Sí. Cada uno tiene su número mágico y solo gestiona sus operaciones. Lo normal es abrir un gráfico de XAUUSD por EA (M1 para TREND JURY, BREAKOUT RIDER e ICE CROSS; M5 para ANGLE SHIFT).</p></details>
+          <details open><summary data-i18n="faq_q1">¿Puedo usar los cuatro EAs a la vez?</summary><p data-i18n="faq_a1">Sí. Cada uno tiene su número mágico y solo gestiona sus operaciones; se usa un gráfico de XAUUSD por EA. Nosotros los combinamos en sistemas: JAIAK Aurora usa Angle Shift, Trend Jury y Breakout Rider, los tres en M5, y JAIAK Prop Firm &amp; High Spread usa Angle Shift y Breakout Rider en M5. Ice Cross (M1) no está ahora en ningún sistema.</p></details>
           <details><summary data-i18n="faq_q2">¿Cómo recibo los archivos?</summary><p data-i18n="faq_a2">Pagas en USDT o USDC desde el botón «Comprar» y nos envías el ID del pago con tu número de cuenta MT5 en el formulario. Te mandamos por email un enlace privado con el .ex5, su archivo .set y tu clave de licencia. Con la opción FPTrading te enviamos los archivos en cuanto verificamos tu cuenta.</p></details>
           <details><summary data-i18n="faq_q8">¿Cómo funciona la licencia?</summary><p data-i18n="faq_a8">Cada clave activa un EA en un número de cuenta MT5 concreto, en cualquier broker. En cuentas FPTrading los EAs funcionan sin clave y en el probador de estrategias funcionan siempre, para que puedas probarlos. Si cambias de cuenta, escríbenos y te damos una clave nueva.</p></details>
           <details><summary data-i18n="faq_q9">¿En qué redes puedo pagar?</summary><p data-i18n="faq_a9">USDT y USDC en las redes que muestra la pasarela de pago al pagar (por ejemplo TRON, Ethereum, BNB Chain o Solana). Elige siempre la misma red en tu wallet que en la pantalla de pago: un envío por la red equivocada puede perderse.</p></details>
@@ -920,6 +958,7 @@
         </div>
         <nav aria-label="Footer">
           <h4 data-i18n="ft_nav">Navegación</h4>
+          <a href="#sistemas" data-i18n="nav_sys">Sistemas</a>
           <a href="#eas" data-i18n="nav_eas">EAs</a>
           <a href="#indicadores" data-i18n="nav_ind">Indicadores</a>
           <a href="#precios" data-i18n="nav_pricing">Precios</a>
