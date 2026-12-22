@@ -6,7 +6,6 @@ EAs JAIAK V1 para MetaTrader 5 (XAUUSD):
   - JAIAK TREND JURY V1      -> XAUUSD M5
   - JAIAK ANGLE SHIFT V1     -> XAUUSD M5
   - JAIAK BREAKOUT RIDER V1  -> XAUUSD M5
-  - JAIAK ICE CROSS V1       -> XAUUSD M1
 
 Los archivos .ex5 y .set se entregan con un enlace de descarga privado
 tras la compra o tras verificar tu cuenta FPTrading. No se publican aqui.

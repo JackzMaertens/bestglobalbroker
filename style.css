@@ -486,3 +486,6 @@ body.lock { overflow: hidden; }
 /* system packages (22 Dec 2026) */
 @media (min-width: 1001px) { .plans3 { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1180px; } }
 .sys-note { font-size: 13.5px; color: #a8cddc; }
+/* three EAs: three columns on wide screens */
+@media (min-width: 1081px) { #eas .cards, .gal { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 761px) and (max-width: 1080px) { #eas .cards > :last-child:nth-child(odd), .gal > :last-child:nth-child(odd) { grid-column: 1 / -1; } }

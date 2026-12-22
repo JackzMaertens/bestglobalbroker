@@ -15,7 +15,6 @@
     angle: "https://nowpayments.io/payment/?iid=5262230301",
     rider: "https://nowpayments.io/payment/?iid=5262230301",
     aurora: "https://nowpayments.io/payment/?iid=4598031821",  // JAIAK Aurora package, $147
-    ice:   "https://nowpayments.io/payment/?iid=5262230301"
   };
   var FORM_ENDPOINT = "https://formsubmit.co/ajax/jackzmaertens@gmail.com";
 
@@ -65,11 +64,7 @@
     { name: "BREAKOUT RIDER", tf: "M5", mode: "", acc: "--acc-rider", st: "ACTIVE", hero: "SELL ONLY", heroC: "dn", side: "83%  5/6 votes",
       rows: [["TREND"], ["Trail stop", "BEAR  3704.55", "dn"], ["EMA cloud 21/34", "BEAR", "dn"], ["Bias M15/H1/H4", "BEAR BEAR BEAR", "dn"],
              ["VOTES"], ["RSI", "37.4", ""], ["ADX", "39.3 BEAR", "dn"], ["MACD", "BEAR", "dn"],
-             ["POSITION"], ["Break-even", "ARMED 0.8R", "wa"], ["Partial", "ARMED 1.50R", "wa"], ["Signal mode", "FLIP +1BAR", ""]] },
-    { name: "ICE CROSS", tf: "M1", mode: "", acc: "--acc-ice", st: "ACTIVE", hero: "ARMED BUY", heroC: "up", side: "trend BULLISH",
-      rows: [["MARKET"], ["Fast EMA 14", "3698.81", "up"], ["Slow EMA 38", "3694.17", ""], ["ATR", "299 pts", ""], ["Session", "24h", "up"],
-             ["SETTINGS"], ["Risk / SL / TP", "0.3%  SL 2.0  TP 2.5 ATR", ""], ["BE / Partial", "0.4 ATR  50% @ 50%", ""], ["Trailing", "ATR 1.0 / 0.8", ""],
-             ["PERFORMANCE"], ["Win rate", "--", ""], ["Profit factor", "--", ""]] }
+             ["POSITION"], ["Break-even", "ARMED 0.8R", "wa"], ["Partial", "ARMED 1.50R", "wa"], ["Signal mode", "FLIP +1BAR", ""]] }
   ];
   var current = 0, rotTimer = null;
   function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
