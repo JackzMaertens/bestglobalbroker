@@ -85,7 +85,7 @@
    "alternateName": "JAIAK TREND JURY V1 Expert Advisor",
    "applicationCategory": "FinanceApplication",
    "operatingSystem": "Windows (MetaTrader 5)",
-   "description": "A jury of four indicators (Parabolic SAR, ADX, ATR and Stochastic) votes on every entry. It only trades when the majority backs the trend and lets profits run with a PSAR trailing stop.",
+   "description": "A jury of four indicators (Parabolic SAR, ADX, ATR and Stochastic) votes on every entry. With the standard settings it only trades when all four agree, and it lets profits run with a PSAR trailing stop.",
    "softwareVersion": "1.0",
    "url": "https://bestglobalbroker.com/en/ea/trend-jury/",
    "offers": {
@@ -319,7 +319,7 @@
      "name": "How much capital do I need?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "FPTrading lets you open an account from 100 USD and that is enough to receive the EAs, but we do not recommend trading them with that balance: on gold the minimum lot (0.01) risks between 3 and 21 USD per trade with these EAs' stops. With the small-account settings (1% risk) the minimum is 500 USD for Trend Jury, Breakout Rider and Ice Cross and 1,000 USD for Angle Shift (2,500 USD for all 4 together). For the standard risk (0.3% per trade) we recommend 3,000 USD for Trend Jury and Breakout Rider, 2,000 for Ice Cross and 5,000 for Angle Shift. The full table is in the capital guide."
+      "text": "FPTrading lets you open an account from 100 USD and that is enough to receive the EAs, but we do not recommend trading them with that balance: on gold the minimum lot (0.01) typically risks between 6 and 16 USD per trade with these EAs' stops. With the small-account settings (1% risk) the minimum is 1,000 USD for Trend Jury, Breakout Rider and Angle Shift and 500 USD for Ice Cross (3,500 USD for all 4 together). For the standard risk (0.3% per trade) we recommend 5,000 USD for Trend Jury, 5,500 for Breakout Rider and Angle Shift and 2,000 for Ice Cross. The full table is in the capital guide."
      }
     },
     {
@@ -459,7 +459,7 @@
 <div aria-hidden="true" class="jp" id="jp-demo">
 <div class="jp-head"><i class="jp-acc"></i>
 <div class="jp-t"><b class="jp-brand">JAIAK</b><span class="jp-name">TREND JURY</span><em class="jp-v">V1</em></div>
-<div class="jp-sub"><span class="jp-sym">XAUUSD   M1</span><span class="jp-st">ACTIVE</span></div>
+<div class="jp-sub"><span class="jp-sym">XAUUSD   M5</span><span class="jp-st">ACTIVE</span></div>
 </div>
 <div class="jp-hero"><span class="jp-h1">WAITING</span><span class="jp-h2">3/4 votes</span></div>
 <div class="jp-body" id="jp-rows"></div>
@@ -534,15 +534,15 @@
 <div class="card-tag" data-i18n="ea1_tag">Vote-based trend follower</div>
 </div>
 </div>
-<p data-i18n="ea1_desc">A jury of four indicators (Parabolic SAR, ADX, ATR and Stochastic) votes on every entry. It only trades when the majority backs the trend and lets profits run with a PSAR trailing stop.</p>
+<p data-i18n="ea1_desc">A jury of four indicators (Parabolic SAR, ADX, ATR and Stochastic) votes on every entry. With the standard settings it only trades when all four agree, and it lets profits run with a PSAR trailing stop.</p>
 <a class="card-more" data-href-en="/en/ea/trend-jury/" data-href-es="/ea/trend-jury/" href="/en/ea/trend-jury/"><span data-i18n="btn_more">Details and backtest →</span></a>
 <ul class="ticks">
-<li data-i18n="ea1_f1">PSAR · ADX · ATR · Stochastic vote with a configurable minimum</li><li data-i18n="ea1_f2">ATR-based initial stop with a maximum-points cap</li>
+<li data-i18n="ea1_f1">PSAR · ADX · ATR · Stochastic vote with a configurable minimum</li><li data-i18n="ea1_f2">ATR-based initial stop, sent with the order</li>
 <li data-i18n="ea1_f3">50% partial close, break-even and PSAR trailing</li><li data-i18n="ea1_f4">Daily loss and consecutive-loss limits</li>
 </ul>
 <dl class="specs">
 <div><dt data-i18n="spec_symbol">Symbol</dt><dd>XAUUSD</dd></div>
-<div><dt data-i18n="spec_tf">Timeframe</dt><dd>M1</dd></div>
+<div><dt data-i18n="spec_tf">Timeframe</dt><dd>M5</dd></div>
 <div><dt data-i18n="spec_style">Style</dt><dd data-i18n="ea1_style">Trend</dd></div>
 <div><dt data-i18n="spec_risk">Risk</dt><dd>0.30%</dd></div>
 </dl>
@@ -596,7 +596,7 @@
 </ul>
 <dl class="specs">
 <div><dt data-i18n="spec_symbol">Symbol</dt><dd>XAUUSD</dd></div>
-<div><dt data-i18n="spec_tf">Timeframe</dt><dd>M1</dd></div>
+<div><dt data-i18n="spec_tf">Timeframe</dt><dd>M5</dd></div>
 <div><dt data-i18n="spec_style">Style</dt><dd data-i18n="ea3_style">Breakout</dd></div>
 <div><dt data-i18n="spec_risk">Risk</dt><dd>0.30%</dd></div>
 </dl>
@@ -749,7 +749,7 @@
 </header>
 <div class="tiles">
 <article class="tile"><div class="ic">⇄</div><h3 data-i18n="team1_t">In parallel without conflicts</h3><p data-i18n="team1_d">Each EA has its own magic number and only manages its own positions. You can run all four on XAUUSD at the same time.</p></article>
-<article class="tile"><div class="ic">◈</div><h3 data-i18n="team2_t">Risk under control</h3><p data-i18n="team2_d">Lot size by % risk, daily loss cap, consecutive-loss limit and spread filter in all of them.</p></article>
+<article class="tile"><div class="ic">◈</div><h3 data-i18n="team2_t">Risk under control</h3><p data-i18n="team2_d">Lot size by % risk, a stop loss on every trade and a spread filter in all of them. Daily loss cap and consecutive-loss limit in all except Angle Shift.</p></article>
 <article class="tile"><div class="ic">▤</div><h3 data-i18n="team3_t">A panel that tells you everything</h3><p data-i18n="team3_d">Status, signal, votes, position, stops and performance on the chart, with STOP, RESET and CLOSE ALL buttons.</p></article>
 <article class="tile"><div class="ic">↺</div><h3 data-i18n="team4_t">Persistent state</h3><p data-i18n="team4_d">If you restart MT5 or the VPS, the EA restores the position state (risk, partial, break-even) and carries on where it left off.</p></article>
 </div>
@@ -760,14 +760,14 @@
 <div class="wrap">
 <header class="sec-h">
 <div class="eyebrow" data-i18n="val_eyebrow">HOW WE VALIDATE THEM</div>
-<h2 data-i18n="val_title">We only release what passes the tests</h2>
-<p data-i18n="val_desc">No screenshots of one lucky month. Every EA goes through the same process before it reaches this site.</p>
+<h2 data-i18n="val_title">What we test, and what we found</h2>
+<p data-i18n="val_desc">No screenshots of one lucky month: two years of data, with the losing months included.</p>
 </header>
 <ol class="timeline">
 <li><span class="n">01</span><div><h3 data-i18n="val1_t">Real ticks, not candles</h3><p data-i18n="val1_d">Final tests use MT5's "Every tick based on real ticks" mode, with the broker's real spread.</p></div></li>
-<li><span class="n">02</span><div><h3 data-i18n="val2_t">Separate optimisation and forward test</h3><p data-i18n="val2_d">Optimised on May–September 2026 and checked on October–November, a period the EA has never seen.</p></div></li>
-<li><span class="n">03</span><div><h3 data-i18n="val3_t">Positive in both periods</h3><p data-i18n="val3_d">Only settings that are profitable in both the optimised and the forward period, with contained drawdown, are accepted.</p></div></li>
-<li><span class="n">04</span><div><h3 data-i18n="val4_t">What fails is not sold</h3><p data-i18n="val4_d">In this review a pairs-trading EA failed the real-tick tests and we removed it from the catalogue.</p></div></li>
+<li><span class="n">02</span><div><h3 data-i18n="val2_t">Two years, shown year by year</h3><p data-i18n="val2_d">Angle Shift, Trend Jury and Breakout Rider are tested on M5 from January 2025 to December 2026. We chose their settings using that same period, so the test probably looks better than the future will.</p></div></li>
+<li><span class="n">03</span><div><h3 data-i18n="val3_t">The weak points too</h3><p data-i18n="val3_d">Those three gained in both years, with 9 or 10 losing months out of 24. Each EA page says how much extra cost, or how few trades, would change the result.</p></div></li>
+<li><span class="n">04</span><div><h3 data-i18n="val4_t">Then a demo account, in public</h3><p data-i18n="val4_d">The JAIAK Aurora system runs on a demo account and every trade is published, losses as well as wins. Its current settings started on 19 December 2026.</p></div></li>
 </ol>
 <p class="note" data-i18n="val_note">Backtest results do not guarantee future results. We will show you the report of any EA you are interested in before you buy.</p>
 </div>
@@ -785,7 +785,7 @@
 <div class="plan-tag" data-i18n="plan1_tag">RECOMMENDED</div>
 <h3 data-i18n="plan1_name">With an FPTrading account</h3>
 <div class="price"><b data-i18n="plan1_price">$0</b><span data-i18n="plan1_per">all 4 EAs included</span></div>
-<p data-i18n="plan1_desc">Open your FPTrading account through our link, fund it (minimum 100 USD; to trade with the EAs we recommend 500 USD or more) and we give you access to the download.</p>
+<p data-i18n="plan1_desc">Open your FPTrading account through our link, fund it (minimum 100 USD; to trade with the EAs we recommend 1,000 USD or more) and we give you access to the download.</p>
 <ul class="ticks">
 <li data-i18n="plan1_f1">All 4 JAIAK V1 EAs with their optimised .set files, and the JAIAK Aurora settings</li><li data-i18n="plan1_f2">For use on your FPTrading account</li>
 <li data-i18n="plan1_f3">V1.x updates included</li><li data-i18n="plan1_f4">Installation help on Telegram</li>
@@ -819,7 +819,7 @@
 <p class="gs-desc" data-i18n="gs_desc">This is exactly what happens from opening the account to having the first EA on your chart.</p>
 <ol class="gs-steps">
 <li class="gs-step"><span class="gs-n">1</span><h3 data-i18n="gs1_t">Open your account</h3><p data-i18n="gs1_d">Sign up at FPTrading through our link and verify your identity (ID and proof of address). Choose an MT5 account.</p></li>
-<li class="gs-step"><span class="gs-n">2</span><h3 data-i18n="gs2_t">Fund it</h3><p data-i18n="gs2_d">FPTrading's minimum is 100 USD, but to trade with the EAs we recommend 500 USD or more (see the capital guide below). It's your money and you can withdraw it any time.</p></li>
+<li class="gs-step"><span class="gs-n">2</span><h3 data-i18n="gs2_t">Fund it</h3><p data-i18n="gs2_d">FPTrading's minimum is 100 USD, but to trade with the EAs we recommend 1,000 USD or more (see the capital guide below). It's your money and you can withdraw it any time.</p></li>
 <li class="gs-step"><span class="gs-n">3</span><h3 data-i18n="gs3_t">Send us your account number</h3><p data-i18n="gs3_d">Through the form or on Telegram. We only need the MT5 account number, never your password.</p></li>
 <li class="gs-step"><span class="gs-n">4</span><h3 data-i18n="gs4_t">Receive and install</h3><p data-i18n="gs4_d">We check the account is with us and send you the 4 EAs with their .set files. On FPTrading they need no key. If you get stuck, we help on Telegram.</p></li>
 </ol>
@@ -828,18 +828,18 @@
 </div>
 <div class="capital" id="capital">
 <h3 data-i18n="cap_title">How much capital do you need?</h3>
-<p data-i18n="cap_desc">With 100 USD you can open the account and receive the EAs, but we do not recommend trading them with that balance: on gold the minimum lot is 0.01 and, with these EAs' stops, a single trade would risk between 3% and 20% of the account.</p>
+<p data-i18n="cap_desc">With 100 USD you can open the account and receive the EAs, but we do not recommend trading them with that balance: on gold the minimum lot is 0.01 and, with these EAs' typical stops, a single trade would risk between 6% and 16% of the account.</p>
 <div class="cap-wrap"><table class="cap-t">
 <thead><tr><th data-i18n="cap_h_ea" scope="col">EA</th><th data-i18n="cap_h_min" scope="col">Minimum<br/><small>small-account settings, 1% risk</small></th><th data-i18n="cap_h_rec" scope="col">Recommended<br/><small>standard risk, 0.3% per trade</small></th></tr></thead>
 <tbody>
-<tr><th scope="row">Trend Jury</th><td><b>500 USD</b></td><td>3,000 USD</td></tr>
-<tr><th scope="row">Breakout Rider</th><td><b>500 USD</b></td><td>3,000 USD</td></tr>
+<tr><th scope="row">Trend Jury</th><td><b>1,000 USD</b></td><td>5,000 USD</td></tr>
+<tr><th scope="row">Breakout Rider</th><td><b>1,000 USD</b></td><td>5,500 USD</td></tr>
 <tr><th scope="row">Ice Cross</th><td><b>500 USD</b></td><td>2,000 USD</td></tr>
-<tr><th scope="row">Angle Shift</th><td><b>1,000 USD</b></td><td>5,000 USD</td></tr>
-<tr class="cap-all"><th data-i18n="cap_all" scope="row">All 4 together</th><td><b>2,500 USD</b></td><td>13,000 USD</td></tr>
+<tr><th scope="row">Angle Shift</th><td><b>1,000 USD</b></td><td>5,500 USD</td></tr>
+<tr class="cap-all"><th data-i18n="cap_all" scope="row">All 4 together</th><td><b>3,500 USD</b></td><td>10,000 USD</td></tr>
 </tbody>
 </table></div>
-<p class="cap-note" data-i18n="cap_note">How we got these: each EA's typical stop at 0.01 lots (about 3–21 USD depending on the EA, backtest data from September to December 2026) divided by the risk per trade. With less capital than shown, the real risk per trade is higher than configured or the EA skips the trade. The figures are a guide and do not guarantee results.</p>
+<p class="cap-note" data-i18n="cap_note">How we got these: each EA's typical stop at 0.01 lots (about 6–16 USD depending on the EA, 2026 data) divided by the risk per trade. For all 4 together, the recommended figure is the size of our demo account. With less capital than shown, the real risk per trade is higher than configured or the EA skips the trade. The figures are a guide and do not guarantee results.</p>
 </div>
 </div>
 </section>
@@ -863,7 +863,7 @@
 <div class="path">
 <h3 data-i18n="dl_b_title">Free with FPTrading</h3>
 <ol>
-<li data-i18n="dl_b1">Open your account with our affiliate link.</li><li data-i18n="dl_b2">Fund it: minimum 100 USD, 500 USD or more recommended to trade.</li>
+<li data-i18n="dl_b1">Open your account with our affiliate link.</li><li data-i18n="dl_b2">Fund it: minimum 100 USD, 1,000 USD or more recommended to trade.</li>
 <li data-i18n="dl_b3">Send us your account number in the form.</li><li data-i18n="dl_b4">We verify it and send you the download (no key needed on FPTrading).</li>
 </ol>
 </div>
@@ -948,7 +948,7 @@
 <details><summary data-i18n="faq_q9">Which networks can I pay on?</summary><p data-i18n="faq_a9">USDT and USDC on the networks shown by the payment gateway at checkout (for example TRON, Ethereum, BNB Chain or Solana). Always choose the same network in your wallet as on the payment screen: a transfer on the wrong network can be lost.</p></details>
 <details><summary data-i18n="faq_q10">What if I can't pay with USDT or USDC?</summary><p data-i18n="faq_a10">Message us on Telegram (the blue button in the corner) and we will offer you another payment method. The rest is the same: you give us your MT5 account number and we send you the EA with your licence key.</p></details>
 <details><summary data-i18n="faq_q3">Do they work with other brokers?</summary><p data-i18n="faq_a3">The individual licence works with any MT5 broker, but the parameters are optimised on FPTrading data (gold spread around 20 points) and results change with each broker's spread. In our 1-27 November 2026 test, Trend Jury made money on FPTrading and lost on FXIFY and FTMO, and on FTMO (median spread 39 points) Breakout Rider and Angle Shift never traded with their standard spread filter. For prop-firm accounts we include prop presets (spread filter 60, 2% max daily loss).</p></details>
-<details><summary data-i18n="faq_q4">How much capital do I need?</summary><p data-i18n="faq_a4">FPTrading lets you open an account from 100 USD and that is enough to receive the EAs, but we do not recommend trading them with that balance: on gold the minimum lot (0.01) risks between 3 and 21 USD per trade with these EAs' stops. With the small-account settings (1% risk) the minimum is 500 USD for Trend Jury, Breakout Rider and Ice Cross and 1,000 USD for Angle Shift (2,500 USD for all 4 together). For the standard risk (0.3% per trade) we recommend 3,000 USD for Trend Jury and Breakout Rider, 2,000 for Ice Cross and 5,000 for Angle Shift. The full table is in <a href="#capital">the capital guide</a>.</p></details>
+<details><summary data-i18n="faq_q4">How much capital do I need?</summary><p data-i18n="faq_a4">FPTrading lets you open an account from 100 USD and that is enough to receive the EAs, but we do not recommend trading them with that balance: on gold the minimum lot (0.01) typically risks between 6 and 16 USD per trade with these EAs' stops. With the small-account settings (1% risk) the minimum is 1,000 USD for Trend Jury, Breakout Rider and Angle Shift and 500 USD for Ice Cross (3,500 USD for all 4 together). For the standard risk (0.3% per trade) we recommend 5,000 USD for Trend Jury, 5,500 for Breakout Rider and Angle Shift and 2,000 for Ice Cross. The full table is in <a href="#capital">the capital guide</a>.</p></details>
 <details><summary data-i18n="faq_q5">Do I need a VPS?</summary><p data-i18n="faq_a5">Highly recommended: the EAs only trade while MT5 is open and connected. A VPS close to the broker's server keeps it running 24/5.</p></details>
 <details><summary data-i18n="faq_q6">Are results guaranteed?</summary><p data-i18n="faq_a6">No. No EA can guarantee profits. We publish how we validate them and show you the backtest reports, but past performance does not guarantee the future and you can lose money.</p></details>
 <details><summary data-i18n="faq_q7">What about updates?</summary><p data-i18n="faq_a7">Improvements within V1 (V1.1, V1.2…) are free for existing owners. We will email you when a new one is out.</p></details>

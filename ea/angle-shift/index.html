@@ -181,19 +181,19 @@
 
       <section class="pg-sec">
         <h2>Resultados del backtest</h2>
-        <div class="stgrid"><div class="st"><b>+1.010,62 USD</b><span>Beneficio neto</span></div><div class="st"><b>+10,1%</b><span>Rentabilidad</span></div><div class="st"><b>1,15</b><span>Factor de beneficio</span></div><div class="st"><b>3,17%</b><span>Drawdown máx. (equidad)</span></div><div class="st"><b>1.057</b><span>Operaciones</span></div><div class="st"><b>73,6%</b><span>Ganadoras</span></div><div class="st"><b>2,82</b><span>Factor de recuperación</span></div><div class="st"><b>7</b><span>Máx. pérdidas seguidas</span></div></div>
-        <figure><img src="/img/ea/angle-shift-backtest.webp" width="1200" height="675" loading="lazy" alt="Curva de balance del backtest de JAIAK Angle Shift"></figure>
-        <p class="fine">Condiciones del test: XAUUSD, probador de MT5 en modo «Cada tick a base de ticks reales» (calidad de historial 100%), del 18 de mayo al 17 de noviembre de 2026, depósito inicial de 10.000 USD, apalancamiento 1:100, parámetros optimizados, cuenta demo FP Trading.</p>
+        <div class="stgrid"><div class="st"><b>+1.471,21 USD</b><span>Beneficio neto</span></div><div class="st"><b>+14,7%</b><span>Rentabilidad</span></div><div class="st"><b>1,08</b><span>Factor de beneficio</span></div><div class="st"><b>7,63%</b><span>Drawdown máx. (equidad)</span></div><div class="st"><b>1.720</b><span>Operaciones</span></div><div class="st"><b>59,7%</b><span>Cerradas con ganancia</span></div><div class="st"><b>10 / 24</b><span>Meses con pérdida</span></div><div class="st"><b>+745 / +726 USD</b><span>2025 / 2026</span></div></div>
+        <figure><img src="/img/ea/angle-shift-backtest-m5.webp" width="1200" height="675" loading="lazy" alt="Curva de balance del backtest de JAIAK Angle Shift"></figure>
+        <p class="fine">Simulación del probador de estrategias, no resultados reales: XAUUSD M5, cada tick a base de ticks reales (calidad de historial del 99%), del 1 de enero de 2025 al 19 de diciembre de 2026, depósito inicial de 10.000 USD, apalancamiento 1:100, preset estándar (riesgo del 0,3%), precios de FP Trading, sin comisión. Una posición cerrada en dos partes cuenta como una operación. Un coste extra medio de unos 33 puntos por operación (spread, deslizamiento o comisión) habría borrado la ganancia. Elegimos estos ajustes con precios de este mismo periodo, así que el test probablemente se ve mejor de lo que será el futuro.</p>
       </section>
 
       <section class="pg-sec prose">
         <h2>Cómo opera</h2>
-        <ul><li>Mide la pendiente del precio en las últimas 24 velas y la pasa a grados con el ATR(14).</li><li>Entra cuando el ángulo supera 15° en la dirección de la tendencia (precio frente a la EMA 110, eficiencia por encima de 0,3).</li><li>Stop a 3 × ATR y objetivo a 4/3 de la distancia del stop.</li><li>Cierra el 50% a mitad de camino del objetivo, bloquea break-even a 0,7 R y activa el trailing desde 1,2 R.</li><li>Pausa de 6 velas entre operaciones y una sola posición a la vez.</li></ul>
+        <ul><li>Mide la pendiente del precio en las últimas 24 velas y la pasa a grados con el ATR(14).</li><li>Entra cuando el ángulo supera 15° en la dirección de la tendencia (precio frente a la EMA 110, eficiencia por encima de 0,3).</li><li>Stop a 3 × ATR y objetivo a 8 × ATR.</li><li>Operaciones nuevas de 08:00 a 12:00 y de 14:00 a 21:00 (hora del servidor).</li><li>Cierra el 50% a mitad de camino del objetivo, bloquea break-even a 0,7 R y activa el trailing desde 1,2 R.</li><li>Pausa de 6 velas entre operaciones y una sola posición a la vez.</li></ul>
         <h2>Gestión del riesgo</h2>
         <ul><li>Lote por % de riesgo del balance (0,3% por defecto) o lote fijo, con comprobación de margen.</li><li>Stop loss en cada operación desde la apertura.</li><li>Gestión de órdenes que respeta los niveles de congelación y de stop del broker.</li><li>No tiene límite de pérdida diaria propio: mantén un riesgo por operación bajo.</li></ul>
         <p><b>Sin martingala, sin grid y sin promediar: cada operación lleva stop loss desde que se abre.</b></p>
         <h2>Recomendaciones</h2>
-        <ul><li>XAUUSD en M5.</li><li>Cuenta de spread bajo, spread por debajo de 30 puntos.</li><li>Unos 3.000 USD para operar al 0,3% de riesgo con el lote mínimo de 0,01.</li><li>Desde 1.000 USD con el ajuste para cuentas pequeñas incluido (V1.20): 1% de riesgo y el lote mínimo nunca arriesga más del 2% de la cuenta.</li><li>VPS recomendado.</li></ul>
+        <ul><li>XAUUSD en M5.</li><li>Cuenta de spread bajo, spread por debajo de 30 puntos.</li><li>Unos 5.500 USD para operar al 0,3% de riesgo con el lote mínimo de 0,01.</li><li>Desde 1.000 USD con el ajuste para cuentas pequeñas incluido: 1% de riesgo y el lote mínimo nunca arriesga más del 2% de la cuenta.</li><li>VPS recomendado.</li></ul>
       </section>
 
       <section class="pg-sec">
@@ -224,13 +224,13 @@
           <a class="btn btn-ghost" href="/#gratis">Gratis con FPTrading</a>
           <a class="btn btn-mql5" href="https://www.mql5.com/en/market/product/209859" target="_blank" rel="noopener">Ver en MQL5 Market</a>
         </div>
-        <div class="freebox"><h3>O consíguelo gratis con FP Trading</h3><p>Abre tu cuenta en FP Trading con nuestro enlace, deposita (mínimo 100 USD; para los EAs recomendamos 500 USD o más) y te enviamos <b>los 4 EAs JAIAK</b> con sus .set, sin clave. Solo necesitamos tu número de cuenta MT5, nunca tu contraseña.</p><div class="cta-row"><a class="btn btn-cyan" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Abrir cuenta FP Trading →</a><a class="btn btn-ghost" href="/#gratis">Cómo funciona (4 pasos)</a></div><p class="fine">Enlace de afiliado: si abres una cuenta cobramos una comisión, sin coste para ti (<a href="/legal/afiliacion/">detalles</a>).</p></div>
+        <div class="freebox"><h3>O consíguelo gratis con FP Trading</h3><p>Abre tu cuenta en FP Trading con nuestro enlace, deposita (mínimo 100 USD; para los EAs recomendamos 1.000 USD o más) y te enviamos <b>los 4 EAs JAIAK</b> con sus .set, sin clave. Solo necesitamos tu número de cuenta MT5, nunca tu contraseña.</p><div class="cta-row"><a class="btn btn-cyan" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Abrir cuenta FP Trading →</a><a class="btn btn-ghost" href="/#gratis">Cómo funciona (4 pasos)</a></div><p class="fine">Enlace de afiliado: si abres una cuenta cobramos una comisión, sin coste para ti (<a href="/legal/afiliacion/">detalles</a>).</p></div>
         <p class="fine">Los resultados de backtest no garantizan resultados futuros. En real influyen el spread, la comisión, la ejecución y el deslizamiento de tu broker. Empieza en demo o con el riesgo mínimo.</p>
       </section>
 
       <section class="pg-sec">
         <h2>Los otros EAs de la familia</h2>
-        <div class="minis"><a class="mini acc-jury" href="/ea/trend-jury/"><b>JAIAK Trend Jury</b><span>EA de tendencia por votación para XAUUSD M1</span></a><a class="mini acc-rider" href="/ea/breakout-rider/"><b>JAIAK Breakout Rider</b><span>EA de giros de tendencia y rupturas para XAUUSD M1</span></a><a class="mini acc-ice" href="/ea/ice-cross/"><b>JAIAK Ice Cross</b><span>Cruce de EMAs filtrado para XAUUSD M1</span></a></div>
+        <div class="minis"><a class="mini acc-jury" href="/ea/trend-jury/"><b>JAIAK Trend Jury</b><span>EA de tendencia por votación para XAUUSD M5</span></a><a class="mini acc-rider" href="/ea/breakout-rider/"><b>JAIAK Breakout Rider</b><span>EA de giros de tendencia y rupturas para XAUUSD M5</span></a><a class="mini acc-ice" href="/ea/ice-cross/"><b>JAIAK Ice Cross</b><span>Cruce de EMAs filtrado para XAUUSD M1</span></a></div>
       </section>
     </article>
   </main>

@@ -54,7 +54,7 @@
 
   /* ---------------- demo panel (sample values, same layout as the real EA panels) */
   var PANELS = [
-    { name: "TREND JURY", tf: "M1", mode: "closed bar", acc: "--acc-jury", st: "ACTIVE", hero: "BUY READY", heroC: "up", side: "3/4 votes",
+    { name: "TREND JURY", tf: "M5", mode: "closed bar", acc: "--acc-jury", st: "ACTIVE", hero: "BUY READY", heroC: "up", side: "3/4 votes",
       rows: [["JURY VOTES"], ["PSAR", "BUY  dist 412p", "up"], ["ADX", "27.4  rising", "up"], ["ATR", "BUY  318p", "up"], ["Stoch", "FLAT  K 54.1", ""],
              ["RISK & GUARDS"], ["Day P/L", "+49.86  limit -1570", "up"], ["SL plan", "ATRx2.5  R 795p", ""], ["Targets", "BE 994p  Part 994p", ""],
              ["POSITION"], ["Position", "none", ""], ["Manage", "flat", ""]] },
@@ -62,7 +62,7 @@
       rows: [["SIGNAL"], ["Regime", "MOMENTUM (fixed)", ""], ["ER", "0.42 / 0.30", ""], ["EMA 110", "UP  close ABOVE", "up"], ["Confirm", "OFF", ""],
              ["POSITION"], ["Open", "x1  0.33 lots  +86.40", "up"], ["Result", "+0.71R", "up"], ["P / BE / Trail", "wait / DONE / wait", "wa"],
              ["PERFORMANCE"], ["Net R", "+1.02", "up"], ["Profit factor", "inf", ""]] },
-    { name: "BREAKOUT RIDER", tf: "M1", mode: "", acc: "--acc-rider", st: "ACTIVE", hero: "SELL ONLY", heroC: "dn", side: "83%  5/6 votes",
+    { name: "BREAKOUT RIDER", tf: "M5", mode: "", acc: "--acc-rider", st: "ACTIVE", hero: "SELL ONLY", heroC: "dn", side: "83%  5/6 votes",
       rows: [["TREND"], ["Trail stop", "BEAR  3704.55", "dn"], ["EMA cloud 21/34", "BEAR", "dn"], ["Bias M15/H1/H4", "BEAR BEAR BEAR", "dn"],
              ["VOTES"], ["RSI", "37.4", ""], ["ADX", "39.3 BEAR", "dn"], ["MACD", "BEAR", "dn"],
              ["POSITION"], ["Break-even", "ARMED 0.8R", "wa"], ["Partial", "ARMED 1.50R", "wa"], ["Signal mode", "FLIP +1BAR", ""]] },
