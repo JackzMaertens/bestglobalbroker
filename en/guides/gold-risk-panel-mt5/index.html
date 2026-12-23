@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Free Gold Lot Size Panel for MetaTrader 5 (XAUUSD)</title>
+<meta content="Free MT5 panel for gold: lot size for the risk you choose, real risk after rounding, spread as a share of your stop and daily pivot levels. It does not trade." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#060c12" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<link href="https://bestglobalbroker.com/en/guides/gold-risk-panel-mt5/" rel="canonical"/>
+<link href="https://bestglobalbroker.com/guias/panel-riesgo-oro-mt5/" hreflang="es" rel="alternate"/>
+<link href="https://bestglobalbroker.com/en/guides/gold-risk-panel-mt5/" hreflang="en" rel="alternate"/>
+<link href="https://bestglobalbroker.com/guias/panel-riesgo-oro-mt5/" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="https://bestglobalbroker.com/en/guides/gold-risk-panel-mt5/" property="og:url"/>
+<meta content="BestGlobalBroker.com" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Free Gold Lot Size Panel for MetaTrader 5 (XAUUSD)" property="og:title"/>
+<meta content="Free MT5 panel for gold: lot size for the risk you choose, real risk after rounding, spread as a share of your stop and daily pivot levels. It does not trade." property="og:description"/>
+<meta content="https://bestglobalbroker.com/og-image-en.png?v=2" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="/fonts/Inter-latin-UcC73FwrK3.woff2" rel="preload" type="font/woff2"/>
+<link href="/fonts/fonts.css?v=1" rel="stylesheet"/>
+<link href="/style.css?v=16" rel="stylesheet"/>
+<link href="/pages.css?v=16" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://bestglobalbroker.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Gold risk panel"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "JAIAK Gold Risk Panel",
+   "description": "Free MT5 panel for gold: lot size for the risk you choose, real risk after rounding, spread as a share of your stop and daily pivot levels. It does not trade.",
+   "inLanguage": "en",
+   "url": "https://bestglobalbroker.com/en/guides/gold-risk-panel-mt5/",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "MetaTrader 5",
+   "softwareVersion": "1.01",
+   "downloadUrl": "https://www.mql5.com/en/code/81476",
+   "screenshot": "https://bestglobalbroker.com/img/tools/gold-risk-panel-mt5.png",
+   "datePublished": "2026-12-23",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://bestglobalbroker.com/autor/#person"
+   },
+   "publisher": {
+    "@id": "https://bestglobalbroker.com/#org"
+   }
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to install it: JAIAK Gold Risk Panel",
+   "inLanguage": "en",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Download the ZIP",
+     "text": "On the MQL5 page, click Download as ZIP and extract it. There are two files: JAIAK Gold Risk Panel.mq5 and GoldRiskMath.mqh."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Copy both files into the Indicators folder",
+     "text": "In MetaTrader 5: File → Open Data Folder. Go to MQL5\\Indicators and paste the two files there, in the same folder."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Compile it once",
+     "text": "Double-click JAIAK Gold Risk Panel.mq5 to open it in MetaEditor and press F7. It should finish with 0 errors."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Drag it onto a gold chart",
+     "text": "Back in MT5, in the Navigator (Ctrl+N), right-click Indicators → Refresh. Drag the panel onto your XAUUSD chart."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Check the settings",
+     "text": "On the Inputs tab, choose your risk and your stop. If your account charges commission, enter it: the default is 0. Then click OK."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!--soc:css--><style id="soc-css">
+.soc{display:inline-flex;gap:6px;align-items:center;margin-right:10px}
+.soc a{display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;border-radius:8px;color:#96AAB4;border:1px solid #16242f;transition:color .15s,border-color .15s}
+.soc a:hover{color:#FED36D;border-color:#FED36D}
+.soc svg{width:16px;height:16px}
+@media(max-width:720px){.soc{display:none}}
+@media(max-width:1640px){.nav-in:has(#navlinks) .soc{display:none}}
+@media(min-width:981px){#navlinks a{white-space:nowrap}}
+@media(min-width:981px) and (max-width:1380px){#navlinks{gap:12px;font-size:13.5px}}
+@media(min-width:981px) and (max-width:1180px){#navlinks a[href$="/desk/"]{display:none}}
+@media(min-width:981px) and (max-width:1060px){#navlinks{gap:9px;font-size:13px}.nav-in:has(#navlinks) .btn-cyan{padding-left:12px;padding-right:12px;font-size:13px}.nav-in:has(#navlinks) .brand-tx{font-size:16px}}
+.socf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.socf a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #16242f;border-radius:999px;color:#c9d6dc;text-decoration:none;font-size:14px}
+.socf a:hover{border-color:#FED36D;color:#FED36D}
+.socf svg{width:16px;height:16px}
+.fstrip{max-width:1080px;margin:36px auto 8px;padding:0 20px}
+.fstrip-in{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #16242f;border-radius:14px;padding:18px 20px;background:linear-gradient(120deg,#071019,#060c12)}
+.fstrip h3{margin:0 0 4px;font-size:18px;color:#E8F1F5}
+.fstrip p{margin:0;color:#96AAB4;font-size:14px;max-width:520px}
+.fstrip .fb{display:flex;gap:10px;flex-wrap:wrap}
+.fstrip .fb a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid}
+.fstrip .fb svg{width:16px;height:16px}
+.fb .fx{color:#E8F1F5;border-color:#2a3a45}.fb .fy{color:#ff5a5a;border-color:#5a2730}.fb .ft{color:#22D3EE;border-color:#164b57}
+.fstrip .fb a:hover{border-color:#FED36D;color:#FED36D}
+.folg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'y x' 'y t';gap:16px;margin-top:8px;max-width:980px;margin-left:auto;margin-right:auto}
+.folc.fy{grid-area:y}.folc.fx{grid-area:x}.folc.ft{grid-area:t}
+.folc{border:1px solid #16242f;border-radius:14px;padding:20px;background:#071019;display:flex;flex-direction:column;gap:10px}
+.folc .fh{display:flex;align-items:center;gap:10px;font-weight:700;color:#E8F1F5}
+.folc .fh svg{width:22px;height:22px}
+.folc.fx,.folc.ft{justify-content:center}.folc.fx p,.folc.ft p{flex:0}
+.folc p{margin:0;color:#96AAB4;font-size:14.5px;flex:1}
+.folc .fa{color:#FED36D;text-decoration:none;font-weight:600}
+.folc.fy .fh svg{color:#ff4b4b}.folc.ft .fh svg{color:#22D3EE}
+.ytl{position:relative;display:block;width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#000;border:0;padding:0;cursor:pointer}
+.ytl img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.ytl span{position:absolute;inset:auto 0 0 0;padding:10px 12px;background:linear-gradient(transparent,#000c);color:#fff;font-weight:600;font-size:13px;text-align:left}
+.ytl i{position:absolute;left:50%;top:45%;width:58px;height:40px;margin:-20px 0 0 -29px;border-radius:12px;background:#ff0033}
+.ytl i:after{content:"";position:absolute;left:23px;top:11px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.ytl iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:860px){.folg{grid-template-columns:minmax(0,1fr);grid-template-areas:'x' 'y' 't'}.ytl{max-width:340px;margin:0 auto}}
+</style><!--/soc:css-->
+<style id="panel-css">
+.nav-r{margin-left:auto}
+.pg-art .cta-row .btn{min-height:46px}
+.dlnote{margin:12px 0 26px;color:var(--muted);font-size:14.5px}
+.panelshot{max-width:750px;margin:0 0 10px}
+.prose .howto li{margin:12px 0}
+.prose code{overflow-wrap:anywhere}
+.pnl{margin:44px 0 0}
+#newsletter.pnl .nl-t h2{margin:6px 0 12px;font-size:clamp(22px,2.6vw,28px)}
+.pnl .nl-ticks{padding:0}.pnl .nl-ticks li{margin:0}.pnl .nl-ticks li::marker{content:""}
+</style>
+</head>
+<body class="pg">
+<header class="nav">
+<div class="wrap nav-in">
+<a aria-label="BestGlobalBroker.com" class="brand" href="/en/">
+<svg aria-hidden="true" class="brand-ic" viewbox="0 0 32 32"><rect height="30" rx="8" width="30" x="1" y="1"></rect><path d="M7 22 L13 15 L18 18 L25 9"></path><circle cx="25" cy="9" r="2.4"></circle></svg>
+<span class="brand-tx">BestGlobal<b>Broker</b></span>
+</a>
+<nav aria-label="Main" class="pg-links">
+<a href="/en/#eas">EAs</a>
+<a href="/en/#precios">Pricing</a>
+<a href="/en/blog/">Blog</a>
+<a href="/en/desk/">Desk</a>
+</nav>
+<div class="nav-r">
+<!--soc:head--><div class="soc"><a class="soc-x" href="https://x.com/JackzMaertens" target="_blank" rel="noopener me" aria-label="Follow on X" title="Follow on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a><a class="soc-y" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me" aria-label="YouTube channel" title="YouTube channel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="soc-t" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Telegram signals" title="Telegram signals"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a></div><!--/soc:head--><div aria-label="Idioma / Language" class="lang" role="group">
+<a class="" href="/guias/panel-riesgo-oro-mt5/" hreflang="es">ES</a>
+<a class="on" href="/en/guides/gold-risk-panel-mt5/" hreflang="en">EN</a>
+</div>
+</div>
+</div>
+</header>
+<main class="pg-main" id="main"><div class="wrap pg-art"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/en/">Home</a></li><li>Guides</li><li aria-current="page">Gold risk panel</li></ol></nav>
+<header class="pg-head"><h1>Free gold risk panel for MetaTrader&nbsp;5</h1><p class="lead">How many lots should I trade on gold if I want to risk 1%? This free panel answers that on your chart. It does not trade.</p>
+<div class="cta-row"><a class="btn btn-cyan" href="https://www.mql5.com/en/code/81476" rel="noopener" target="_blank">Download from MQL5</a><a class="btn btn-ghost" href="#install">How to install it</a></div><p class="dlnote">Free, with the source code included. You don't have to give us your email.</p></header>
+<figure class="pfig panelshot"><img src="/img/tools/gold-risk-panel-mt5.png" width="750" height="500" alt="JAIAK Gold Risk Panel on a gold H1 chart: 1% risk, stop 22.25, lot size 0.36, spread and daily pivot levels"/><figcaption>Example on a demo account: 1% risk is 764.38 EUR. With a stop of 22.25 the panel gives 0.36 lots, and the real risk after rounding is 749.93 EUR (0.98%).</figcaption></figure>
+<div class="prose"><h2>What it shows</h2><ul><li><b>Lot size</b> for the risk you choose, always rounded down to your broker's volume step.</li><li><b>Real risk after rounding</b>, in your account currency and as a percentage.</li><li><b>A warning</b> when even the minimum lot risks more than you chose.</li><li><b>Stop distance</b>, from the ATR of the last closed candle or a fixed price distance.</li><li><b>Spread</b>, in price and as a percentage of your stop.</li><li><b>Daily pivot levels</b> (Pivot, R1, R2, S1, S2) from the previous trading day.</li></ul><p>The + and - buttons change the risk in steps of 0.25%. The panel can be in English or Spanish.</p>
+<h2 id="install">How to install it</h2><p>It takes a few minutes. MQL5 gives you the source code, so MetaTrader has to compile it once.</p><ol class="howto"><li><b>Download the ZIP.</b> On the <a href="https://www.mql5.com/en/code/81476" rel="noopener" target="_blank">MQL5 page</a>, click <b>Download as ZIP</b> and extract it. There are two files: <code>JAIAK Gold Risk Panel.mq5</code> and <code>GoldRiskMath.mqh</code>.</li><li><b>Copy both files into the Indicators folder.</b> In MetaTrader 5: <b>File → Open Data Folder</b>. Go to <code>MQL5\Indicators</code> and paste the two files there, in the same folder.</li><li><b>Compile it once.</b> Double-click <code>JAIAK Gold Risk Panel.mq5</code> to open it in MetaEditor and press <b>F7</b>. It should finish with 0 errors.</li><li><b>Drag it onto a gold chart.</b> Back in MT5, in the <b>Navigator</b> (Ctrl+N), right-click <b>Indicators</b> → <b>Refresh</b>. Drag the panel onto your <b>XAUUSD</b> chart.</li><li><b>Check the settings.</b> On the <b>Inputs</b> tab, choose your risk and your stop. If your account charges commission, enter it: the default is 0. Then click <b>OK</b>.</li></ol>
+<h2>Good to know before you use it</h2><ul><li>It is made for XAUUSD. Check the result against your broker's contract details first, above all on other symbols.</li><li>Slippage and price gaps are not included, so a real loss can be larger than the figure shown.</li><li>It does not calculate margin.</li><li>The levels depend on when your broker's trading day starts, so they can differ between brokers.</li><li>It gives no signals and cannot open, change or close trades.</li></ul><p>Found a problem or have an idea? Write it in the comments on the <a href="https://www.mql5.com/en/code/81476" rel="noopener" target="_blank">MQL5 page</a> or <a href="https://t.me/jackzmaertens" rel="noopener" target="_blank">message us on Telegram</a>.</p>
+<h2>Follow the gold levels</h2><p>On our free Telegram channel we post gold levels and every trade our systems make on a <b>demo account</b>, losses included: <a href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank">@jaiakgoldsignals</a>.</p></div>
+<section class="pnl" id="newsletter"><div class="nl"><div class="nl-t"><div class="eyebrow">OPTIONAL · EMAIL</div><h2>Want four more free MT5 indicators?</h2><p>The panel is yours either way. If you leave your email, we'll send you our 4 other indicators, then two more emails: when gold really moves, and how to get our EAs. Our emails can include FP Trading offers (we are an affiliate).</p><ul class="nl-ticks"><li>4 free MT5 indicators</li><li>Gold volatility study (11,209 candles)</li></ul></div>
+<div class="nl-box" id="nl-box"><script async="" data-form="850faaa8-f32c-11f1-9981-6b79a2b782fd" src="https://eocampaign1.com/form/850faaa8-f32c-11f1-9981-6b79a2b782fd.js"></script><p class="nl-note">You'll get an email to confirm your subscription. Unsubscribe with one click. CFDs carry a high risk of loss.</p></div></div></section>
+<div class="prose"><h2>Keep reading</h2><ul class="morelist"><li><a href="/en/gold-levels/">Gold levels for today</a></li><li><a href="/en/blog/gold-spread-mt5-when-expensive-ea/">Gold spread on MT5: when is it expensive?</a></li><li><a href="/en/guides/gold-xauusd-glossary/">Gold (XAUUSD) and EA glossary</a></li></ul><p class="fine">Trading CFDs carries a high risk of loss. This panel is an information tool, not financial advice.</p></div></div></main>
+<footer class="foot">
+<div class="wrap">
+<p class="pg-footnav"><a href="/en/">BestGlobalBroker.com</a> · <a href="/en/#eas">EAs</a> · <a href="/en/blog/">Blog</a> · <a href="/en/desk/">Desk</a> · <a href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank">Signals channel @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" rel="noopener" target="_blank">YouTube</a> · <a href="https://t.me/jackzmaertens" rel="noopener" target="_blank">Contact</a></p>
+<p class="pg-footnav pg-legal"><a href="/en/legal/terms/">Terms</a> · <a href="/en/legal/privacy/">Privacy</a> · <a href="/en/legal/risk/">Risk warning</a> · <a href="/en/legal/affiliate/">Affiliate disclosure</a> · <a href="/en/gold-levels/">Gold levels</a> · <a href="/en/studies/gold-xauusd-volatility/">Volatility study</a> · <a href="/en/about/">About</a> · <a href="/en/author/">Author</a></p>
+<!--soc:foot--><div class="socf"><a href="https://x.com/JackzMaertens" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@JackzMaertens</span></a><a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a><a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a></div><!--/soc:foot--><p class="riskbox">Trading leveraged CFDs and forex carries a high risk of loss. Past results, live or simulated, do not guarantee future results. This content is not financial advice.</p>
+<p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>
+</div>
+</footer>
+<a aria-label="Telegram" class="tg" href="https://t.me/jackzmaertens" rel="noopener" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+</a>
+<a aria-label="Gold signals channel on Telegram" class="tgjoin" href="https://t.me/jaiakgoldsignals" rel="noopener" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="currentColor"></path></svg><span class="tj-live"></span><span class="tj-t">Free gold signals<small> · live</small></span></a>
+<script>
+window.translations = {"en": {"nl_ph": "Your email", "nl_btn": "Send me the indicators", "nl_consent": "I agree to receive JAIAK emails (indicators, gold levels and FP Trading offers). I can unsubscribe at any time. <a href=\"/en/legal/privacy/\">Privacy policy<\/a>", "nl_ok": "Almost done! Check your email and click the confirmation button (also look in spam or promotions).", "nl_err_email": "Please check your email address: it looks incorrect.", "nl_err_consent": "Tick the box to agree to the emails.", "nl_err": "We couldn't send it. Please try again in a moment."}};
+/* Newsletter (EmailOctopus form): page language, translated labels, required consent */
+(function () {
+  var box = document.getElementById("nl-box"); if (!box) return;
+  function L() { return (document.documentElement.lang || "es").slice(0, 2) === "en" ? "en" : "es"; }
+  function T(k) { var tr = window.translations; return (tr && tr[L()] && tr[L()][k]) || ""; }
+  var ERR = { "Your email address is required.": "nl_err_email", "Your email address looks incorrect, please try again.": "nl_err_email",
+    "Please check the checkbox to indicate your consent.": "nl_err_consent", "Sorry, an unknown error has occurred. Please try again later.": "nl_err" };
+  var busy = false;
+  function fix() {
+    if (busy) return; busy = true;
+    try {
+      var f = box.querySelector("form.emailoctopus-form");
+      if (f) {
+        var hid = f.querySelector('input[type=hidden][aria-label="Idioma"]'); if (hid) hid.value = L();
+        var em = f.querySelector("input[type=email]"); if (em && T("nl_ph") && em.placeholder !== T("nl_ph")) { em.placeholder = T("nl_ph"); em.setAttribute("aria-label", T("nl_ph")); }
+        var sb = f.querySelector("[type=submit]"); if (sb && T("nl_btn") && sb.value !== T("nl_btn")) sb.value = T("nl_btn");
+        var c = f.querySelector(".emailoctopus-form-row-consent input"); if (c) c.required = true;
+        var lb = f.querySelector(".emailoctopus-form-row-consent label"); if (lb && T("nl_consent") && !lb.getAttribute("data-tr")) { lb.innerHTML = T("nl_consent"); lb.setAttribute("data-tr", "1"); }
+      }
+      var ok = box.querySelector(".emailoctopus-success-message"); if (ok && ok.textContent && T("nl_ok") && ok.textContent !== T("nl_ok")) ok.textContent = T("nl_ok");
+      var er = box.querySelector(".emailoctopus-error-message"); if (er && ERR[er.textContent] && T(ERR[er.textContent])) er.textContent = T(ERR[er.textContent]);
+    } finally { busy = false; }
+  }
+  new MutationObserver(fix).observe(box, { childList: true, subtree: true, characterData: true });
+  fix();
+})();
+</script>
+</body>
+</html>
