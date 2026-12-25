@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to read an EA panel in MT5: signal, R and stop</title>
+  <meta name="description" content="Your EA shows +144.50 and can still lose about 226. Learn to read the five panel lines that matter: status, signal, spread, stop in R and stats.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#060c12">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://bestglobalbroker.com/en/blog/how-to-read-ea-panel-mt5/">
+  <link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/como-leer-panel-ea-mt5/">
+  <link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/how-to-read-ea-panel-mt5/">
+  <link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/como-leer-panel-ea-mt5/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bestglobalbroker.com/en/blog/how-to-read-ea-panel-mt5/">
+  <meta property="og:site_name" content="BestGlobalBroker.com">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="How to read an EA panel in MT5: signal, R and stop">
+  <meta property="og:description" content="Your EA shows +144.50 and can still lose about 226. Learn to read the five panel lines that matter: status, signal, spread, stop in R and stats.">
+  <meta property="og:image" content="https://bestglobalbroker.com/img/blog/ea-panel-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:video" content="https://bestglobalbroker.com/img/blog/ea-panel-en.mp4">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@JackzMaertens">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/Inter-latin-UcC73FwrK3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">
+  <link rel="stylesheet" href="/style.css?v=16">
+  <link rel="stylesheet" href="/pages.css?v=16">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "How to read a JAIAK EA's on-chart panel",
+   "description": "Your EA shows +144.50 and can still lose about 226. Learn to read the five panel lines that matter: status, signal, spread, stop in R and stats.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "mainEntityOfPage": "https://bestglobalbroker.com/en/blog/how-to-read-ea-panel-mt5/",
+   "image": "https://bestglobalbroker.com/img/blog/ea-panel-en.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://bestglobalbroker.com/autor/#person",
+    "name": "Jackz Maertens",
+    "url": "https://bestglobalbroker.com/en/author/",
+    "sameAs": [
+     "https://x.com/JackzMaertens",
+     "https://www.youtube.com/@BestGlobalBroker",
+     "https://t.me/jaiakgoldsignals"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "BestGlobalBroker.com",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://bestglobalbroker.com/apple-touch-icon.png"
+    }
+   },
+   "video": {
+    "@type": "VideoObject",
+    "name": "This trading bot is winning a trade. How much can it still lose?",
+    "description": "Your EA shows +144.50 and can still lose about 226. Learn to read the five panel lines that matter: status, signal, spread, stop in R and stats.",
+    "thumbnailUrl": "https://bestglobalbroker.com/img/blog/ea-panel-en-video.jpg",
+    "contentUrl": "https://bestglobalbroker.com/img/blog/ea-panel-en.mp4",
+    "uploadDate": "2026-12-25T12:00:00+01:00",
+    "duration": "PT34S"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://bestglobalbroker.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://bestglobalbroker.com/en/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to read a JAIAK EA's on-chart panel"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+<!--soc:css--><style id="soc-css">
+.soc{display:inline-flex;gap:6px;align-items:center;margin-right:10px}
+.soc a{display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;border-radius:8px;color:#96AAB4;border:1px solid #16242f;transition:color .15s,border-color .15s}
+.soc a:hover{color:#FED36D;border-color:#FED36D}
+.soc svg{width:16px;height:16px}
+@media(max-width:720px){.soc{display:none}}
+@media(max-width:1640px){.nav-in:has(#navlinks) .soc{display:none}}
+@media(min-width:981px){#navlinks a{white-space:nowrap}}
+@media(min-width:981px) and (max-width:1380px){#navlinks{gap:12px;font-size:13.5px}}
+@media(min-width:981px) and (max-width:1180px){#navlinks a[href$="/desk/"]{display:none}}
+@media(min-width:981px) and (max-width:1060px){#navlinks{gap:9px;font-size:13px}.nav-in:has(#navlinks) .btn-cyan{padding-left:12px;padding-right:12px;font-size:13px}.nav-in:has(#navlinks) .brand-tx{font-size:16px}}
+.socf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.socf a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #16242f;border-radius:999px;color:#c9d6dc;text-decoration:none;font-size:14px}
+.socf a:hover{border-color:#FED36D;color:#FED36D}
+.socf svg{width:16px;height:16px}
+.fstrip{max-width:1080px;margin:36px auto 8px;padding:0 20px}
+.fstrip-in{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #16242f;border-radius:14px;padding:18px 20px;background:linear-gradient(120deg,#071019,#060c12)}
+.fstrip h3{margin:0 0 4px;font-size:18px;color:#E8F1F5}
+.fstrip p{margin:0;color:#96AAB4;font-size:14px;max-width:520px}
+.fstrip .fb{display:flex;gap:10px;flex-wrap:wrap}
+.fstrip .fb a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid}
+.fstrip .fb svg{width:16px;height:16px}
+.fb .fx{color:#E8F1F5;border-color:#2a3a45}.fb .fy{color:#ff5a5a;border-color:#5a2730}.fb .ft{color:#22D3EE;border-color:#164b57}
+.fstrip .fb a:hover{border-color:#FED36D;color:#FED36D}
+.folg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'y x' 'y t';gap:16px;margin-top:8px;max-width:980px;margin-left:auto;margin-right:auto}
+.folc.fy{grid-area:y}.folc.fx{grid-area:x}.folc.ft{grid-area:t}
+.folc{border:1px solid #16242f;border-radius:14px;padding:20px;background:#071019;display:flex;flex-direction:column;gap:10px}
+.folc .fh{display:flex;align-items:center;gap:10px;font-weight:700;color:#E8F1F5}
+.folc .fh svg{width:22px;height:22px}
+.folc.fx,.folc.ft{justify-content:center}.folc.fx p,.folc.ft p{flex:0}
+.folc p{margin:0;color:#96AAB4;font-size:14.5px;flex:1}
+.folc .fa{color:#FED36D;text-decoration:none;font-weight:600}
+.folc.fy .fh svg{color:#ff4b4b}.folc.ft .fh svg{color:#22D3EE}
+.ytl{position:relative;display:block;width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#000;border:0;padding:0;cursor:pointer}
+.ytl img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.ytl span{position:absolute;inset:auto 0 0 0;padding:10px 12px;background:linear-gradient(transparent,#000c);color:#fff;font-weight:600;font-size:13px;text-align:left}
+.ytl i{position:absolute;left:50%;top:45%;width:58px;height:40px;margin:-20px 0 0 -29px;border-radius:12px;background:#ff0033}
+.ytl i:after{content:"";position:absolute;left:23px;top:11px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.ytl iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:860px){.folg{grid-template-columns:minmax(0,1fr);grid-template-areas:'x' 'y' 't'}.ytl{max-width:340px;margin:0 auto}}
+</style><!--/soc:css--></head>
+<body class="pg">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="/en/" aria-label="BestGlobalBroker.com">
+        <svg class="brand-ic" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8"/><path d="M7 22 L13 15 L18 18 L25 9"/><circle cx="25" cy="9" r="2.4"/></svg>
+        <span class="brand-tx">BestGlobal<b>Broker</b></span>
+      </a>
+      <nav class="pg-links" aria-label="Main">
+        <a href="/en/#eas">EAs</a>
+        <a href="/en/#precios">Pricing</a>
+        <a href="/en/blog/">Blog</a>
+        <a href="/en/desk/">Desk</a>
+      </nav>
+      <div class="nav-r">
+        <!--soc:head--><div class="soc"><a class="soc-x" href="https://x.com/JackzMaertens" target="_blank" rel="noopener me" aria-label="Follow on X" title="Follow on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a><a class="soc-y" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me" aria-label="YouTube channel" title="YouTube channel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="soc-t" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Telegram signals" title="Telegram signals"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a></div><!--/soc:head--><div class="lang" role="group" aria-label="Idioma / Language">
+          <a href="/blog/como-leer-panel-ea-mt5/" class="" hreflang="es">ES</a>
+          <a href="/en/blog/how-to-read-ea-panel-mt5/" class="on" hreflang="en">EN</a>
+        </div>
+        <a class="btn btn-cyan btn-sm hide-sm" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Open FPTrading account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pg-main">
+    <article class="wrap pg-art narrow-art">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/blog/">Blog</a></li><li aria-current="page">How to read a JAIAK EA's on-chart panel</li></ol></nav>
+      <header class="pg-head">
+        <div class="eyebrow">Blog · <time datetime="2026-12-25">Published on 25 December 2026</time> · By <a href="/en/author/" rel="author">Jackz Maertens</a></div>
+        <h1>How to read a JAIAK EA's on-chart panel</h1>
+        <p class="lead">Your EA fills a corner of the chart with numbers. You only need five lines to know if it is working, why it isn't trading and how much you can still lose.</p>
+        <p class="pg-disc">Transparency: we are an FP Trading affiliate and earn a commission if you open an account through our link, at no cost to you (<a href="/en/legal/affiliate/">disclosure</a>). EA results verified on <a href="https://www.myfxbook.com/portfolio/jaiak-gold-portfolio/12327308" target="_blank" rel="noopener">Myfxbook</a>. CFDs are high risk: <a href="/en/legal/risk/">read the warning</a>.</p>
+      </header>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Share</span><a class="sh sh-x" href="https://x.com/intent/post?text=How%20to%20read%20a%20JAIAK%20EA%27s%20on-chart%20panel&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Share: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F&amp;text=How%20to%20read%20a%20JAIAK%20EA%27s%20on-chart%20panel" target="_blank" rel="noopener" aria-label="Share: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=How%20to%20read%20a%20JAIAK%20EA%27s%20on-chart%20panel%20https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F" target="_blank" rel="noopener" aria-label="Share: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F" target="_blank" rel="noopener" aria-label="Share: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F" target="_blank" rel="noopener" aria-label="Share: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <figure class="pcover"><img src="/img/blog/ea-panel-en.webp" width="1200" height="630" fetchpriority="high" alt="How to read a JAIAK EA's on-chart panel"></figure>
+      <div class="prose">
+<p>Quick answer: read five lines, in this order. <b>Status</b> (is it on?), <b>last event</b> (what did it just do?), <b>spread</b> (what does a trade cost now?), <b>result and stop</b> (what can you still lose?) and <b>number of trades</b> (can you trust the statistics yet?).</p>
+<figure class="pfig pvid"><video controls playsinline preload="metadata" width="1280" height="720" poster="/img/blog/ea-panel-en-video.webp"><source src="/img/blog/ea-panel-en.mp4" type="video/mp4"></video><figcaption>A winning trade and its stop, in 34 seconds (demo account).</figcaption></figure>
+<h2>The five lines, on a real panel</h2>
+<p>This is the panel JAIAK Angle Shift draws on its chart, from a <b>demo account</b>. The other two EAs show the same kind of information in a slightly different order.</p>
+<figure class="pfig"><img src="/img/blog/ea-panel-lines-en.webp" width="1200" height="1010" loading="lazy" alt="JAIAK Angle Shift panel with five numbered lines: status, last event, spread, result and stop, and number of trades"><figcaption>Sample panel from a demo account. The picture shows an older set-up: the target and the trading hours have changed since.</figcaption></figure>
+<h2>1. Status: is it on?</h2>
+<p>The top right corner says RUNNING on Angle Shift, and ACTIVE on Trend Jury and Breakout Rider. It means the EA is working. It does not mean it is about to open a trade.</p>
+<p>If you don't see the panel at all, the EA is probably not on that chart. Our <a href="/en/guides/install-ea-mt5/">installation guide</a> has the usual causes.</p>
+<h2>2. Last event: why didn't it trade?</h2>
+<p>The picture says <b>21:20 blocked: POSITION OPEN</b>. There was a signal at 21:20 and the EA did not take it, because it already had a trade open and it holds one at a time. That is a rule doing its job, not a fault.</p>
+<p>The other two EAs vote before they enter, so you can count the votes:</p>
+<figure class="pfig"><img src="/img/blog/ea-panel-why-en.webp" width="1200" height="640" loading="lazy" alt="Trend Jury panel with 3 sell votes out of the 4 it needs, and Breakout Rider panel with 5 of 6 votes"><figcaption>Two EAs that are on, and waiting. Demo account.</figcaption></figure>
+<ul>
+<li><b>Trend Jury:</b> "B0 S3 /min 4" means 0 votes to buy, 3 to sell, and 4 needed. The Stochastic says FLAT, so there is no trade.</li>
+<li><b>Breakout Rider:</b> "5/6 votes" is 83%, and it needs all six. The volume line says QUIET. So it waits.</li>
+</ul>
+<h2>3. Spread: what does a trade cost now?</h2>
+<p>"21 / 30" means the spread is 21 points and the EA accepts up to 30. Above that limit, it doesn't open new trades. If the first number is often close to the second, look at your broker or at the hour: here is <a href="/en/blog/gold-spread-mt5-when-expensive-ea/">when gold gets expensive to trade</a>.</p>
+<h2>4. Result and stop: what can you still lose?</h2>
+<p>This is the part most people read wrong. The panel shows money and <b>R</b>. One R is the money the trade put at risk when it opened. So +2R means you made twice what you risked, and −1R means you lost what you risked.</p>
+<p>In the picture, the open trade is winning <b>+144.50</b>, which is <b>+0.64R</b>. Next to it, the panel says <b>Stop at −1.00R</b>. Do the sum:</p>
+<ol>
+<li>One R is 144.50 ÷ 0.64, about <b>226</b> in the account's currency.</li>
+<li>The stop is still at −1.00R.</li>
+<li>So if the price turns and hits the stop, the trade that shows +144.50 closes at about <b>−226</b>, or more with slippage.</li>
+</ol>
+<p>An open profit is not yours yet. "Partial / BE / Trail: wait / wait / wait" says the same: the EA has not closed half, has not moved the stop to break-even and is not trailing it. When the stop moves past the entry, "Stop at" turns positive.</p>
+<h3>Why R is more useful than money</h3>
+<p>These are the last eight trades our signals account closed before Christmas. It is a <b>demo account</b>:</p>
+<style>@media(max-width:600px){.sptab th,.sptab td{padding:9px 7px}.sptab th{font-size:11px;letter-spacing:0}}</style>
+<table class="lvtab sptab"><thead><tr><th>Closed</th><th>EA</th><th>Money (USD)</th><th>Result</th></tr></thead><tbody><tr><td>23 Dec</td><td>Angle Shift</td><td>−26.37</td><td>−0.98R</td></tr><tr><td>23 Dec</td><td>Angle Shift</td><td>−23.28</td><td>−1.00R</td></tr><tr><td>23 Dec</td><td>Angle Shift</td><td>−30.90</td><td>−1.00R</td></tr><tr><td>23 Dec</td><td>Angle Shift</td><td>−30.14</td><td>−1.00R</td></tr><tr><td>24 Dec</td><td>Angle Shift</td><td>+2.49</td><td>+0.10R</td></tr><tr><td>24 Dec</td><td>Trend Jury</td><td>+16.24</td><td>+0.62R</td></tr><tr><td>24 Dec</td><td>Angle Shift</td><td>+2.34</td><td>+0.10R</td></tr><tr><td>24 Dec</td><td>Angle Shift</td><td>+17.04</td><td>+0.58R</td></tr></tbody></table>
+<p>On 23 December all four trades lost: −110.69 USD in total. The amounts go from 23.28 to 30.90 USD, but each one is about the same loss: 1R. On 24 December all four won, +38.11 USD in total. Two of them closed at +0.10R, a tiny gain, because the stop had already moved just past the entry.</p>
+<p>With R you can compare trades of different sizes. With money alone, −30.90 looks worse than −23.28, and it isn't: both were a full stop.</p>
+<h2>5. Performance: how many trades?</h2>
+<p>The panel in the picture shows a 100% win rate and an infinite profit factor ("inf"). It looks perfect until you read the first number: <b>Trades 1</b>.</p>
+<p>One trade says nothing about a strategy. Neither do ten. Before you believe the win rate, look at how many trades are behind it and at how much it has fallen along the way: <a href="/en/blog/gold-ea-drawdown-how-much-is-normal/">how much drawdown is normal</a>.</p>
+<h2>The settings line that confuses people</h2>
+<p>On Angle Shift, "SL / TP / size 3.0R / 4.0R / 0.3% risk" does not use R like the rest of the panel. Those two numbers are multiples of the ATR, the average size of the recent candles. The stop is 3 × ATR away, and that distance is your 1R.</p>
+<p>So the 4.0 in this picture was not a 4R target. It was 4 ÷ 3, about 1.33R. Today the EA uses 8 × ATR, about 2.67R.</p>
+<p>"0.7>0.1R" means: when the trade reaches +0.7R, the stop moves to +0.1R. That is where the two small +0.10R wins in the table come from.</p>
+<h2>The three buttons</h2>
+<p>STOP, RESET and CLOSE ALL are orders, not information. You don't need them to read the panel. Try each one on a demo account before you use it with money, and read the status line again after you press it. Be careful when you click near CLOSE ALL.</p>
+<h2>Your 10-second check</h2>
+<ol>
+<li>Status: RUNNING or ACTIVE.</li>
+<li>Last event or votes: do they explain why there is, or isn't, a trade?</li>
+<li>Spread: below its limit.</li>
+<li>"Stop at": the most you plan to lose from here.</li>
+<li>Trades: enough of them to believe the percentages.</li>
+</ol>
+<p>The panel tells you what the EA is doing. It doesn't tell you if the next trade will win. You can see every trade from our demo account, winners and losers, on <a href="/en/desk/">our Desk</a>.</p>
+<p>If you want to see the panel on your own chart, here is how to <a href="/en/blog/open-fp-trading-account-free-jaiak-eas/">open an FP Trading account and get the 3 EAs free</a>. Start on demo. Past results do not guarantee future results.</p>
+</div>
+      
+      
+      <aside class="tgbox" data-jaiak="tg"><div class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></div><div class="tb-c"><h2>Follow gold with us, free</h2><p>Join the free Telegram channel <b>@jaiakgoldsignals</b>: every entry of our JAIAK Aurora system on a <b>demo account</b>, with its stop and target, the result of every trade (losses too), gold levels every morning and a daily recap.</p><p class="cta-row"><a class="btn btn-cyan" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Join the free channel →</a></p></div></aside>
+      <aside class="affbox" data-jaiak="aff"><h2>Trade gold with the broker we use</h2><p>The JAIAK EAs are built and tested on <b>FP Trading</b>: tight XAUUSD spreads, MetaTrader 5 and, with an FP Trading account, all 3 EAs are free.</p><p class="cta-row"><a class="btn btn-cyan" href="https://www.fptrading.com/?fpm-affiliate-utm-source=IB&amp;fpm-affiliate-agt=473111" target="_blank" rel="noopener sponsored">Open an FP Trading account →</a></p><p class="fine">Affiliate link: if you open an account, BestGlobalBroker.com may receive a commission from the broker at no cost to you. CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.</p></aside>
+      <div class="sharebar" data-jaiak="share"><span class="sh-l">Share</span><a class="sh sh-x" href="https://x.com/intent/post?text=How%20to%20read%20a%20JAIAK%20EA%27s%20on-chart%20panel&amp;url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F&amp;via=JackzMaertens" target="_blank" rel="noopener" aria-label="Share: X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.8-8.9L1.9 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20z"/></svg><span>X</span></a><a class="sh sh-tg" href="https://t.me/share/url?url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F&amp;text=How%20to%20read%20a%20JAIAK%20EA%27s%20on-chart%20panel" target="_blank" rel="noopener" aria-label="Share: Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a><a class="sh sh-wa" href="https://wa.me/?text=How%20to%20read%20a%20JAIAK%20EA%27s%20on-chart%20panel%20https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F" target="_blank" rel="noopener" aria-label="Share: WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a><a class="sh sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F" target="_blank" rel="noopener" aria-label="Share: LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9z"/></svg><span>LinkedIn</span></a><a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbestglobalbroker.com%2Fen%2Fblog%2Fhow-to-read-ea-panel-mt5%2F" target="_blank" rel="noopener" aria-label="Share: Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg><span>Facebook</span></a></div>
+      <section class="pg-sec buybox">
+        <h2>The 3 JAIAK V1 EAs</h2>
+        <div class="minis"><a class="mini acc-jury" href="/en/ea/trend-jury/"><b>JAIAK Trend Jury</b><span>Vote-based trend EA for XAUUSD M5</span></a><a class="mini acc-angle" href="/en/ea/angle-shift/"><b>JAIAK Angle Shift</b><span>Slope-angle momentum EA for XAUUSD M5</span></a><a class="mini acc-rider" href="/en/ea/breakout-rider/"><b>JAIAK Breakout Rider</b><span>Trend-flip and breakout EA for XAUUSD M5</span></a></div>
+      </section>
+      <section class="pg-sec">
+        <h2>You may also like</h2>
+        <ul class="morelist"><li><a href="/en/guides/install-ea-mt5/">How to install an EA in MetaTrader 5</a></li><li><a href="/en/blog/gold-ea-drawdown-how-much-is-normal/">What drawdown is and how much is normal for a gold EA</a></li><li><a href="/en/blog/gold-ea-risk-management-03-per-trade/">Gold risk management: 0.3% per trade in numbers</a></li><li><a href="/en/blog/open-fp-trading-account-free-jaiak-eas/">How to open an FP Trading account and get all 3 JAIAK EAs free</a></li></ul>
+      </section>
+      <p class="fine">Trading leveraged CFDs and forex carries a high risk of loss. Past results, live or simulated, do not guarantee future results. This content is not financial advice.</p>
+    </article>
+  </main>
+  <!--soc:strip--><aside class="fstrip" aria-label="Found this useful? Follow JAIAK"><div class="fstrip-in"><div><h3>Found this useful? Follow JAIAK</h3><p>Gold levels twice a day on X, demo-account trades on YouTube and every demo-account trade on Telegram.</p></div><div class="fb"><a class="fx" href="https://x.com/JackzMaertens" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg>Follow</a><a class="fy" href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Subscribe</a><a class="ft" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Join</a></div></div></aside><!--/soc:strip--><footer class="foot">
+    <div class="wrap">
+      <p class="pg-footnav"><a href="/en/">BestGlobalBroker.com</a> · <a href="/en/#eas">EAs</a> · <a href="/en/blog/">Blog</a> · <a href="/en/desk/">Desk</a> · <a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener">Signals channel @jaiakgoldsignals</a> · <a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener">YouTube</a> · <a href="https://t.me/jackzmaertens" target="_blank" rel="noopener">Contact</a></p>
+      <p class="pg-footnav pg-legal"><a href="/en/legal/terms/">Terms</a> · <a href="/en/legal/privacy/">Privacy</a> · <a href="/en/legal/risk/">Risk warning</a> · <a href="/en/legal/affiliate/">Affiliate disclosure</a> · <a href="/en/gold-levels/">Gold levels</a> · <a href="/en/studies/gold-xauusd-volatility/">Volatility study</a> · <a href="/en/about/">About</a> · <a href="/en/author/">Author</a></p>
+      <!--soc:foot--><div class="socf"><a href="https://x.com/JackzMaertens" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.33l4.38 5.79L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@JackzMaertens</span></a><a href="https://www.youtube.com/@BestGlobalBroker" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a><a href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a></div><!--/soc:foot--><p class="riskbox">Trading leveraged CFDs and forex carries a high risk of loss. Past results, live or simulated, do not guarantee future results. This content is not financial advice.</p>
+      <p class="copy">© 2026 BestGlobalBroker.com · JAIAK Trading</p>
+    </div>
+  </footer>
+  <a class="tg" href="https://t.me/jackzmaertens" target="_blank" rel="noopener" aria-label="Telegram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+  </a>
+  <a class="tgjoin" href="https://t.me/jaiakgoldsignals" target="_blank" rel="noopener" aria-label="Gold signals channel on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span class="tj-live"></span><span class="tj-t">Free gold signals<small> · live</small></span></a>
+</body>
+</html>
