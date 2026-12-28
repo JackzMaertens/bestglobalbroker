@@ -186,15 +186,6 @@
         <p class="fine">Strategy Tester simulation, not live results: XAUUSD M5, every tick based on real ticks (99% history quality), 1 January 2025 to 19 December 2026, 10,000 USD initial deposit, 1:100 leverage, standard preset (0.3% risk), FP Trading prices, no commission. A position closed in two parts counts as one trade. An average extra cost of about 65 points per trade (spread, slippage or commission) would have erased the gain. We chose these settings using prices from this same period, so the test probably looks better than the future will.</p>
       </section>
 
-      <section class="pg-sec prose" id="older-years">
-        <h2>What happened in the years before</h2>
-        <p>We also tested the same rules on older gold prices that we had not used to choose the settings: July 2017 to December 2024.</p>
-        <p>They lost. In 2,708 simulated trades, 39% closed with a gain, the profit factor was 0.77 and the total was −309R (1R = the money at risk in one trade). Every year ended below zero; 2024 was almost at break-even.</p>
-        <p>Part of the loss was cost: in those years the spread took between 5% and 16% of the risk of each trade, against about 3% in 2025-2026. But without any spread the result was still about zero (−11R). So the gain of 2025-2026 is not proof that the strategy works in every market.</p>
-        <p>That is why we recommend a demo account first, and why we show every trade of ours, winners and losers, on <a href="/en/desk/">our Desk</a> (demo account).</p>
-        <p class="fine">Our own simulation on FP Trading one-minute prices with the recorded spread, not the MT5 Strategy Tester and not live results. From January 2025 to July 2026 it matched 99% of the entries of the same test on real ticks.</p>
-      </section>
-
       <section class="pg-sec prose">
         <h2>How it trades</h2>
         <ul><li>Enters when the signal bar closes, in the direction of the PSAR flip.</li><li>Confirmation: ADX above 35 and rising with aligned DI lines, enough volatility (ATR) and Stochastic in favour.</li><li>Initial stop at 2.5 × ATR.</li><li>50% partial close at 1.25 R (or when Stochastic reaches the opposite zone).</li><li>Break-even and PSAR trailing stop for the rest.</li><li>No new trade in the same direction until PSAR flips again.</li></ul>
