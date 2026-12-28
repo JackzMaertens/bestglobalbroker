@@ -186,6 +186,15 @@
         <p class="fine">Simulación del probador de estrategias, no resultados reales: XAUUSD M5, cada tick a base de ticks reales (calidad de historial del 99%), del 1 de enero de 2025 al 19 de diciembre de 2026, depósito inicial de 10.000 USD, apalancamiento 1:100, preset estándar (riesgo del 0,3%), precios de FP Trading, sin comisión. Una posición cerrada en dos partes cuenta como una operación. Un coste extra medio de unos 65 puntos por operación (spread, deslizamiento o comisión) habría borrado la ganancia. Elegimos estos ajustes con precios de este mismo periodo, así que el test probablemente se ve mejor de lo que será el futuro.</p>
       </section>
 
+      <section class="pg-sec prose" id="older-years">
+        <h2>Qué pasó en los años anteriores</h2>
+        <p>También probamos las mismas reglas con precios del oro más antiguos, que no habíamos usado para elegir los ajustes: de julio de 2017 a diciembre de 2024.</p>
+        <p>Perdieron. En 2.708 operaciones simuladas, el 39% se cerró con ganancia, el factor de beneficio fue 0,77 y el total fue de −309R (1R = el dinero en riesgo en una operación). Todos los años acabaron por debajo de cero; 2024 quedó casi en tablas.</p>
+        <p>Una parte de la pérdida fue el coste: en esos años el spread se llevaba entre el 5% y el 16% del riesgo de cada operación, frente a alrededor del 3% en 2025-2026. Pero sin ningún spread el resultado seguía siendo casi cero (−11R). Así que la ganancia de 2025-2026 no demuestra que la estrategia funcione en cualquier mercado.</p>
+        <p>Por eso recomendamos empezar en una cuenta demo, y por eso mostramos todas nuestras operaciones, ganadoras y perdedoras, en <a href="/desk/">nuestro Desk</a> (cuenta demo).</p>
+        <p class="fine">Simulación propia con precios de un minuto de FP Trading y el spread registrado; no es el probador de estrategias de MT5 ni son resultados reales. De enero de 2025 a julio de 2026 coincidió en el 99% de las entradas con la misma prueba hecha con ticks reales.</p>
+      </section>
+
       <section class="pg-sec prose">
         <h2>Cómo opera</h2>
         <ul><li>Entra al cierre de la vela de señal, en la dirección del giro del PSAR.</li><li>Confirmación: ADX por encima de 35 y subiendo con las líneas DI alineadas, volatilidad suficiente (ATR) y Estocástico a favor.</li><li>Stop inicial a 2,5 × ATR.</li><li>Cierre parcial del 50% a 1,25 R (o cuando el Estocástico llega a la zona contraria).</li><li>Break-even y trailing por PSAR para el resto.</li><li>No repite entrada en la misma dirección hasta que el PSAR vuelve a girar.</li></ul>
