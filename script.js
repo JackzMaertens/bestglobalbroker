@@ -14,7 +14,7 @@
     jury:  "https://nowpayments.io/payment/?iid=5262230301",
     angle: "https://nowpayments.io/payment/?iid=5262230301",
     rider: "https://nowpayments.io/payment/?iid=5262230301",
-    aurora: "https://nowpayments.io/payment/?iid=4598031821",  // JAIAK Aurora package, $147
+    aurora: "https://nowpayments.io/payment/?iid=4598031821",  // JAIAK Classic Trio package (sold as Aurora until 30 Dec 2026), $147
   };
   var FORM_ENDPOINT = "https://formsubmit.co/ajax/jackzmaertens@gmail.com";
 
@@ -186,7 +186,7 @@
         if (url) window.open(url, "_blank", "noopener");
         var reason = $("#form-reason"), msg = $("#claim-form textarea");
         if (reason) reason.value = ({ aurora: "crypto_purchase_aurora" })[key] || "crypto_purchase";
-        if (msg && !msg.value) msg.value = (lang === "es" ? "Quiero comprar JAIAK " : "I want to buy JAIAK ") + (({ aurora: "Aurora ($147)" })[key] || b.closest(".card").querySelector("h3").textContent + " V1");
+        if (msg && !msg.value) msg.value = (lang === "es" ? "Quiero comprar JAIAK " : "I want to buy JAIAK ") + (({ aurora: "Classic Trio ($147)" })[key] || b.closest(".card").querySelector("h3").textContent + " V1");
       });
     });
 
