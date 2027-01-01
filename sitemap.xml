@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://bestglobalbroker.com/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/"/>
@@ -85,7 +85,7 @@
   </url>
   <url>
     <loc>https://bestglobalbroker.com/en/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/"/>
@@ -678,5 +678,21 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/breakout-rider-ea-rupturas-oro-m5/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/breakout-rider-gold-breakout-ea-m5/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/breakout-rider-ea-rupturas-oro-m5/"/>
+  </url>
+  <url>
+    <loc>https://bestglobalbroker.com/blog/angle-shift-ea-momentum-oro-angulo-pendiente/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/angle-shift-ea-momentum-oro-angulo-pendiente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/angle-shift-gold-momentum-ea-slope-angle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/angle-shift-ea-momentum-oro-angulo-pendiente/"/>
+  </url>
+  <url>
+    <loc>https://bestglobalbroker.com/en/blog/angle-shift-gold-momentum-ea-slope-angle/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bestglobalbroker.com/blog/angle-shift-ea-momentum-oro-angulo-pendiente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bestglobalbroker.com/en/blog/angle-shift-gold-momentum-ea-slope-angle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bestglobalbroker.com/blog/angle-shift-ea-momentum-oro-angulo-pendiente/"/>
   </url>
 </urlset>
