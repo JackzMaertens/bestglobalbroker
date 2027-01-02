@@ -169,7 +169,7 @@
         <div class="eyebrow">JAIAK V1 · MetaTrader 5 · XAUUSD M5</div>
         <h1>JAIAK Angle Shift</h1>
         <p class="pg-tag">EA de momentum por ángulo de pendiente para XAUUSD M5</p>
-        <p class="lead">Angle Shift convierte la pendiente del precio en un ángulo en grados, normalizado por el ATR para que se lea igual en mercados tranquilos y rápidos. Cuando el ángulo supera el umbral a favor de la tendencia, entra con el impulso. Una EMA lenta y el índice de eficiencia lo mantienen fuera de los mercados laterales.</p>
+        <p class="lead">Angle Shift convierte la pendiente del precio en un ángulo en grados, normalizado por el ATR para que se lea igual en mercados tranquilos y rápidos. Cuando el ángulo supera el umbral a favor de la tendencia, entra con el impulso. Una EMA lenta comprueba la tendencia: el precio tiene que estar en el lado correcto y la media apuntar hacia el mismo lado. En un mercado lateral puede dar entradas en falso.</p>
         <div class="cta-row">
           <a class="btn btn-acc" href="https://nowpayments.io/payment/?iid=5262230301" target="_blank" rel="noopener">Comprar · $49</a>
           <a class="btn btn-ghost" href="/#gratis">Gratis con FPTrading</a>
@@ -189,7 +189,7 @@
 
       <section class="pg-sec prose">
         <h2>Cómo opera</h2>
-        <ul><li>Mide la pendiente del precio en las últimas 24 velas y la pasa a grados con el ATR(14).</li><li>Entra cuando el ángulo supera 15° en la dirección de la tendencia (precio frente a la EMA 110, eficiencia por encima de 0,3).</li><li>Stop a 3 × ATR y objetivo a 8 × ATR.</li><li>Operaciones nuevas de 08:00 a 12:00 y de 14:00 a 21:00 (hora del servidor).</li><li>Cierra el 50% a mitad de camino del objetivo, bloquea break-even a 0,7 R y activa el trailing desde 1,2 R.</li><li>Pausa de 6 velas entre operaciones y una sola posición a la vez.</li></ul>
+        <ul><li>Mide la pendiente del precio en las últimas 24 velas y la pasa a grados con el ATR(14).</li><li>Entra cuando el ángulo supera 15° en la dirección de la tendencia (precio en el lado correcto de la EMA 110, con la media apuntando hacia el mismo lado).</li><li>El panel muestra también el ratio de eficiencia (ER). Con los ajustes de fábrica es solo información: no frena operaciones.</li><li>Stop a 3 × ATR y objetivo a 8 × ATR.</li><li>Operaciones nuevas de 08:00 a 12:00 y de 14:00 a 21:00 (hora del servidor).</li><li>Cierra el 50% a mitad de camino del objetivo, bloquea break-even a 0,7 R y activa el trailing desde 1,2 R.</li><li>Pausa de 6 velas entre operaciones y una sola posición a la vez.</li></ul>
         <h2>Gestión del riesgo</h2>
         <ul><li>Lote por % de riesgo del balance (0,3% por defecto) o lote fijo, con comprobación de margen.</li><li>Stop loss en cada operación desde la apertura.</li><li>Gestión de órdenes que respeta los niveles de congelación y de stop del broker.</li><li>No tiene límite de pérdida diaria propio: mantén un riesgo por operación bajo.</li></ul>
         <p><b>Sin martingala, sin grid y sin promediar: cada operación lleva stop loss desde que se abre.</b></p>

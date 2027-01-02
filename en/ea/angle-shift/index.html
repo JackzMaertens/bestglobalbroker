@@ -169,7 +169,7 @@
         <div class="eyebrow">JAIAK V1 · MetaTrader 5 · XAUUSD M5</div>
         <h1>JAIAK Angle Shift</h1>
         <p class="pg-tag">Slope-angle momentum EA for XAUUSD M5</p>
-        <p class="lead">Angle Shift turns the slope of price into an angle in degrees, normalised by ATR so it reads the same in quiet and in fast markets. When the angle crosses its threshold in the direction of the trend, it enters with the move. A slow EMA and the efficiency ratio keep it out of choppy markets.</p>
+        <p class="lead">Angle Shift turns the slope of price into an angle in degrees, normalised by ATR so it reads the same in quiet and in fast markets. When the angle crosses its threshold in the direction of the trend, it enters with the move. A slow EMA checks the trend: price must be on the right side of it and the average must point the same way. In a sideways market it can still give false starts.</p>
         <div class="cta-row">
           <a class="btn btn-acc" href="https://nowpayments.io/payment/?iid=5262230301" target="_blank" rel="noopener">Buy · $49</a>
           <a class="btn btn-ghost" href="/en/#gratis">Free with FPTrading</a>
@@ -189,7 +189,7 @@
 
       <section class="pg-sec prose">
         <h2>How it trades</h2>
-        <ul><li>Measures the price slope over the last 24 bars and converts it to degrees with ATR(14).</li><li>Enters when the angle passes 15° in the trend direction (price vs EMA 110, efficiency ratio above 0.3).</li><li>Stop at 3 × ATR, target at 8 × ATR.</li><li>New trades from 08:00 to 12:00 and 14:00 to 21:00 server time.</li><li>Closes 50% halfway to the target, locks break-even at 0.7 R and trails from 1.2 R.</li><li>6-bar cooldown between trades, one position at a time.</li></ul>
+        <ul><li>Measures the price slope over the last 24 bars and converts it to degrees with ATR(14).</li><li>Enters when the angle passes 15° in the trend direction (price on the right side of the EMA 110, with the average pointing the same way).</li><li>The panel also shows the efficiency ratio (ER). With the default settings it is only information: it doesn't stop trades.</li><li>Stop at 3 × ATR, target at 8 × ATR.</li><li>New trades from 08:00 to 12:00 and 14:00 to 21:00 server time.</li><li>Closes 50% halfway to the target, locks break-even at 0.7 R and trails from 1.2 R.</li><li>6-bar cooldown between trades, one position at a time.</li></ul>
         <h2>Risk management</h2>
         <ul><li>Lot size from risk % of balance (0.3% by default) or a fixed lot, with a margin check.</li><li>Stop loss on every trade from the moment it opens.</li><li>Order handling that respects the broker's freeze and stop levels.</li><li>No built-in daily loss limit: keep the risk per trade low.</li></ul>
         <p><b>No martingale, no grid, no averaging: every trade has a stop loss from the moment it is opened.</b></p>
